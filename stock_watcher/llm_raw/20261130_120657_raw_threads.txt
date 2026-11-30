@@ -1,0 +1,340 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "网友调侃感谢某团队（凤队）的操作，表达对市场走势的戏谑态度。",
+    "sentiment": "positive",
+    "key_opinions": ["对某操盘团队表示感谢", "态度轻松戏谑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论光模块三巨头（易中天）大涨后回调，讨论主力出货、散户接盘及涨幅过大的风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["三巨头涨幅过大有回调压力", "主力获利出货散户接盘", "不宜天天直线拉升"],
+    "mentioned_stocks": ["天孚通信", "中际旭创", "新易盛"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论同花顺预测成交额3.5万亿是否准确，关注今日量能能否延续周五放量势头。",
+    "sentiment": "mixed",
+    "key_opinions": ["同花顺预测不准，按下午放量推算", "量能不缩到两万亿以下底部企稳", "希望量能与周五持平"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "券商经理吐槽50岁以上老股民扎堆销户，认为行情超出认知，讨论经验失效和理性离场。",
+    "sentiment": "negative",
+    "key_opinions": ["老股民经验在当前行情中失效", "认知不够的人销户是理性选择", "暴涨暴跌行情过去经验不适用"],
+    "mentioned_stocks": ["银行股"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论牛市确认后走势预期，关注接下来是否健康回踩还是出现短期高点信号。",
+    "sentiment": "positive",
+    "key_opinions": ["大高开或涨停开是短期见顶信号", "健康走势是早盘洗盘下午拉升", "年底有望冲4300点"],
+    "mentioned_stocks": ["创业板ETF"]
+  },
+  {
+    "index": 6,
+    "summary": "踏空者焦虑今日暴涨是否还能追高买入，讨论追涨风险和板块补涨机会。",
+    "sentiment": "mixed",
+    "key_opinions": ["点位已高不宜追涨", "关注未涨板块补涨机会", "对国家队有信心仍可入"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "抱怨有人早盘砸盘导致指数翻绿，讨论是主力洗盘接人还是出货。",
+    "sentiment": "mixed",
+    "key_opinions": ["早盘砸盘是倒车接大资金", "放量5000亿是良性走法", "拉高后必有获利盘出清"],
+    "mentioned_stocks": ["小熊电器"]
+  },
+  {
+    "index": 8,
+    "summary": "全仓买入多只PCB概念股，看好板块集体拉升行情，提及部分票业绩不佳。",
+    "sentiment": "positive",
+    "key_opinions": ["PCB板块大小票集体看好", "鸡蛋放一个篮子风险大", "部分票业绩miss不敢买"],
+    "mentioned_stocks": ["生益科技", "沪电股份", "金安国纪", "南亚新材", "超声电子", "东山精密"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论某市场走势像自然现象，并闲聊北京798艺术区的相关话题。",
+    "sentiment": "mixed",
+    "key_opinions": ["市场走势异常像自然现象", "讨论798文创区基本情况"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "讨论大霄发视频暗示市场见底，散户仍在交筹码，讨论其直播频率与行情节点关系。",
+    "sentiment": "positive",
+    "key_opinions": ["大霄高强度直播预示重大节点", "散户不交筹码抛压也是坏事", "分歧出现是好事"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "讨论AI发展潜力，从AI电影、AI破解游戏到AGI颠覆行业的争议。",
+    "sentiment": "mixed",
+    "key_opinions": ["AI电影可能冲击传统院线", "AI炒作目标是实现AGI", "当前AI作品上限仅短剧水平"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "讨论国家队（狗队）资金充足，政策讲话后市场反转，质疑主力刻意极限施压。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队弹药充足随时可拉", "政策讲话是反转催化剂", "极限施压后突拉是惯用手法"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "科技股轮动启动，电力股（华能、华电国际）大跌，讨论切换到科技板块。",
+    "sentiment": "mixed",
+    "key_opinions": ["资金从电力切换到科技", "大唐发电约等于0.5倍做多科技", "电力明年再看"],
+    "mentioned_stocks": ["华能国际", "华电国际", "大唐发电", "创业板ETF"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论中国平安走势稳健，股息率约5%，处于历史低位有布局价值。",
+    "sentiment": "positive",
+    "key_opinions": ["平安股息率5%且走势稳健", "保险股处于历史低位可布局", "年初高位到年中低位再到回升"],
+    "mentioned_stocks": ["中国平安", "新华保险", "伊利股份"]
+  },
+  {
+    "index": 15,
+    "summary": "上周五买入红利股，犹豫是否获利了结，回复建议落袋为安。",
+    "sentiment": "mixed",
+    "key_opinions": ["落袋为安永远没错", "红利股短线获利可了结"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "暴论称国家队是最大庄家，利用股灾救市循环赚取巨额差价。",
+    "sentiment": "negative",
+    "key_opinions": ["国家队是市场最大庄家", "利用股灾救市循环赚万亿差价", "赚取差价可覆盖地方债"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "期待AI解决可控核聚变和常温超导，讨论两者面临的理论与材料瓶颈。",
+    "sentiment": "positive",
+    "key_opinions": ["AI突破加速科技发展", "可控核聚变是工程问题", "常温超导是材料问题"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "创业板ETF大单获利盘早盘出逃，散户疯狂接盘，讨论后续风险。",
+    "sentiment": "negative",
+    "key_opinions": ["大资金出货散户接盘危险", "连涨5天后追高易套山顶", "国家队仍在加仓"],
+    "mentioned_stocks": ["创业板ETF", "588170"]
+  },
+  {
+    "index": 19,
+    "summary": "下午开盘跳涨，讨论是否A杀还是继续拉升，多数人看多下午行情。",
+    "sentiment": "positive",
+    "key_opinions": ["上午想走的已走下午可拉升", "短期不可能再跌", "关注晚间美股走势影响"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "火电仓位获利了结后10%现金，讨论资金投向创业板ETF、光模块ETF或588170。",
+    "sentiment": "mixed",
+    "key_opinions": ["火电获利后转投科技", "省事就买创业板ETF", "电力补涨在即不必急"],
+    "mentioned_stocks": ["华电辽能", "大唐发电", "创业板ETF", "光模块ETF", "588170"]
+  },
+  {
+    "index": 21,
+    "summary": "大霄早上发击鼓和鸡叫视频，网友解读为看多信号，暗示今日大阳线。",
+    "sentiment": "positive",
+    "key_opinions": ["大霄视频暗示看多市场", "击鼓进军鸡叫代表天亮", "3600是起点目标4000"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "588170（科创芯片ETF）涨幅达40个点，关注能否超过6月月线高点。",
+    "sentiment": "positive",
+    "key_opinions": ["588170涨幅已40个点惊人", "关注能否突破6月高点"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 23,
+    "summary": "连续两日情绪指数100的极端行情，讨论后续走势和半仓现金操作困境。",
+    "sentiment": "mixed",
+    "key_opinions": ["情绪连续100极罕见需谨慎", "要信早信别犹豫", "半仓难受可买红利对冲"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "持有大唐发电错过牛市行情，电力股定增压价腰斩后仍不涨，懊悔未换仓。",
+    "sentiment": "negative",
+    "key_opinions": ["大唐发电定增压价难回本", "换到科技两天赚10%", "暖冬电力业绩预计难看"],
+    "mentioned_stocks": ["大唐发电", "中际旭创", "胜宏科技"]
+  },
+  {
+    "index": 25,
+    "summary": "展望2027年牛市，看好机器人板块出现类似中际旭创的大牛股。",
+    "sentiment": "positive",
+    "key_opinions": ["看好机器人板块出大牛股", "宇树可能创新高", "无业绩支撑难出第二个中际"],
+    "mentioned_stocks": ["中际旭创", "宇树科技"]
+  },
+  {
+    "index": 26,
+    "summary": "推荐买入九阳（豆浆机概念总龙头），认为短期仍有上涨空间。",
+    "sentiment": "positive",
+    "key_opinions": ["九阳是总龙头值得买入", "短线仍有上涨空间"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 27,
+    "summary": "感叹一买就涨到顶部，下午买入时已来不及满仓。",
+    "sentiment": "mixed",
+    "key_opinions": ["买入后即拉升没买够", "追涨时机把握困难"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "认为此波反弹应拿到50个点收益再下车，讨论大五浪和科创翻倍预期。",
+    "sentiment": "positive",
+    "key_opinions": ["反弹目标至少50个点收益", "大五浪行情科创至少翻倍", "易中天本周已超50点"],
+    "mentioned_stocks": ["科创ETF"]
+  },
+  {
+    "index": 29,
+    "summary": "讨论全筑股份10天8板炒作逻辑，可能涉及算力概念，庄股属性强。",
+    "sentiment": "mixed",
+    "key_opinions": ["全筑股份炒算力或地产概念", "庄股属性明显风险高", "异动监控后或有入手机会"],
+    "mentioned_stocks": ["全筑股份", "北纬科技"]
+  },
+  {
+    "index": 30,
+    "summary": "临近收盘突然拉升引发讨论，是鱼钩还是真拉起，关注下午走势。",
+    "sentiment": "mixed",
+    "key_opinions": ["午前拉升疑似鱼钩", "三根大阳有望冲击4000点", "关注韩国市场走势影响"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "反思历史轮回，疯狂拉科技半导体后是否又会一地鸡毛。",
+    "sentiment": "negative",
+    "key_opinions": ["科技半导体拉高后恐一地鸡毛", "长远看都会回归基本面", "短线吃多少先吃多少"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "华为+机器人概念股集体爆发，拓维、常山、福莱等大涨，讨论行情持续性。",
+    "sentiment": "positive",
+    "key_opinions": ["华为链和机器人双C领涨", "机器人可能多次毕业照", "宇树顶利空带头冲锋"],
+    "mentioned_stocks": ["拓维信息", "常山北明", "福莱新材", "凡拓数创", "宇树科技"]
+  },
+  {
+    "index": 33,
+    "summary": "踏空卖飞者集思广益讨论思特威投资机会。",
+    "sentiment": "mixed",
+    "key_opinions": ["踏空者寻找新的入场标的", "思特威值得研究"],
+    "mentioned_stocks": ["思特威"]
+  },
+  {
+    "index": 34,
+    "summary": "上午小赚250元，感叹利润微薄，讨论踏空现象普遍。",
+    "sentiment": "mixed",
+    "key_opinions": ["行情大涨但个人获利微薄", "踏空人多反而可能继续涨", "重仓科技股仍需涨停回本"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 35,
+    "summary": "半小时成交8000亿巨量但未能普涨，讨论放量滞涨和套牢盘压力。",
+    "sentiment": "negative",
+    "key_opinions": ["巨量放量却无法普涨", "五个月趋势难以一天扭转", "越涨越卖的高换手阶段"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "空仓者面对连续大涨产生FOMO焦虑，讨论是否追高入场。",
+    "sentiment": "mixed",
+    "key_opinions": ["空仓踏空焦虑但至少不亏", "可低点分批买入两三成", "至少会涨到4000点"],
+    "mentioned_stocks": ["华虹半导体", "中韩半导体ETF"]
+  },
+  {
+    "index": 37,
+    "summary": "认为牛市回归确认，量价配合健康，关注明天走势延续性。",
+    "sentiment": "positive",
+    "key_opinions": ["量价健康牛市回归", "小作文限制净卖出", "当反弹做少赚不是亏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "九阳股份（豆浆机概念）持续强势，被称为跨年龙和总龙头。",
+    "sentiment": "positive",
+    "key_opinions": ["九阳是跨年总龙头九条命", "大盘涨跌它都涨真牛", "豆浆机概念持续炒作"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 39,
+    "summary": "上午走势超预期，开盘即卖错失午后拉升，懊悔不已。",
+    "sentiment": "negative",
+    "key_opinions": ["开盘卖出错失大涨", "午后强势超预期"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "今日成交额预计突破两万亿，确认中期反弹，讨论放量走势意义。",
+    "sentiment": "positive",
+    "key_opinions": ["成交额两万亿确认中期反弹", "放量大涨在牛市中不必跑", "二号讲话后至少几天行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "分享鸿蒙开源大会和星光盛典两则消息，涉及华为概念炒作和利好出货风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["鸿蒙星光盛典可能借利好出货", "华为链国产替代不受外围影响", "短线思维卖飞不被套"],
+    "mentioned_stocks": ["常山北明"]
+  },
+  {
+    "index": 42,
+    "summary": "踏空者疯狂买入托住指数，市场生机勃勃，呼吁不要砸盘。",
+    "sentiment": "positive",
+    "key_opinions": ["踏空资金托住指数上涨", "牛回速归大家都在买", "指数跟涨赶上行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "犹豫现在还是收盘后庆祝，对今日上涨表示兴奋。",
+    "sentiment": "positive",
+    "key_opinions": ["今日大涨值得庆祝", "犹豫开香槟时机"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "技术分析认为海外链估值偏高，国产链相对便宜，讨论两者投资逻辑。",
+    "sentiment": "mixed",
+    "key_opinions": ["海外链按计算器算利润估值偏高", "国产链无利润但不怕外部封锁", "国产链本质是情绪投机"],
+    "mentioned_stocks": ["中际旭创"]
+  },
+  {
+    "index": 45,
+    "summary": "讨论周一高开后走势判断，提醒持仓者不要乱操作，关注板块选择。",
+    "sentiment": "positive",
+    "key_opinions": ["高开下砸尾盘会拉起", "乱操作低卖高买最危险", "10cm股高开溢价是必然"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "润和软件、常山北明等华为概念股重现两年前行情，感叹历史轮回。",
+    "sentiment": "positive",
+    "key_opinions": ["华为昇腾炒的还是老标的", "行情像重回2024年2月", "跨年龙还是老面孔"],
+    "mentioned_stocks": ["润和软件", "常山北明", "克来机电"]
+  },
+  {
+    "index": 47,
+    "summary": "欣赏今日股市K线走势漂亮，赞叹股市的线条美学。",
+    "sentiment": "positive",
+    "key_opinions": ["K线走势非常漂亮", "股市具有视觉美感"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "从创业板ETF切换到588170，讨论宁德时代被杀估值和两头配置策略。",
+    "sentiment": "mixed",
+    "key_opinions": ["创业板被大权重绑架不灵活", "588170与创业板存在轮动", "宁德时代被计价业绩大幅下滑"],
+    "mentioned_stocks": ["创业板ETF", "588170", "宁德时代"]
+  }
+]
+```
