@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "投资者亏损后遭喷，以庄子寓言反思投资心态，分享感悟与思考",
+    "sentiment": "negative",
+    "key_opinions": ["亏损后被喷感到委屈，冷静反思投资", "分享庄子寓言比喻投资心态", "多数网友表达支持和鼓励"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论高开是否要遵循祖训（高开就卖）的交易策略",
+    "sentiment": "mixed",
+    "key_opinions": ["高开就走是祖训，但总有一次会卖飞", "底部一直按祖训操作会错失机会", "除非开得过分高否则不动较稳妥"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "对比A股妖股炒法与美股妖股（如游戏驿站），讨论全球投机炒作现象",
+    "sentiment": "mixed",
+    "key_opinions": ["美股也有大量妖股，一天涨200%常见", "GME是散户联合绞杀机构，九阳是击鼓传花", "美股妖股流动性差，A股机制利于大资金收割"],
+    "mentioned_stocks": ["九阳", "游戏驿站(GME)", "脑再生科技", "尚乘数科"]
+  },
+  {
+    "index": 4,
+    "summary": "基金美女经理闫思倩投诉财经大V，引发对基金经理收费与能力的批评",
+    "sentiment": "negative",
+    "key_opinions": ["基金经理亏损却投诉批评者，引发众怒", "管理费照收不误，应改为KPI考核", "持仓信威通信等垃圾股，业绩差"],
+    "mentioned_stocks": ["鹏华基金", "信威通信", "工商银行"]
+  },
+  {
+    "index": 5,
+    "summary": "A股反弹预期高涨，讨论三个香港人梗，准备周一抢筹",
+    "sentiment": "positive",
+    "key_opinions": ["准备好麻袋装钱，情绪高涨", "跌久后反弹预期强", "竞价涨停抢筹的冲动明显"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "某金融博主开千元会员半天卖两千份，引发割韭菜讨论",
+    "sentiment": "negative",
+    "key_opinions": ["卖会员比炒股稳赚不赔", "傻子太多骗子太少", "部分人认为会员确有干货能少亏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "询问国内是否禁止买美股，讨论投资渠道限制问题",
+    "sentiment": "mixed",
+    "key_opinions": ["散户想买没人管但很麻烦", "私募机构有美股投资牌照", "外汇问题和手续费限制了普通投资者"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "讨论AI影视发展前景，认为AI电影冲击不亚于无声到有声",
+    "sentiment": "mixed",
+    "key_opinions": ["AI电影可能是颠覆级创新", "现阶段AI上限只是短剧水平", "AI炒作目标是实现AGI颠覆全行业"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "讨论新闻报道借钱炒股，涉及保证金下调和杠杆问题",
+    "sentiment": "mixed",
+    "key_opinions": ["融资就是场内加杠杆", "爆仓太多，降低保证金防踩踏", "还能加杠杆的可以趁机冲锋"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "龙哥（知名游资）周五卖出新易盛2亿，讨论其操作动向",
+    "sentiment": "mixed",
+    "key_opinions": ["龙哥周五从新易盛卖出2亿元上榜", "东山能否再起引发讨论", "游资动向成为市场关注焦点"],
+    "mentioned_stocks": ["新易盛", "东山精密"]
+  },
+  {
+    "index": 11,
+    "summary": "假设是国家队周一如何操作，讨论7000亿弹药的使用策略",
+    "sentiment": "mixed",
+    "key_opinions": ["高抛低吸策略较合理，趋势向上", "直接高开低走闷死多头再吸筹的可能", "涨不动等回落，跌就托底，减少出手"],
+    "mentioned_stocks": ["券商ETF"]
+  },
+  {
+    "index": 12,
+    "summary": "李大霄批评救市不够果断成了添油战术，讨论国家队出手时机",
+    "sentiment": "mixed",
+    "key_opinions": ["之前磨磨唧唧没决心，打成添油战术", "最绝望时才来救属于内行操作", "大霄直播内容受关注但多调侃"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "人民日报发文稳市，讨论政策救市信心与量化抢筹问题",
+    "sentiment": "mixed",
+    "key_opinions": ["高开别低走才能建立信心", "量化抢筹太猛，一天干完一周的事", "希望全力救市不要步楼市后尘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "讨论周一行情走势，认为已持仓者无需看盘，警惕乱操作",
+    "sentiment": "positive",
+    "key_opinions": ["高开下砸尾盘会拉起来，加仓点在上影线", "最大危险是低卖高买乱操作", "10cm股票周五有一堆等溢价"],
+    "mentioned_stocks": ["创业板ETF", "银行股"]
+  },
+  {
+    "index": 15,
+    "summary": "黑神话悟空制作人冯骥谈AI冲击，讨论AI对就业和分配的影响",
+    "sentiment": "negative",
+    "key_opinions": ["不对分配下手将走向赛博朋克", "大厂不会把利润分给普通人", "支持UBI全民基本收入的讨论"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "假设立下不买科技的毒誓，周一如何选择股票，列举多个方向",
+    "sentiment": "mixed",
+    "key_opinions": ["可选传统基建、银行、能源等非科技", "买证券复刻924行情也是一种选择", "德明利被认为不算科技股"],
+    "mentioned_stocks": ["德明利", "大秦铁路", "建设银行", "三峡能源", "百合花", "中国巨石", "贵州茅台", "东方财富", "588170"]
+  },
+  {
+    "index": 17,
+    "summary": "手握非热门板块踏空感十足，担心周一没有高开溢价",
+    "sentiment": "negative",
+    "key_opinions": ["拿老东西被ETF被动带起来，踏空感强", "半导体、海外科技和华为系是主线", "考虑切换到芯片ETF"],
+    "mentioned_stocks": ["宁德时代", "中际旭创", "易中天(光模块)"]
+  },
+  {
+    "index": 18,
+    "summary": "评价某科技ETF持仓配置和流动性，讨论其投资价值",
+    "sentiment": "mixed",
+    "key_opinions": ["持仓覆盖光模块、PCB、算力等，较全面", "成交额偏低，流动性风险存在", "建议不如直接买成长ETF"],
+    "mentioned_stocks": ["宁德时代", "科技ETF"]
+  },
+  {
+    "index": 19,
+    "summary": "讨论明天麻袋装什么，暗示反弹中赚钱还是被套",
+    "sentiment": "mixed",
+    "key_opinions": ["有仓位的装钱，没仓位的装人", "海峡关闭消息引发担忧", "情绪好的时候无视利空"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "主张反弹不拿50个点不下车，讨论大五浪和科创翻倍预期",
+    "sentiment": "positive",
+    "key_opinions": ["大五浪行情至少50个点收益", "科创至少翻倍，龙头三倍起步", "警惕筹码被骗走，网络诈骗"],
+    "mentioned_stocks": ["易中天(光模块)"]
+  },
+  {
+    "index": 21,
+    "summary": "劝告控制仓位不要梭哈，分享追高被套的教训",
+    "sentiment": "mixed",
+    "key_opinions": ["可以少赢但别输，控制仓位谨慎操作", "散户赢多次无所谓，输一次难翻身", "战略乐观战术谨慎"],
+    "mentioned_stocks": ["中际旭创", "创业板ETF"]
+  },
+  {
+    "index": 22,
+    "summary": "分享光模块大神死拿亏损的案例，警示产业逻辑不能代替止损",
+    "sentiment": "negative",
+    "key_opinions": ["产业逻辑正确不代表可以死拿不卖", "从一个小目标亏损到只剩两成", "知行合一很难，人性弱点难克服"],
+    "mentioned_stocks": ["光模块"]
+  },
+  {
+    "index": 23,
+    "summary": "情绪激动准备周一开盘追入，讨论买还是卖的抉择",
+    "sentiment": "positive",
+    "key_opinions": ["放手一搏不顾虑太多，追涨情绪强烈", "错过机会这辈子就这样了", "有人已挂涨停单抢筹码"],
+    "mentioned_stocks": ["创业板ETF", "科创半导体ETF", "588170"]
+  },
+  {
+    "index": 24,
+    "summary": "论坛访问卡顿严重，疑似被量化agent大量爬取数据",
+    "sentiment": "negative",
+    "key_opinions": ["所有板块都卡，从昨晚开始", "被agent爬楼导致论坛崩溃", "app和网页均受影响"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "讨论三个香港人梗未出现，分析市场情绪偏保守",
+    "sentiment": "mixed",
+    "key_opinions": ["大家其实没底都在赌", "只涨科技是反弹，普涨才可能反转", "能撑到周二不破周五高点算成功"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "探讨近年大票收益高于小票的原因，分析市场结构变化",
+    "sentiment": "mixed",
+    "key_opinions": ["机构抱团大票，小票流动性差难出货", "小票仍然强于大票但风险巨大", "市场成熟化，小票需讲故事和数据"],
+    "mentioned_stocks": ["易中天(光模块)"]
+  },
+  {
+    "index": 27,
+    "summary": "后悔买东山只有10cm涨幅，算账对比创业板20cm差距巨大",
+    "sentiment": "negative",
+    "key_opinions": ["10cm和20cm复利差距极大", "5月份疯狂氛围就是这样开始的", "北交所30cm差距更大"],
+    "mentioned_stocks": ["东山精密", "剑桥科技", "长飞光纤"]
+  },
+  {
+    "index": 28,
+    "summary": "高盛给宇树科技卖出评级目标347元，讨论机器人板块前景",
+    "sentiment": "negative",
+    "key_opinions": ["高盛卖出评级利空机器人板块", "宇树AI差异化能力落后于同行", "机器人题材已完成使命"],
+    "mentioned_stocks": ["宇树科技", "特斯拉", "赛力斯", "福莱新材"]
+  },
+  {
+    "index": 29,
+    "summary": "讨论九阳豆浆机妖股是否掌握内幕，调侃其K线走势",
+    "sentiment": "mixed",
+    "key_opinions": ["九阳K线走势反常疑似有内幕", "调侃豆浆机转型光刻机/时光机", "九阳公司本身挺赶潮流"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 30,
+    "summary": "周五涨停后终于有心情消费，讨论股市反弹对消费情绪的提振",
+    "sentiment": "positive",
+    "key_opinions": ["涨停后终于舍得线下消费", "A股把人变成鬼，涨停够一年消费", "大环境未好转仍难放开消费"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "讨论美股23小时交易对A股和港股流动性的影响",
+    "sentiment": "mixed",
+    "key_opinions": ["23小时交易对大A影响有限，主要影响港股", "真要去美股的早就去了", "利好量化指标减少对韩国市场的依赖"],
+    "mentioned_stocks": ["海力士ADR"]
+  },
+  {
+    "index": 32,
+    "summary": "更期待收盘后看大家情绪，调侃论坛氛围和串子",
+    "sentiment": "mixed",
+    "key_opinions": ["更想看收盘后大家的情绪反应", "论坛活人明显变少", "串子发帖水平很高"],
+    "mentioned_stocks": ["德明利"]
+  },
+  {
+    "index": 33,
+    "summary": "讨论今年跨年龙会是哪只股票，各路猜测热闹非凡",
+    "sentiment": "mixed",
+    "key_opinions": ["江波龙、金牛、九阳等被提名", "588170 ETF板到过年的说法", "跨年龙话题激发市场想象"],
+    "mentioned_stocks": ["江波龙", "工商银行", "九阳", "588170", "德龙汇能"]
+  },
+  {
+    "index": 34,
+    "summary": "马斯克称大集群算力涨价小集群降价，讨论AI算力赢家通吃趋势",
+    "sentiment": "mixed",
+    "key_opinions": ["大集群涨价小集群降价，赢家通吃", "scaling law有效，算力需求无限", "Leopold报告看空英伟达看多SpaceX"],
+    "mentioned_stocks": ["英伟达", "阿斯麦", "SpaceX"]
+  },
+  {
+    "index": 35,
+    "summary": "假设是游资周一会如何操作，讨论游资行为和市场博弈",
+    "sentiment": "mixed",
+    "key_opinions": ["高开就砸，量能延续就买回来", "游资在国家和机构面前无定价权", "找周五20cm首板干就完事"],
+    "mentioned_stocks": ["九阳", "588170"]
+  },
+  {
+    "index": 36,
+    "summary": "用漫画类比当前市场心情，讨论明天高开低走的可能性",
+    "sentiment": "mixed",
+    "key_opinions": ["场外怕踏空，场内想跑，套牢想T", "明天必然高开不然怎么套人", "有人满仓半年准备先减仓"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "分析华兰生物投资价值，讨论其安全垫和防御属性",
+    "sentiment": "mixed",
+    "key_opinions": ["估值回落至2018年区间，安全垫高", "股息超过利润不可持续", "血制品行业壁垒高，防御底仓选择"],
+    "mentioned_stocks": ["华兰生物", "派林生物"]
+  },
+  {
+    "index": 38,
+    "summary": "号召一股不卖让量化追高抬轿，讨论持仓策略和趋势",
+    "sentiment": "positive",
+    "key_opinions": ["绝不卖筹码让量化机构接盘", "趋势票跌破10日线再撤", "一个月左右见顶后会高位出货"],
+    "mentioned_stocks": ["常山北明(赵子龙)", "华胜天成"]
+  },
+  {
+    "index": 39,
+    "summary": "讨论证券股是否有望上涨，分析估值和基本面",
+    "sentiment": "mixed",
+    "key_opinions": ["证券板块PB十年百分位仅3%，处于历史低位", "券商费用下降预期悲观，需股息率支撑", "证券只比924高15个点，下跌空间有限"],
+    "mentioned_stocks": ["广发证券", "国泰君安"]
+  },
+  {
+    "index": 40,
+    "summary": "论坛乐观情绪过度发酵令人PTSD，警惕历史重演",
+    "sentiment": "negative",
+    "key_opinions": ["乐观情绪失去理智，谨慎声音被同化", "每次这种狂欢总没好事", "踏空只是少赚，接盘是大亏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "情绪兴奋盼着开盘，类比924行情的期待与担忧",
+    "sentiment": "positive",
+    "key_opinions": ["兴奋到要吃褪黑素才能睡着", "大霄认为力度类似但市场条件不同", "警惕变成10.8那样高开低走"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "讨论国家队提高抗狙击能力，隐藏交易数据引发不满",
+    "sentiment": "negative",
+    "key_opinions": ["国家队交易数据不公开引发质疑", "跟取消南北向数据一样恶心", "台股能看外资买卖，国内做不到"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "欣赏华为昇腾AI标卡做工，讨论其硬件品质和市场预期",
+    "sentiment": "positive",
+    "key_opinions": ["做工看起来确实不错", "典型高端训练卡布局", "肉眼看芯片判断质量很有趣"],
+    "mentioned_stocks": ["华为昇腾"]
+  },
+  {
+    "index": 44,
+    "summary": "前OpenAI研究员密信称Anthropic将成最赚钱公司，引发争议",
+    "sentiment": "negative",
+    "key_opinions": ["Leopold报告被多数人质疑不可信", "看多新云看空英伟达逻辑矛盾", "小行星采矿预测太离谱"],
+    "mentioned_stocks": ["Anthropic", "英伟达", "台积电", "阿斯麦", "特斯拉", "黄金"]
+  },
+  {
+    "index": 45,
+    "summary": "讨论周五突击拉盘是否意在打懵量化，分析各方资金动向",
+    "sentiment": "mixed",
+    "key_opinions": ["主动预判型量化没接住第一棒", "国家队打量化一个措手不及", "10%量化、30%散户、50%国家队没上车"],
+    "mentioned_stocks": ["创业板ETF", "银行股"]
+  },
+  {
+    "index": 46,
+    "summary": "纠结周一开盘能否追高买入，又怕踏空又怕被套",
+    "sentiment": "mixed",
+    "key_opinions": ["高开不买，回踩稳住再买", "个个都觉得高开反而有点慌", "浮盈加仓重仓猛干的冲动"],
+    "mentioned_stocks": ["银行股"]
+  },
+  {
+    "index": 47,
+    "summary": "转播李大霄直播精选，命名正名底并对比924行情差异",
+    "sentiment": "mixed",
+    "key_opinions": ["政策底已确认但与924有本质区别", "当前PE和杠杆水平均高于924", "调整仅半年而非三年"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "从主板角度分析应有一段反弹，10cm股票刚从新低反弹",
+    "sentiment": "positive",
+    "key_opinions": ["周五是救流动性不是给大家赚钱", "主板10cm股票刚出ICU只反弹一天", "双创20cm涨太多不应追，主板有机会"],
+    "mentioned_stocks": ["光迅科技", "东山精密", "生益科技", "兆易创新"]
+  },
+  {
+    "index": 49,
+    "summary": "讨论中概股是否还有机会，分析港股和中概投资价值",
+    "sentiment": "negative",
+    "key_opinions": ["短期中概难与双创拼涨幅", "恒科比中概好，能蹭AI概念", "等明年一季度再看，现在只买底仓"],
+    "mentioned_stocks": ["腾讯", "阿里", "恒生科技指数"]
+  },
+  {
+    "index": 50,
+    "summary": "论坛看涨情绪一边倒引发担忧，用技术分析判断将继续上涨",
+    "sentiment": "mixed",
+    "key_opinions": ["论坛太一致了反而害怕", "高开低走后究极爆拉的剧本", "12月还有会议加息年报等多重因素"],
+    "mentioned_stocks": ["588170"]
+  }
+]
+```
