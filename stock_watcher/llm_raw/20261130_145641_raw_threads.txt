@@ -1,0 +1,312 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "黄金短期目标达成后进入震荡区间，讨论后续走势及影响因素",
+    "sentiment": "mixed",
+    "key_opinions": ["黄金短期目标已达成，大概率横盘震荡", "外部因素众多，走势不确定性高", "开采成本支撑，大幅下跌概率低"],
+    "mentioned_stocks": ["黄金", "伦敦金"]
+  },
+  {
+    "index": 2,
+    "summary": "讨论拓维信息与常山北明哪个是华为昇腾链龙头",
+    "sentiment": "mixed",
+    "key_opinions": ["常山北明封单最多但有独食嫌疑", "拓维是昇腾龙头但封单较少", "华胜天成作为容量票也是选项"],
+    "mentioned_stocks": ["拓维信息", "常山北明", "润和软件", "华胜天成", "真视通", "证通电子"]
+  },
+  {
+    "index": 3,
+    "summary": "沪电股份在行情好时反而弱势，讨论其基本面和资金风格",
+    "sentiment": "mixed",
+    "key_opinions": ["沪电跌的少所以弹的少，修复力度有限", "机构主导走稳健风格", "生益科技后续可能反超沪电"],
+    "mentioned_stocks": ["沪电股份", "生益科技"]
+  },
+  {
+    "index": 4,
+    "summary": "讨论159516与588170两只ETF差价扩大现象",
+    "sentiment": "mixed",
+    "key_opinions": ["半导体可能放缓，差价会收敛", "ETF溢价最终都会补回", "170不可能天天涨停"],
+    "mentioned_stocks": ["159516", "588170"]
+  },
+  {
+    "index": 5,
+    "summary": "大盘连续上涨后讨论明天能否继续收阳",
+    "sentiment": "positive",
+    "key_opinions": ["多头氛围浓厚，继续看涨", "攻3700点目标", "连阳可能持续，至少不是大阴棒就行"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "探讨AI安全板块投资价值和题材空间",
+    "sentiment": "mixed",
+    "key_opinions": ["AI安全可提前埋伏等题材发酵", "当前板块缺乏独立性跟随双创", "中美博弈背景下题材空间大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "踏空者渴望补仓，行情连续拉升引发FOMO情绪",
+    "sentiment": "positive",
+    "key_opinions": ["行情强势想补仓机会多", "ETF即将涨停", "FOMO情绪浓厚再不买买不到"],
+    "mentioned_stocks": ["ETF"]
+  },
+  {
+    "index": 8,
+    "summary": "哔哩哔哩走势拖后腿，吐槽公司管理层战略问题",
+    "sentiment": "negative",
+    "key_opinions": ["B站管理层搞男团综艺分心业务", "长视频基本盘被短视频分心", "公司治理混乱拖累股价"],
+    "mentioned_stocks": ["哔哩哔哩"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论本轮反弹行情能持续多久",
+    "sentiment": "mixed",
+    "key_opinions": ["乐观者认为至少持续一周以上", "悲观者觉得明天就开始回调", "有大回调后创新高的预期"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "韩国股市尾盘突然拉升，讨论MSCI调仓影响",
+    "sentiment": "mixed",
+    "key_opinions": ["MSCI调整导致尾盘异动", "韩国尾盘竞价经常上下乱跳", "A股尾盘也会受MSCI影响"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "周围朋友回本跑路，讨论是正确还是错误的决策",
+    "sentiment": "mixed",
+    "key_opinions": ["回本跑路没错，落袋为安", "散户回本就跑说明行情还要涨", "别FOMO追高再回来就行"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "两天回血二十多个点，讨论是否应该减仓",
+    "sentiment": "mixed",
+    "key_opinions": ["回血多想减仓落袋为安", "多数人建议不减甚至加仓", "明天再考虑减仓更合理"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "大盘连续上涨两天，股民感慨不适应但还没回本",
+    "sentiment": "mixed",
+    "key_opinions": ["连续上涨仍差2个多点回本", "被市场调教后不适应连续上涨", "部分人还差10个点回本"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "银行板块承压下跌，资金转向科技进攻",
+    "sentiment": "negative",
+    "key_opinions": ["宇宙行跌破8元关口", "尾盘想拉银行冲3674", "招商银行跌到39可考虑接盘"],
+    "mentioned_stocks": ["工商银行", "招商银行"]
+  },
+  {
+    "index": 15,
+    "summary": "中芯国际周线反弹30个点但月线仍为绿",
+    "sentiment": "mixed",
+    "key_opinions": ["周线大幅反弹但月线仍绿", "月线转红需涨到4000点", "月线差2-3个点有望翻红"],
+    "mentioned_stocks": ["中芯国际"]
+  },
+  {
+    "index": 16,
+    "summary": "讨论今天行情是否已是第17个奇迹日",
+    "sentiment": "mixed",
+    "key_opinions": ["行情极其强势FOMO资金难上车", "涨得够多了该分化了", "踏空不应无脑唱空"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "11月结算日，讨论本月能否红盘收官",
+    "sentiment": "mixed",
+    "key_opinions": ["上月被杀一整场本月终于回血", "有资金就买无资金空仓策略被称赞", "部分人本月仍亏但今日大涨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "大盘异常强劲，追高仍有利润",
+    "sentiment": "positive",
+    "key_opinions": ["追高还能赚钱说明市场极强", "大资金砸不动说明承接力强", "这次行情确实不一样"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "东山精密换手率远高于同类光模块股票，筹码结构差",
+    "sentiment": "negative",
+    "key_opinions": ["东山精密13%换手筹码太烂", "下跌中抄底的太多导致筹码分散", "相比同行换手率异常高"],
+    "mentioned_stocks": ["东山精密", "剑桥科技"]
+  },
+  {
+    "index": 20,
+    "summary": "尾盘FOMO资金涌入，空头被逼仓",
+    "sentiment": "positive",
+    "key_opinions": ["后排涨停资金涌向前排龙头", "做空期指者近期爆仓", "观望资金被迫入场保仓位"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "建议今天就此收尾，FOMO资金等回调再入场",
+    "sentiment": "mixed",
+    "key_opinions": ["把上涨空间留给未来", "FOMO资金建议等调整时进", "机会来了要敢进"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "讨论红利板块持有者当前状态和策略",
+    "sentiment": "mixed",
+    "key_opinions": ["红利是压舱石适合长持", "跳到科技容易两头挨揍", "部分人减红利转科技"],
+    "mentioned_stocks": ["中国神华", "创业板ETF"]
+  },
+  {
+    "index": 23,
+    "summary": "华为链继续领涨，半导体暂时歇息，讨论华为概念真实性",
+    "sentiment": "mixed",
+    "key_opinions": ["华为概念多为情绪炒作难兑现利润", "昇腾供应商毛利低账期长", "中芯国际今天表现弱"],
+    "mentioned_stocks": ["中芯国际"]
+  },
+  {
+    "index": 24,
+    "summary": "推荐投资书籍，讨论国家队操盘理念",
+    "sentiment": "positive",
+    "key_opinions": ["国家队资金能长线玩散户难比", "国家意志要恢复市场信心", "跌了筹码更香的逆向思维"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "讨论年底4300点小作文的可信度",
+    "sentiment": "mixed",
+    "key_opinions": ["股民容易被小作文忽悠", "目前成交量冲不过去", "需要美联储不加息国内降息才信"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "悲观者认为牛市一天结束，但反驳者认为行情未结束",
+    "sentiment": "mixed",
+    "key_opinions": ["悲观者认为牛市结束回到熊市", "反驳者说看多帖子说明还有行情", "至少还能再看两天"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "怀念中钨高新夏天的表现",
+    "sentiment": "negative",
+    "key_opinions": ["怀念中钨高新过去的强势表现", "双轮驱动策略曾有效"],
+    "mentioned_stocks": ["中钨高新"]
+  },
+  {
+    "index": 28,
+    "summary": "放量平开讨论市场格局变化可能性",
+    "sentiment": "mixed",
+    "key_opinions": ["可能变为熊短牛短震荡行情", "量化加速行情急涨急跌", "成交量破两万亿熊市可能缩短"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "创业板操作四战全败的自嘲与复盘",
+    "sentiment": "negative",
+    "key_opinions": ["创业板四次操作全部亏损", "部分日期有盈利但仓位不够", "下周一会不会不一样待观察"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 30,
+    "summary": "从创业板撤出切换到588170，讨论宁德时代和创业板问题",
+    "sentiment": "mixed",
+    "key_opinions": ["创业板大票绑架指数令人头疼", "宁德时代被杀估值明年利润腰斩", "170和创业板轮动"],
+    "mentioned_stocks": ["创业板ETF", "588170", "宁德时代", "159516"]
+  },
+  {
+    "index": 31,
+    "summary": "讨论下午还有哪些板块方向待涨可布局",
+    "sentiment": "positive",
+    "key_opinions": ["恒生科技被深套可考虑", "券商保险在低位有补涨机会", "消费电子可埋伏等待"],
+    "mentioned_stocks": ["券商", "证券ETF", "恒生科技"]
+  },
+  {
+    "index": 32,
+    "summary": "只要涨起来就不愁增量资金入场",
+    "sentiment": "positive",
+    "key_opinions": ["涨了就会吸引资金入场"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "重仓CPO和PCB龙头股的决心与讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["满仓满融单吊科技风险极高", "胜宏科技与中际旭创是两大龙头", "盈亏同源赌一波反弹"],
+    "mentioned_stocks": ["胜宏科技", "中际旭创", "新易盛", "沪电股份", "生益科技"]
+  },
+  {
+    "index": 34,
+    "summary": "易中天（新易盛等）涨20cm后大家觉得涨幅不够",
+    "sentiment": "mixed",
+    "key_opinions": ["涨20cm后很难继续猛拉", "两天蹬40cm后可能震荡数月", "从低点150涨上来已很多"],
+    "mentioned_stocks": ["新易盛", "中际旭创", "天孚通信"]
+  },
+  {
+    "index": 35,
+    "summary": "散户如同猎物被大资金围猎的市场生态讨论",
+    "sentiment": "negative",
+    "key_opinions": ["散户被大资金操控如猎物入陷阱", "增量资金未真正进来", "成交量虚高实际新增不多"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "PCB大中小票全部买入布局",
+    "sentiment": "positive",
+    "key_opinions": ["PCB大中小票全买押注板块", "生益沪电金安南亚超声东山都买", "胜宏Q3业绩miss不敢下手"],
+    "mentioned_stocks": ["生益科技", "沪电股份", "金安国纪", "南亚新材", "超声电子", "东山精密", "胜宏科技"]
+  },
+  {
+    "index": 37,
+    "summary": "银行板块今日遭遇下跌抱摔",
+    "sentiment": "negative",
+    "key_opinions": ["银行高位接盘者被打脸", "股息率越跌越高长期有利", "科技与银行左右互博"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 38,
+    "summary": "想卖出的冲动达到巅峰，讨论止盈策略",
+    "sentiment": "mixed",
+    "key_opinions": ["卖飞带利润都是对的", "可以卖1/5压制冲动", "卖出心态是赚钱的魔法"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "行情大涨头晕目眩，表达兴奋情绪",
+    "sentiment": "positive",
+    "key_opinions": ["行情大涨令人兴奋"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "下午开盘感觉不对跑路，讨论妖股方向",
+    "sentiment": "mixed",
+    "key_opinions": ["下午开盘走弱导致部分人跑路", "高开低走太正常", "冰山明天结束异动警报可能上涨"],
+    "mentioned_stocks": ["九阳股份", "冰山冷热"]
+  },
+  {
+    "index": 41,
+    "summary": "减仓等回踩，讨论上涨后的操作策略",
+    "sentiment": "mixed",
+    "key_opinions": ["涨多了适合高抛减仓", "回调不会给舒服位置上车", "跌破周五低点则行情结束"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "下午市场降温，讨论是否正常回调",
+    "sentiment": "mixed",
+    "key_opinions": ["3674冲不上去需震荡调整", "慢牛不该一直拉升", "个股涨40-50%后回调正常"],
+    "mentioned_stocks": ["新易盛", "中际旭创", "天孚通信", "腾景科技", "润和软件", "精测电子"]
+  },
+  {
+    "index": 43,
+    "summary": "大单获利盘已出，散户疯狂接盘，风险增加",
+    "sentiment": "negative",
+    "key_opinions": ["大单获利了结散户接力危险", "连涨5天周四五可能套山顶", "国家队仍在加仓说明还好"],
+    "mentioned_stocks": ["创业板ETF", "588170"]
+  },
+  {
+    "index": 44,
+    "summary": "感谢李在明稳定韩国股市，对比国内政策差异",
+    "sentiment": "positive",
+    "key_opinions": ["李在明稳定市场避免被操纵", "不同国家队操盘水平差距大"],
+    "mentioned_stocks": []
+  }
+]
+```
