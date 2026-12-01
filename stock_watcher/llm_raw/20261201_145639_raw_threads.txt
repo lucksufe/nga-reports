@@ -1,0 +1,317 @@
+[
+  {
+    "index": 1,
+    "summary": "调侃A股散户比小说角色还痛苦，讨论近期操作亏损与融券交易经历",
+    "sentiment": "negative",
+    "key_opinions": ["散户可以退出，但角色没得选", "天天一念天堂一念地狱很痛苦", "建议改做股指期货"],
+    "mentioned_stocks": ["海光", "500股指"]
+  },
+  {
+    "index": 2,
+    "summary": "钨概念股集体拉升后快速回落，调侃黑锋骑士团好聚好散",
+    "sentiment": "mixed",
+    "key_opinions": ["钨股拉升受稀土板块带动", "集体涨停易成毕业照", "拉升持续性差快速萎缩"],
+    "mentioned_stocks": ["厦钨", "中钨"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论散户跑得快的优势，分享清仓、被T+1套住的经历",
+    "sentiment": "negative",
+    "key_opinions": ["外盘强A股不涨说明很恶心", "开盘清仓避开了更大下跌", "T+1制度限制了快速止损"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论大盘回调是否健康，认为缩量浅跌反而有利后市",
+    "sentiment": "positive",
+    "key_opinions": ["没拉回说明多头势头健康", "缩量回调好于放量大跌", "回调反而活了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "讨论588170（科创芯片ETF）是否清仓，多数人已减仓等回调",
+    "sentiment": "mixed",
+    "key_opinions": ["涨太多只留底仓等周四接回", "清仓后换入稀土", "回踩五日线再买入"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 6,
+    "summary": "讨论地产股上涨原因，猜测有政策消息提前泄露",
+    "sentiment": "mixed",
+    "key_opinions": ["地产涨纯粹是跌多了", "消息灵通人士抢跑政策预期", "政策喇叭解决不了买不起问题"],
+    "mentioned_stocks": ["万科"]
+  },
+  {
+    "index": 7,
+    "summary": "中韩半导体ETF尾盘溢价骤降，担忧次日行情",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘溢价消失或暗示不看好次日"],
+    "mentioned_stocks": ["中韩半导体ETF"]
+  },
+  {
+    "index": 8,
+    "summary": "发车推荐移远通信，看好端侧AI与机器人落地逻辑",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI稀缺标的，业绩增收增利", "工业与割草机器人已落地", "有恶庄传闻需谨慎"],
+    "mentioned_stocks": ["移远通信", "广和通", "沪硅"]
+  },
+  {
+    "index": 9,
+    "summary": "调侃清仓把钱充网费是最快回本方式",
+    "sentiment": "mixed",
+    "key_opinions": ["清仓消费比炒股划算"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "嘲笑某散户抱怨被监管，众人斥其赌狗亏麻了",
+    "sentiment": "negative",
+    "key_opinions": ["赌狗亏钱活该", "妖股早该进监管", "发言者逻辑幼稚"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "抱怨每次想高开就跑却总狂跌，操作被拿捏",
+    "sentiment": "negative",
+    "key_opinions": ["提前跑反而踏空", "考虑反向操作", "没高开或未到最后冲刺"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "抱怨大盘急涨急跌没给机会，担忧明日吃面",
+    "sentiment": "negative",
+    "key_opinions": ["大盘像钓鱼磨散户", "感觉熊市回来", "或可今日水下止损"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "稀土三兄弟集体涨停，传闻氧化镨钕供需缺口与出口管制",
+    "sentiment": "positive",
+    "key_opinions": ["高盛调研称氧化镨钕到2030供不应求", "或为关税战反制预期", "板块轮动持续性存疑"],
+    "mentioned_stocks": ["中稀", "盛合", "包钢股份", "中钨"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论尾盘国家队是否再拉上证50和沪深300护盘",
+    "sentiment": "mixed",
+    "key_opinions": ["3600位置可能托而不举", "3650没必要再拉", "先回3400再说"],
+    "mentioned_stocks": ["上证50", "沪深300"]
+  },
+  {
+    "index": 15,
+    "summary": "劝赚到钱的散户尽快转出消费，月K下跌趋势未改",
+    "sentiment": "negative",
+    "key_opinions": ["两天难改月K下跌趋势", "预期亏损不如实际消费", "全A股价仍远低于11月高点"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "认为科技拉升透支上限，已清仓转投红利股",
+    "sentiment": "mixed",
+    "key_opinions": ["科技全撤躺红利输不了", "国常会消息无真金白银", "红利股已做T留利润垫"],
+    "mentioned_stocks": ["美的", "神华", "588170"]
+  },
+  {
+    "index": 17,
+    "summary": "抱怨中芯国际大跌3%，认为其表现不如预期",
+    "sentiment": "negative",
+    "key_opinions": ["中芯已修复高位，跌属正常", "科创散户少机构出货就跌", "做小票情绪行情更佳"],
+    "mentioned_stocks": ["中芯国际", "华虹"]
+  },
+  {
+    "index": 18,
+    "summary": "主动ETF全部负溢价，调侃不如自己炒股或问AI",
+    "sentiment": "negative",
+    "key_opinions": ["主动基金规模比不上指数基金", "基金经理不如AI选股", "把钱交给专业人不如自己玩"],
+    "mentioned_stocks": ["主动ETF"]
+  },
+  {
+    "index": 19,
+    "summary": "小赚两百就想退出股市，卖飞比亏还难受",
+    "sentiment": "mixed",
+    "key_opinions": ["心理素质不适合炒股", "建议降低仓位或买宽基ETF", "有自知之明已成功一半"],
+    "mentioned_stocks": ["宽基ETF"]
+  },
+  {
+    "index": 20,
+    "summary": "认为短期上涨结账，跑得慢的买单，讨论回调风险",
+    "sentiment": "negative",
+    "key_opinions": ["融资杠杆盘需接盘侠支撑", "正常回调可不必跑", "国家队胃口大或有牛"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "质疑当前量能能否给高位套牢盘解套",
+    "sentiment": "negative",
+    "key_opinions": ["昨晚情绪极端分化", "有人看双头有人看翻倍"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "技术分析认为月K超跌反弹结束，酝酿新一轮下跌",
+    "sentiment": "negative",
+    "key_opinions": ["月K超跌反弹已走完", "缺根上影线确认见顶"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "海狗（中远海控）逆势涨停，航运运价淡季上涨支撑",
+    "sentiment": "positive",
+    "key_opinions": ["CCFI/SCFI淡季逆势上涨", "今年利润已锁定看中东局势", "1%涨幅即被戏称涨停"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 24,
+    "summary": "光迅科技异常强势封板，疑似华为链与海外磷化铟订单炒作",
+    "sentiment": "mixed",
+    "key_opinions": ["炒作华为晟腾产业链", "海外磷化铟订单优先级高", "炸板王封单不坚决"],
+    "mentioned_stocks": ["光迅科技", "云南锗业"]
+  },
+  {
+    "index": 25,
+    "summary": "完美世界1.5亿元间接入股DeepSeek新一轮融资",
+    "sentiment": "positive",
+    "key_opinions": ["通过两只基金间接持股不足0.1%", "按6000亿估值融资难说赚", "LP锁定5年流动性差"],
+    "mentioned_stocks": ["完美世界", "DeepSeek"]
+  },
+  {
+    "index": 26,
+    "summary": "期待下午出现穿云箭行情，结果稀土拉升兑现",
+    "sentiment": "mixed",
+    "key_opinions": ["筹码已洗干净该展现流动性", "穿云箭来自稀土板块", "明天继续洗浮筹好换手"],
+    "mentioned_stocks": ["稀土"]
+  },
+  {
+    "index": 27,
+    "summary": "认为今日回撤属健康调整，无需恐慌",
+    "sentiment": "positive",
+    "key_opinions": ["两天涨20点回调3点属正常", "没放天量跌幅小是好事", "追高者应止损"],
+    "mentioned_stocks": ["半岛铁盒"]
+  },
+  {
+    "index": 28,
+    "summary": "讨论国家队（阿姨）数千亿买入是否已出货",
+    "sentiment": "mixed",
+    "key_opinions": ["三天不可能出完货", "连1/10都未必出掉"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "博主趁回调补仓，分享做T与红利股操作",
+    "sentiment": "positive",
+    "key_opinions": ["做5%波段后分批接回", "不能一把梭哈要慢慢买", "华电分红稳定优于华能"],
+    "mentioned_stocks": ["华电国际", "华能国际"]
+  },
+  {
+    "index": 30,
+    "summary": "光学板块大涨，茂莱光学三天涨50%",
+    "sentiment": "positive",
+    "key_opinions": ["光概念股短期涨幅惊人"],
+    "mentioned_stocks": ["茂莱光学"]
+  },
+  {
+    "index": 31,
+    "summary": "昨日新增500亿融资或涌入科技股，赌徒追逐高波动",
+    "sentiment": "negative",
+    "key_opinions": ["融资盘追逐高波动科技", "融资赌徒看不上低波动", "部分融资吃股息"],
+    "mentioned_stocks": ["农伟达"]
+  },
+  {
+    "index": 32,
+    "summary": "12月首日大盘普绿，散户抱怨当头一棒",
+    "sentiment": "negative",
+    "key_opinions": ["说好的高开套人变成结账", "国家队回购未启动", "几乎全绿行情难受"],
+    "mentioned_stocks": ["菇妖王"]
+  },
+  {
+    "index": 33,
+    "summary": "稀土板块暴涨三兄弟涨停，工信部加强总量控制消息催化",
+    "sentiment": "positive",
+    "key_opinions": ["工信部加强稀土总量控制与兼并重组", "或因贸易战反制预期", "带动半导体材料和光刻胶"],
+    "mentioned_stocks": ["中钨", "稀土三兄弟", "光刻胶"]
+  },
+  {
+    "index": 34,
+    "summary": "短线资金东拉西打，散户吐槽持仓轮不到自己",
+    "sentiment": "negative",
+    "key_opinions": ["短线轮动太快难把握", "持仓不被资金眷顾"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "数据显示国家队ETF持仓估算净赎回129亿，疑在出货",
+    "sentiment": "negative",
+    "key_opinions": ["汇金ETF近5日首次明显净赎回", "涨多了回调正常", "甩融资盘后拉升阻力小"],
+    "mentioned_stocks": ["宽基ETF", "双创ETF"]
+  },
+  {
+    "index": 36,
+    "summary": "感叹行情如庆典结束一地狼藉，昨日追高者被套",
+    "sentiment": "negative",
+    "key_opinions": ["昨日尾盘上车即山顶", "做T追高沪电被套", "缺乏交易纪律"],
+    "mentioned_stocks": ["中韩半导体ETF", "沪电"]
+  },
+  {
+    "index": 37,
+    "summary": "自嘲炒股靠气运，操作烂但基本年年回本",
+    "sentiment": "mixed",
+    "key_opinions": ["运气回本定律屡次应验", "心态比技术更重要", "主动选股反而易亏"],
+    "mentioned_stocks": ["新股"]
+  },
+  {
+    "index": 38,
+    "summary": "讨论反弹是否结束，科技回落银行拉升",
+    "sentiment": "negative",
+    "key_opinions": ["两天涨3.4%回调正常", "银行逆势新高", "到周二可考虑卖出"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 39,
+    "summary": "盛合晶微、华丰科技成新龙头，碾压过气龙头",
+    "sentiment": "positive",
+    "key_opinions": ["新龙头强势替代旧龙头"],
+    "mentioned_stocks": ["盛合晶微", "华丰科技"]
+  },
+  {
+    "index": 40,
+    "summary": "万科涨停，回测历史封板数据寻找信号意义",
+    "sentiment": "mixed",
+    "key_opinions": ["历史涨停后短期多正收益", "疑似政策消息偷跑", "涨停或预示回调"],
+    "mentioned_stocks": ["万科A"]
+  },
+  {
+    "index": 41,
+    "summary": "担忧半导体散户追高被套，融资买入增速过快",
+    "sentiment": "negative",
+    "key_opinions": ["融资买入比股价涨得快太吓人", "今日或在洗盘", "追高被套风险大"],
+    "mentioned_stocks": ["半导体"]
+  },
+  {
+    "index": 42,
+    "summary": "调侃外围转好后国家队就不护盘了",
+    "sentiment": "negative",
+    "key_opinions": ["外围风险降低就不再护盘", "或可输出风险拖住海外"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "讨论下午若大跌是否跑路，观点分歧",
+    "sentiment": "mixed",
+    "key_opinions": ["回踩五天线是良性走势", "分批跑路较稳妥", "大跌应考虑加仓"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 44,
+    "summary": "觉得当前调整是买点，但被反向预判担忧",
+    "sentiment": "mixed",
+    "key_opinions": ["上涨后首次调整是标准买点", "左侧卖点即右侧买点", "国常会喊话仅值30%"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 45,
+    "summary": "调侃国家队托底指数，个股普绿指数不跌",
+    "sentiment": "negative",
+    "key_opinions": ["指数被国家队托住但个股绿", "市场被人为操控感强"],
+    "mentioned_stocks": []
+  }
+]
