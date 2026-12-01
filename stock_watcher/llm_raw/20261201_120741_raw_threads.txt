@@ -1,0 +1,347 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "空仓策略讨论，竞价清仓，逆回购利率因同业利率下调降至1.3%，关注九阳翘板。",
+    "sentiment": "negative",
+    "key_opinions": ["盘面无聊，空仓或为最佳策略", "同业利率下调致逆回购收益缩水", "关注九阳能否翘板成功"],
+    "mentioned_stocks": ["九阳", "逆回购"]
+  },
+  {
+    "index": 2,
+    "summary": "以'高手不赢第一天'自嘲，调侃投资越做越穷的段子式情绪宣泄。",
+    "sentiment": "negative",
+    "key_opinions": ["短期盈利不代表长期赚钱", "莫欺穷到老的自嘲心态"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "国产半导体光刻胶传利空，网友认为影响有限，反而是国产替代与国产材料利好。",
+    "sentiment": "mixed",
+    "key_opinions": ["利空路边消息，无人在意", "早有对日反制与国产替代", "对国产半导体材料反而是利好"],
+    "mentioned_stocks": ["容大感光", "光刻胶概念"]
+  },
+  {
+    "index": 4,
+    "summary": "外围黄金石油股集体拉升引发困惑，有人卖飞后行情启动。",
+    "sentiment": "mixed",
+    "key_opinions": ["外围金油同涨原因不明", "卖飞后行情启动的经典剧本"],
+    "mentioned_stocks": ["赤峰黄金"]
+  },
+  {
+    "index": 5,
+    "summary": "英伟达拟全面调整董事会，被解读为老黄放权或被逐步架空。",
+    "sentiment": "mixed",
+    "key_opinions": ["疑似老黄进行大清洗", "属二手新闻", "调整懂业务董事分担管理或逐步接班"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 6,
+    "summary": "完美世界通过专项基金1.5亿元间接入股DeepSeek，持股不足0.1%，讨论投资收益前景。",
+    "sentiment": "mixed",
+    "key_opinions": ["按6000亿估值融资，收益难说", "AI资本配置是公司战略一部分", "基金LP锁定期长"],
+    "mentioned_stocks": ["完美世界", "DeepSeek"]
+  },
+  {
+    "index": 7,
+    "summary": "传闻RSA算法被破解引网络安全股炒作，多数人认为是谣言或老饭新炒，但若成真利好网安。",
+    "sentiment": "mixed",
+    "key_opinions": ["传闻或为谣言老饭新炒", "若破解则是网安行业第二春", "矛与盾逻辑永存，攻防不断演进"],
+    "mentioned_stocks": ["网络安全板块"]
+  },
+  {
+    "index": 8,
+    "summary": "沪电股份'护垫'抗跌但反弹乏力，因跌幅小、机构主导走稳，对比生益科技弹性差。",
+    "sentiment": "mixed",
+    "key_opinions": ["跌得少自然弹得少", "基本面扎实、机构主导走稳", "想要弹性可选生益或换股"],
+    "mentioned_stocks": ["沪电股份", "生益科技"]
+  },
+  {
+    "index": 9,
+    "summary": "常山北明引发三国谐音题材联想，网友玩梗列举卧龙、东吴等股票，属无厘头炒作。",
+    "sentiment": "mixed",
+    "key_opinions": ["谐音梗炒作三国题材", "想象力惊人但短线监管趋严", "历史上常山药业曾带动类似炒作"],
+    "mentioned_stocks": ["常山北明", "卧龙电驱", "卧龙新能", "东吴证券", "蜀道装备", "青龙管业", "常山药业"]
+  },
+  {
+    "index": 10,
+    "summary": "万科再度涨停引发关注，猜测政策救市与经济工作会议预期，但跌幅仍大。",
+    "sentiment": "mixed",
+    "key_opinions": ["或有政策与内幕消息刺激", "经济工作会议与美联储会议在即", "涨停仍未收复前期跌幅"],
+    "mentioned_stocks": ["万科A", "港股万科"]
+  },
+  {
+    "index": 11,
+    "summary": "中韩半导体连拉三根阳线，讨论是否底部确认反转，多空分歧明显。",
+    "sentiment": "mixed",
+    "key_opinions": ["五日线金叉可看多", "关键均线未突破难言反转", "反转判断过于频繁易打脸"],
+    "mentioned_stocks": ["中韩半导体"]
+  },
+  {
+    "index": 12,
+    "summary": "持有华胜天成、拓维信息上午亏损3个点，情绪焦虑但有人认为涨幅已大无需惊慌。",
+    "sentiment": "negative",
+    "key_opinions": ["持仓上午亏3个点情绪恐慌", "底部已翻倍，回调属正常", "下午或有继续下跌风险"],
+    "mentioned_stocks": ["华胜天成", "拓维信息"]
+  },
+  {
+    "index": 13,
+    "summary": "港股持续走弱引发哀叹，认为资金流向A股美股，字节缺席港股致做空恒生成主流。",
+    "sentiment": "negative",
+    "key_opinions": ["港股缺强利好难以拉动", "做空港股成热门交易赛道", "港股通机制与汇率劣势劝退资金"],
+    "mentioned_stocks": ["恒生科技", "阿里巴巴", "腾讯控股", "字节跳动"]
+  },
+  {
+    "index": 14,
+    "summary": "MLCC板块批量炸板，追高者浮亏，量能不足与大盘走弱致后排概念难持续。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量行情追排板风险大", "非主线概念难有持续性", "逆指数消费医药相对稳健"],
+    "mentioned_stocks": ["风华高科", "华正新材", "国瓷材料", "三星电机"]
+  },
+  {
+    "index": 15,
+    "summary": "医药板块高开跳水套牢散户，美股映射不跟、独立行情缺失，普遍亏钱体验差。",
+    "sentiment": "negative",
+    "key_opinions": ["高开A杀套牢追高者", "美股利好不跟涨，行情弱", "康方临床数据好仍被抛售"],
+    "mentioned_stocks": ["哈药股份", "恒瑞医药", "康方生物", "药明康德", "莱美药业"]
+  },
+  {
+    "index": 16,
+    "summary": "反弹中的抄底分歧：有人认为机会大于风险应大胆上车，有人恐高不敢追。",
+    "sentiment": "mixed",
+    "key_opinions": ["趋势反转时买入时机皆对", "越看越涨越不敢追", "反弹持续性待验证，银行走强或压制"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "讨论大盘跌不下去是否意味着要涨，多空互怼，认为震荡整理尚需时日确认。",
+    "sentiment": "mixed",
+    "key_opinions": ["跌不下去与涨不上去皆可反说", "震荡筑右肩值得期待", "一两天难判断趋势方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "万科涨停被视为'大奇迹日'，或与会议消息与政策预期有关。",
+    "sentiment": "positive",
+    "key_opinions": ["涨停或因开会政策消息", "房地产拉升存内幕预期"],
+    "mentioned_stocks": ["万科A"]
+  },
+  {
+    "index": 19,
+    "summary": "发车推荐移远通信，看好端侧AI与工业机器人落地，业绩增收增利、估值合理，计划长持加仓。",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI中业绩扎实标的", "工业与割草机器人已落地", "估值合理优于同业"],
+    "mentioned_stocks": ["移远通信", "广和通", "沪硅产业"]
+  },
+  {
+    "index": 20,
+    "summary": "韩国股市大涨引发羡慕，讨论A股能否跟涨，中韩半导体概念受关注。",
+    "sentiment": "mixed",
+    "key_opinions": ["韩股大涨A股未必跟", "中韩半导体概念可关注", "韩国救市韧性值得学习"],
+    "mentioned_stocks": ["中韩半导体"]
+  },
+  {
+    "index": 21,
+    "summary": "印度股市逼近新高引发讨论，归因于外资流入、人口红利与散户期权交易活跃。",
+    "sentiment": "positive",
+    "key_opinions": ["华尔街资金流入推动上涨", "人口与城市化红利支撑基本面", "外资有做多意愿值得借鉴"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "昨天卖出的多只科技股今日涨停，卖飞懊恼，典型反向操作心态。",
+    "sentiment": "negative",
+    "key_opinions": ["卖飞后大涨的经典懊悔", "跌了就卖一卖就涨", "可考虑回调接回"],
+    "mentioned_stocks": ["先导基电", "华正新材", "超声电子"]
+  },
+  {
+    "index": 23,
+    "summary": "中际旭创表现疲软引发担忧，多空分歧：有人认为只是调整，有人觉得预期已失。",
+    "sentiment": "negative",
+    "key_opinions": ["该涨不涨显弱势", "短期调整不必恐慌", "预期走弱可考虑换ETF"],
+    "mentioned_stocks": ["中际旭创", "588170"]
+  },
+  {
+    "index": 24,
+    "summary": "中远海控'海狗'抗跌且大涨，SCFI淡季逆势上扬锁定利润，基本面支撑强劲。",
+    "sentiment": "positive",
+    "key_opinions": ["SCFI淡季逆势涨利润锁定", "中东局势影响明年预期", "股价抗跌显示底部扎实"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 25,
+    "summary": "逢回调补仓红利股，做波段T降成本，讨论华电与华能国际分红稳定性。",
+    "sentiment": "positive",
+    "key_opinions": ["回调补仓分批买入不梭哈", "做5%波段落袋为安", "华电分红稳定优于华能"],
+    "mentioned_stocks": ["华电国际", "华能国际"]
+  },
+  {
+    "index": 26,
+    "summary": "讨论是否为标准底部右侧机会，多空分歧，政策托底但基本面问题未解。",
+    "sentiment": "mixed",
+    "key_opinions": ["政策牛托底，跌穿3400概率低", "基本面问题尚未解决", "AI应用端发力增强叙事"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "融资盘单日净买入573亿创历史第二，ETF被大额赎回，机构与散户互相对倒。",
+    "sentiment": "mixed",
+    "key_opinions": ["融资盘大举回流杠杆资金回归", "机构借反弹做T出货", "杠杆情绪过热需警惕"],
+    "mentioned_stocks": ["A股ETF"]
+  },
+  {
+    "index": 28,
+    "summary": "回调被解读为杀融资盘，实为连涨后的正常调整与套牢盘消化。",
+    "sentiment": "negative",
+    "key_opinions": ["大涨后回调属正常调整", "临近高点需消化套牢盘", "杠杆资金刚进场即遇回调"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "摩根士丹利转多称AI悲观创造入场点，网友质疑机构追涨杀跌的墙头草行为。",
+    "sentiment": "mixed",
+    "key_opinions": ["机构一涨看多一跌看空", "低位建仓后才唱多", "基本面未变仅股价变便宜"],
+    "mentioned_stocks": ["AI板块"]
+  },
+  {
+    "index": 30,
+    "summary": "反弹或已结束转入震荡阴跌，量能萎缩是关键，建议减仓或转红利防御。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量阴跌缺乏新刺激", "量能跌破2万亿则行情结束", "可卖科技转红利防御"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "中芯国际逆势下跌3%遭吐槽，但多数认为涨幅已大属正常回调，龙头地位仍稳。",
+    "sentiment": "negative",
+    "key_opinions": ["涨多了回调很正常", "中芯已修复多处高点", "情绪行情中小票更活跃"],
+    "mentioned_stocks": ["中芯国际", "华虹公司"]
+  },
+  {
+    "index": 32,
+    "summary": "长飞光纤AH溢价达80%，归因于港股流动性差、可做空及股本结构差异。",
+    "sentiment": "mixed",
+    "key_opinions": ["港股流动性差导致折价", "流动性差异通常溢价25%", "港股可做空不如买A股"],
+    "mentioned_stocks": ["长飞光纤", "宁德时代"]
+  },
+  {
+    "index": 33,
+    "summary": "超声电子疑似庄股偷袭拉涨，散户难拿住，庄家洗盘手法令人厌恶。",
+    "sentiment": "negative",
+    "key_opinions": ["庄股尾盘偷袭难把握", "昨日尾盘或为洗盘", "散户过多筹码不稳"],
+    "mentioned_stocks": ["超声电子", "先导基电"]
+  },
+  {
+    "index": 34,
+    "summary": "上涨家数仅1444家引发恐慌，被视为大涨后健康回调，但下午仍有杀跌担忧。",
+    "sentiment": "negative",
+    "key_opinions": ["大涨后回调属健康调整", "下午或继续下杀", "外围红盘A股仍走弱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "电力股大跌、科技接力，资金轮动明显，电力板块短期承压待明年再看。",
+    "sentiment": "mixed",
+    "key_opinions": ["资金从电力切换至科技", "电力回调可逢低补仓", "电力明年行情再看"],
+    "mentioned_stocks": ["华能国际", "华电国际", "大唐发电", "创业板ETF"]
+  },
+  {
+    "index": 36,
+    "summary": "A股外围反弹中再度走弱成'逆行者'，前期涨幅透支导致回调。",
+    "sentiment": "negative",
+    "key_opinions": ["外围反弹A股走弱", "周五涨幅透支需休整"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "12月开门大盘普跌，套牢盘情绪崩溃，寄望国家队出手护盘。",
+    "sentiment": "negative",
+    "key_opinions": ["普跌难受情绪崩溃", "期待国家队护盘", "回购不给力行情结束"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "调侃给'凤姐'（国家队或救市资金）磕头，戏谑求助心态。",
+    "sentiment": "mixed",
+    "key_opinions": ["戏谑向救市资金求助", "磕头早了行情未明"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "九阳跌停未封死引发地天板猜想，资金仍活跃但风险极高，散户不宜追入。",
+    "sentiment": "negative",
+    "key_opinions": ["跌停放量随时可出逃", "高位进入明日或多杀多", "散户追入风险极大"],
+    "mentioned_stocks": ["九阳", "海洋王", "阳光乳业", "利通电子", "利欧股份"]
+  },
+  {
+    "index": 40,
+    "summary": "部分投资者称已回本想止盈，但多数人仍深套，反弹并未普涨。",
+    "sentiment": "mixed",
+    "key_opinions": ["回本可考虑止盈", "多数人仍亏20%以上", "两天反弹不足以普涨解套"],
+    "mentioned_stocks": ["中际旭创"]
+  },
+  {
+    "index": 41,
+    "summary": "昨日买入今日跌回涨幅，疑似'限制净卖出'小作文市场，科创50弱于半导体。",
+    "sentiment": "negative",
+    "key_opinions": ["涨幅一日回吐属两日游", "限制净卖出小作文或属实", "科创50弹性弱于半导体"],
+    "mentioned_stocks": ["沪电股份", "科创50", "半导体"]
+  },
+  {
+    "index": 42,
+    "summary": "股民自述操作烂却靠运气年年回本，心态与风控话题引发共鸣。",
+    "sentiment": "mixed",
+    "key_opinions": ["运气好靠新股救回亏损", "心态最重要非理性决策必错", "主动选股反而易亏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "JSR光刻胶交货周期延至4个月，先进制程供应紧张，利好国产光刻胶替代。",
+    "sentiment": "positive",
+    "key_opinions": ["光刻胶供应紧张利好国产替代", "国内消耗量远超海外同行", "日本产能难缓解中国需求"],
+    "mentioned_stocks": ["JSR", "光刻胶概念"]
+  },
+  {
+    "index": 44,
+    "summary": "福莱新材深跌开盘后被资金抢筹拉升，机器人核心标的低吸性价比高。",
+    "sentiment": "positive",
+    "key_opinions": ["深跌开盘低吸性价比高", "机器人概念短期难熄火", "会议前资金抢筹等消息"],
+    "mentioned_stocks": ["福莱新材"]
+  },
+  {
+    "index": 45,
+    "summary": "半导体板块高位承压，融资买入激增、散户接盘，短期或有大面风险但亦被视为洗盘。",
+    "sentiment": "negative",
+    "key_opinions": ["散户高位接盘风险大", "融资买入激增需警惕", "回调或为洗盘蓄势"],
+    "mentioned_stocks": ["半导体"]
+  },
+  {
+    "index": 46,
+    "summary": "求购A股梗图meme图，纯娱乐互动无实质投资讨论。",
+    "sentiment": "mixed",
+    "key_opinions": ["收集A股梗图娱乐", "无投资实质信息"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "满仓操作后回调下车，用大六壬占卜下午走势，娱乐化交易心态。",
+    "sentiment": "mixed",
+    "key_opinions": ["满仓遇回调已减仓", "玄学占卜行情走势", "回调或为上车机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "房地产需求端分化：缺刚需、缺改善、不缺豪宅，期待政策托底地产与地方债。",
+    "sentiment": "negative",
+    "key_opinions": ["地产需求结构性短缺", "预计政策保地价与地方债"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 49,
+    "summary": "感谢韩国总统李在明救市，对比国家队救市效果，调侃A股护盘不力。",
+    "sentiment": "mixed",
+    "key_opinions": ["韩股救市力度强于A股", "国家队护盘效果遭吐槽", "李在明被戏称外行救市"],
+    "mentioned_stocks": []
+  }
+]
+```
