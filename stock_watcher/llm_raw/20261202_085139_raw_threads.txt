@@ -1,0 +1,549 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论国产链标的推荐，从海外链转向国产链投资，关注半导体设备个股选择。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "从海外链转向国产链投资，看好国产替代方向",
+      "选不好个股就买半导体设备ETF更稳妥",
+      "关注中芯、中微、华宏等国产链标的"
+    ],
+    "mentioned_stocks": ["中芯", "中微", "华宏", "半导体设备ETF", "拓维"]
+  },
+  {
+    "index": 2,
+    "summary": "讨论韩国股市反弹力度不比A股小，分析外资买入和政府救市基金的影响。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "韩国股市反弹强劲，4600到5400区间",
+      "韩国政府20万亿韩元救市基金推动市场",
+      "外资买入为主但可能短期获利了结"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "讨论A股昨天预判失准，前两天暴涨后回调是否正常，巴菲特逝世的影响。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "两天暴涨后回调很正常，获利盘结账",
+      "美股大涨但A股跟跌，预判了个寂寞",
+      "巴菲特逝世消息或影响市场情绪"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论今天半导体板块能否高开，看法分歧较大，有看继续砸也有看猛攻。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "利好出尽是利空，可能继续往下砸",
+      "昨天已消化分歧，今天可能继续猛攻",
+      "ETF溢价问题影响个股表现"
+    ],
+    "mentioned_stocks": ["半导体ETF"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论创业板和科创板当前位置，是低位还是半山腰，估值判断分歧明显。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "创业板2500相对高点4300处于偏低位置",
+      "科创两千多价格偏贵，不好说",
+      "两天涨30个点已是短期高位"
+    ],
+    "mentioned_stocks": ["创业板", "科创板"]
+  },
+  {
+    "index": 6,
+    "summary": "讨论短剧整治对网易游戏的影响，短剧与游戏用户时间竞争关系分析。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "短剧冲击游戏用户时间，对网易影响明显",
+      "游戏股1月起一路下跌，AI短剧火上浇油",
+      "短剧与游戏重叠受众和商业模式有差异"
+    ],
+    "mentioned_stocks": ["网易"]
+  },
+  {
+    "index": 7,
+    "summary": "讨论监管整治AI短剧对传媒娱乐板块冲击，担心重演23年游戏ETF跌停。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "短剧或改为配额制，个人制作被限制",
+      "监管类似游戏、教培政策，利空明显",
+      "AI短剧已卷到免费看，商业模式难持续"
+    ],
+    "mentioned_stocks": ["游戏ETF", "传媒娱乐"]
+  },
+  {
+    "index": 8,
+    "summary": "讨论凯莱英、北方华创、泸州老窖三只股票买入选择和仓位配置。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "三只股票各买三分之一还是择优买入",
+      "个股一手较贵，建议先观察再加仓",
+      "买华创不如买588170 ETF"
+    ],
+    "mentioned_stocks": ["凯莱英", "北方华创", "泸州老窖", "588170"]
+  },
+  {
+    "index": 9,
+    "summary": "巴菲特逝世消息调侃式讨论，A股传统抢着买单。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "调侃A股可能为巴菲特逝世买单",
+      "巴菲特逝世引发市场关注和缅怀"
+    ],
+    "mentioned_stocks": ["可口可乐"]
+  },
+  {
+    "index": 10,
+    "summary": "讨论刚涨两天就出现大量投机言论，A股博弈本质和基本面价值之争。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "A股就是赌，没有真正的基本面",
+      "算法自媒体加速共识形成，机构反着套利",
+      "股东回报才是实打实的，故事只是故事"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "朋友亏50万想回本，本金1000万，讨论买入宽基ETF还是等春季行情。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "本金1000万只亏5%，建议存银行或理财",
+      "可考虑红利股吃股息或宽基ETF",
+      "亏5%不必急于回本，稳健为主"
+    ],
+    "mentioned_stocks": ["宽基ETF", "红利股", "创新药ETF", "588170"]
+  },
+  {
+    "index": 12,
+    "summary": "讨论散户长拿不动才能赚钱的观点，长线持有与择时的矛盾。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "长拿不动违背人性但收益更高",
+      "入场时机比长拿更重要，A股择时是关键",
+      "趋势不对应及时止损而非死扛"
+    ],
+    "mentioned_stocks": ["沪深300", "隆基", "601800"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论AI短剧被打击对算力和AI产业链的潜在影响，引发争议。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "打击AI短剧可能影响算力需求，利空国产链",
+      "监管限制新赛道引发不满",
+      "算力消耗仅占短视频10%，影响或有限"
+    ],
+    "mentioned_stocks": ["传媒", "算力", "华为算力"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论DeepSeek公布华为昇腾适配消息，大资金提前布局赶散户下车。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "大资金提前知道消息抢先布局",
+      "华为昇腾适配DeepSeek利好国产链",
+      "散户总是最后知道消息给大资金接盘"
+    ],
+    "mentioned_stocks": ["华为昇腾", "常山北明", "拓维"]
+  },
+  {
+    "index": 15,
+    "summary": "讨论是否布局传统影视院线板块，监管利好已受损行业的反弹机会。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "已被监管打击过的行业可能有利好反弹",
+      "传统影视院线基本面差，电影院无人",
+      "AI相关传统行业受政策风险"
+    ],
+    "mentioned_stocks": ["影视院线", "游戏", "教育"]
+  },
+  {
+    "index": 16,
+    "summary": "巴菲特逝世消息讨论，缅怀一代投资传奇，96岁高寿辞世。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "巴菲特96岁逝世，投资传奇落幕",
+      "巴菲特持有谷歌仍浮亏",
+      "A股可能为巴菲特逝世买单"
+    ],
+    "mentioned_stocks": ["伯克希尔哈撒韦", "谷歌", "可口可乐"]
+  },
+  {
+    "index": 17,
+    "summary": "推荐移远通信作为端侧AI标的，看好机器人和工业场景落地，发车跟单。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "移远通信端侧AI业绩实打实，估值合理",
+      "工业和割草机器人已充分落地",
+      "博主发车推荐，粉丝跟单热情高"
+    ],
+    "mentioned_stocks": ["移远通信", "广和通"]
+  },
+  {
+    "index": 18,
+    "summary": "大摩称国家队资金还有60%富余，A股短期反弹可能性大，市场看法不一。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "国家队资金是否真有富余存疑",
+      "汪汪队未必会买满仓位",
+      "国家队子弹理论上无限但有成本"
+    ],
+    "mentioned_stocks": ["A股"]
+  },
+  {
+    "index": 19,
+    "summary": "讨论当前红利股投资价值，科技行情下红利板块承压是否值得坚守。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "红利是压舱石，买红利安心睡觉",
+      "现在跳到科技容易两头挨揍",
+      "等红利跌10个点以上再进"
+    ],
+    "mentioned_stocks": ["红利", "神华", "创业板ETF"]
+  },
+  {
+    "index": 20,
+    "summary": "讨论巴菲特逝世是否炒作证券股，人血馒头式概念炒作。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "巴菲特逝世和证券板块毫无关系",
+      "吐槽人血馒头式概念炒作",
+      "A股可能要为巴菲特逝世随份子"
+    ],
+    "mentioned_stocks": ["证券", "伯克希尔哈撒韦"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论达里奥减持公司股票的争议，IPO后套现和市场判断。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "达里奥减持比例很小，几个亿不值得大惊小怪",
+      "IPO当天就已套现，按资本规律行事",
+      "无人能卖在最高点，减持本身会压价"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "讨论太空数据中心可行性，散热问题、成本和巨头投资意愿分析。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "太空散热技术上可行，问题在运输成本",
+      "英伟达谷歌SpaceX真金白银投入说明方向对",
+      "美国数据中心建设困难是核心驱动因素"
+    ],
+    "mentioned_stocks": ["英伟达", "谷歌", "SpaceX", "亚马逊"]
+  },
+  {
+    "index": 23,
+    "summary": "讨论创业板腰斩后每月定投0.7%能否回本，定投策略有效性。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "每月定投0.7%力度太小难回本",
+      "最低点买足让利润奔跑",
+      "三五年等下波大行情可回本"
+    ],
+    "mentioned_stocks": ["创业板指数"]
+  },
+  {
+    "index": 24,
+    "summary": "DeepSeek开源昇腾推理代码，国产算力利好，讨论明日国产链机会。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "DeepSeek开源生产级昇腾推理代码利好国产链",
+      "子龙拓维一字板不给机会买入",
+      "588170大概率高开"
+    ],
+    "mentioned_stocks": ["588170", "拓维", "常山北明", "华为昇腾", "DeepSeek"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论买入科创创业板ETF后被套需要多久回本，心态和操作建议。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "乐观几天，悲观一两周能回本",
+      "创业板2.5买入风险不大",
+      "解套后不要跑掉又追高"
+    ],
+    "mentioned_stocks": ["创业板ETF", "科创ETF"]
+  },
+  {
+    "index": 26,
+    "summary": "彭博报道监管窗口指导机构减少抛售，限制量化和险资净卖出。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "监管要求量化险资减少抛售，否则账户受限",
+      "限制卖出只是延迟抛售，隐患仍在",
+      "不给卖的损失谁来承担引发争议"
+    ],
+    "mentioned_stocks": ["A股"]
+  },
+  {
+    "index": 27,
+    "summary": "缅怀投资界传奇巴菲特，尊重致敬其漫长精彩的一生。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "巴菲特传奇一生落幕，respect致敬",
+      "投资界的传奇值得永远铭记"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "孙宇晨评论存储股看似便宜实则最贵，核心变量在OpenAI，引发争议。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "孙宇晨喊永远缺存储时存储股在低位",
+      "存储是周期股，亏钱时很惨",
+      "平台方唱空存储意愿明显"
+    ],
+    "mentioned_stocks": ["存储股", "OpenAI"]
+  },
+  {
+    "index": 29,
+    "summary": "技术分析海外链估值偏贵，国产链看似便宜实则没利润，投资取舍讨论。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "海外链按计算器算利润越看越贵",
+      "国产链是情绪赌博炒小炒差",
+      "国产链不怕国外封杀，但没利润"
+    ],
+    "mentioned_stocks": ["中际旭创", "国产链", "海外链"]
+  },
+  {
+    "index": 30,
+    "summary": "提醒明天关注小作文消息，空仓者观望，开放卖出日风险提示。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "明天开放卖出，注意风险",
+      "空仓者继续关注小作文消息",
+      "仅剩0.1层仓观望"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "热门华为概念股两连板后直接被ST，基本面极差的垃圾炒作警示。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "华为概念股两连板突然ST，基本面极差",
+      "净资产仅5毛即将为负",
+      "纯垃圾炒作，正常人不会碰"
+    ],
+    "mentioned_stocks": ["ST宁科", "ST爱康"]
+  },
+  {
+    "index": 32,
+    "summary": "网红债基回撤剧烈，信用债受华发影响，投资者亏损纷纷撤离。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "信用债受华发事件影响回撤很大",
+      "网红债基营销推广密集但表现差",
+      "买债基应选国债或货基，避信用债"
+    ],
+    "mentioned_stocks": ["债基", "信用债"]
+  },
+  {
+    "index": 33,
+    "summary": "翻看23年12月帖子，感叹传媒板块历史重演，12月总有监管消息。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "传媒板块每年12月出监管消息",
+      "持仓传媒投资者考虑索赔"
+    ],
+    "mentioned_stocks": ["传媒"]
+  },
+  {
+    "index": 34,
+    "summary": "讨论拓维信息连板行情，华为昇腾概念绑定最深，涨停板数量猜测。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "拓维与华为昇腾绑定最深，连板可期",
+      "常山拓维排板买不进，市场热情高",
+      "关键看监管态度"
+    ],
+    "mentioned_stocks": ["拓维信息", "常山北明", "华为昇腾", "英伟达"]
+  },
+  {
+    "index": 35,
+    "summary": "讨论海外链是否基本完蛋，英伟达投资美国本土vs国产替代逻辑。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "英伟达5000亿投资美国本土，海外链承压",
+      "国产替代炒小炒差，外包公司没真替代",
+      "海外链国产链都是情绪炒作"
+    ],
+    "mentioned_stocks": ["英伟达", "中际旭创", "拓维", "常山北明", "ST科蓝"]
+  },
+  {
+    "index": 36,
+    "summary": "大空头Burry再次出手做空苹果等十大蓝筹，历史胜率和操作风格讨论。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "Burry做空苹果等蓝筹股引发关注",
+      "历史胜率并非90%，08年后表现一般",
+      "近期做空镁光英伟达获大胜"
+    ],
+    "mentioned_stocks": ["苹果", "Palantir", "MetLife", "英伟达", "特斯拉"]
+  },
+  {
+    "index": 37,
+    "summary": "简短讨论谷歌相关话题，暗示谷歌是遗产概念。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "谷歌是遗产概念，看好买入"
+    ],
+    "mentioned_stocks": ["谷歌"]
+  },
+  {
+    "index": 38,
+    "summary": "讨论588170明天利好高开怎么办，利好兑现风险和操作策略。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "利好兑现可能套散户，高开跑准没错",
+      "20cm立马清仓，高开减仓，平开格局",
+      "祖训：利好高开要跑"
+    ],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 39,
+    "summary": "昨天机器人今天短剧被打击，传媒股刚建仓就遭遇利空。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "刚买传媒股就遇短剧监管利空",
+      "算力接盘风险大",
+      "无短剧业务的传媒股也会跟着跌"
+    ],
+    "mentioned_stocks": ["传媒股", "新华"]
+  },
+  {
+    "index": 40,
+    "summary": "讨论DeepSeek未来估值预测，上市前融资和市值估算。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "DeepSeek是全村希望，估值可能超长鑫",
+      "上市前融资市场有机会",
+      "估值可能达万亿级别"
+    ],
+    "mentioned_stocks": ["DeepSeek", "长鑫", "智谱", "小米", "阿里"]
+  },
+  {
+    "index": 41,
+    "summary": "讨论中央商场砸盘意味，资金去弱留强，连板股票被抛弃。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "中央商场砸盘，资金去弱留强",
+      "上周五被大盘反推三板后今天被抛弃",
+      "25万手一秒爆头，该股基本废了"
+    ],
+    "mentioned_stocks": ["中央商场", "解百"]
+  },
+  {
+    "index": 42,
+    "summary": "讨论连赌狗都买红利股，强调红利防守价值和年化跑赢通胀。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "赌狗也买红利，防守价值高",
+      "稳定年化跑赢通胀5%才是正经投资",
+      "没法做空的市场只能被迫买红利防守"
+    ],
+    "mentioned_stocks": ["红利", "君正"]
+  },
+  {
+    "index": 43,
+    "summary": "DeepSeek开源生产级昇腾推理代码，国产算力提速，梁圣贡献大。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "DeepSeek开源昇腾推理代码，国产算力起飞",
+      "利好兑现明天可能利空或继续涨",
+      "梁文锋扛着国产算力起飞"
+    ],
+    "mentioned_stocks": ["DeepSeek", "华为昇腾", "智谱"]
+  },
+  {
+    "index": 44,
+    "summary": "科技和油都涨但黄金跌，加息周期压制黄金，美元新高。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "油涨金跌是对手盘关系",
+      "加息周期压制黄金，不跌就是赢",
+      "美元新高压制黄金"
+    ],
+    "mentioned_stocks": ["黄金", "原油"]
+  },
+  {
+    "index": 45,
+    "summary": "讨论Anthropic股价暴涨，AI模型公司估值合理性和市场恐慌影响。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "Anthropic ARR破千亿，市销率不到20被低估",
+      "模型落后就完蛋，不能只看市销率",
+      "之前被半导体恐慌带崩后反弹"
+    ],
+    "mentioned_stocks": ["Anthropic", "宇树"]
+  },
+  {
+    "index": 46,
+    "summary": "回忆当初开户炒股愿望，多数人目标已变成回本，感慨投资初心。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "炒股目标从赚钱变成回本",
+      "要输得起，别怪天怪地",
+      "现在只做ETF抄底，长线持有"
+    ],
+    "mentioned_stocks": ["ETF"]
+  },
+  {
+    "index": 47,
+    "summary": "讨论国产链是否存在分歧买入机会，一致预期过强风险。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "大A祖训：一致预期就是兑现之时",
+      "国产链大势所趋，看好持续性",
+      "高开不进，低开平开进"
+    ],
+    "mentioned_stocks": ["国产链"]
+  },
+  {
+    "index": 48,
+    "summary": "CXO和创新药讨论专楼，药明康德恒瑞百济等标的选择。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "创新药和CXO是不同逻辑赛道",
+      "药明康德是A股CXO最好标的",
+      "港股创新药ETF解决标的问题"
+    ],
+    "mentioned_stocks": ["药明康德", "康龙化成", "凯莱英", "昭衍新药", "恒瑞医药", "百济神州", "复星医药", "哈药"]
+  },
+  {
+    "index": 49,
+    "summary": "讨论不赌也是一种赌，将平庸视为最大风险，哲学式投资讨论。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "不赌就是赌下半辈子平庸",
+      "不会控制风险的赌狗会死",
+      "中国股民进入韩国式精神状态"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "分析纳指100未来10年难复制过去收益，估值过高风险和替代选择。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "纳指100市值40万亿超美国GDP，难再翻6倍",
+      "长期年化7-12%算合理，20%不可持续",
+      "AI泡沫可能重现00-12年解套困局"
+    ],
+    "mentioned_stocks": ["纳指100", "科创50"]
+  }
+]
+```
