@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "科技股右侧行情是否确认，讨论是否上车及回调风险",
+    "sentiment": "mixed",
+    "key_opinions": ["科技右侧行情基本确定，有50%空间", "没有利润垫回调会难受，可等好上车点", "反弹空间已走大半，确定个p都是瞎扯"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 2,
+    "summary": "讨论某股票走势是否为三哥画线手法，走法变态",
+    "sentiment": "mixed",
+    "key_opinions": ["确认是三哥明牌操作", "走势非常变态", "有人不知道三哥是谁"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "明天久留美（外来利空）来袭，讨论应对策略如加仓红利或清仓",
+    "sentiment": "mixed",
+    "key_opinions": ["加仓长江电力避险，怕了", "尾盘清仓躲一躲或启动B计划", "GJD会出手，正面迎战"],
+    "mentioned_stocks": ["长江电力"]
+  },
+  {
+    "index": 4,
+    "summary": "比亚迪港股大幅低于A股，外资撤离及欧盟配额利空冲击",
+    "sentiment": "negative",
+    "key_opinions": ["外资全跑路，港股估值远低于A股", "欧盟进口配额直接砍出口利润", "行业没出清没转机，预期全落空"],
+    "mentioned_stocks": ["比亚迪"]
+  },
+  {
+    "index": 5,
+    "summary": "徐工机械大跌原因探讨，业绩不佳、汇率侵蚀利润及行业转型困境",
+    "sentiment": "negative",
+    "key_opinions": ["PE/PB低但Q3业绩差，工程机械整体不好", "旧基建产物在新时代没空间，7元以下可买", "汇率吃掉太多利润，出口消息利空"],
+    "mentioned_stocks": ["徐工机械", "山推股份", "三一重工", "恒立液压"]
+  },
+  {
+    "index": 6,
+    "summary": "腾讯AI投入300亿利好消息，但网友认为利好落地该出货，投入远小于海外",
+    "sentiment": "mixed",
+    "key_opinions": ["利好落地该跌了，感觉要出货", "300亿投入比北美量级差太远", "国产芯片产能和良率仍是现实瓶颈"],
+    "mentioned_stocks": ["腾讯"]
+  },
+  {
+    "index": 7,
+    "summary": "讨论最近每天高开低走是否负反馈，部分人认为并非如此",
+    "sentiment": "mixed",
+    "key_opinions": ["高开该减仓，但价格比开盘高不算低走", "创业板受宁德拖累确实低走", "熊市结构性行情没有普涨"],
+    "mentioned_stocks": ["宁德时代", "创业板"]
+  },
+  {
+    "index": 8,
+    "summary": "红利板块回调但海狗（中远海控）抗跌，独立行情明显",
+    "sentiment": "positive",
+    "key_opinions": ["海狗有资金信众，走出独立行情", "可能涨到脱离红利股程度才停", "每天做T降成本，等待回调机会"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 9,
+    "summary": "银行和红利股今天未启动，认为是让位科技股表演",
+    "sentiment": "mixed",
+    "key_opinions": ["给科技表演的舞台", "指数没摸前低没必要硬拉银行", "银行近期可能横盘"],
+    "mentioned_stocks": ["银行", "红利"]
+  },
+  {
+    "index": 10,
+    "summary": "询问龙哥是否还在东山基米，仅一个表情回复",
+    "sentiment": "mixed",
+    "key_opinions": ["有人问是否还持有东山精密"],
+    "mentioned_stocks": ["东山精密"]
+  },
+  {
+    "index": 11,
+    "summary": "科创板才是主升行情，华丰盛合等个股三倍涨幅远超创业板",
+    "sentiment": "positive",
+    "key_opinions": ["科创板票四天80-90%涨幅，可能进监管", "华丰盛合和晶微底部已三倍", "海外关系紧张助推科创，华为链明牌"],
+    "mentioned_stocks": ["华丰科技", "盛合晶微", "华海诚科", "科创板"]
+  },
+  {
+    "index": 12,
+    "summary": "AI安全板块是否值得买入，AI部署增加带来安全需求讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["可埋伏等AI安全问题发酵，中美博弈受益", "板块独立能力弱完全跟双创", "AI发展会进入大摆烂时代无所谓安全"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "国产替代是12月主线，主板4天40点688底部150%涨幅",
+    "sentiment": "positive",
+    "key_opinions": ["国产替代是明确主线", "主板4天40点688涨150%", "主线已明牌，涨到进黑屋了"],
+    "mentioned_stocks": ["科创板"]
+  },
+  {
+    "index": 14,
+    "summary": "三国概念股票玄学炒作，常山北明等对应三国人物",
+    "sentiment": "mixed",
+    "key_opinions": ["常山北明对应赵子龙，卧龙对应诸葛亮", "这种炒股方式没人玩得过", "可能是九阳有人出手预判"],
+    "mentioned_stocks": ["常山北明", "卧龙电驱", "卧龙新能", "东吴证券", "蜀道装备", "青龙管业"]
+  },
+  {
+    "index": 15,
+    "summary": "东山精密被吐槽最弱，散户扎堆筹码烂，跟CPO海外链受环境制约",
+    "sentiment": "negative",
+    "key_opinions": ["散户筹码太烂，抄底散户太多", "跟CPO纯海外链需看海外环境脸色", "资金太杂大单对轰，没有一致看多"],
+    "mentioned_stocks": ["东山精密", "沪电股份", "中际旭创", "光迅科技"]
+  },
+  {
+    "index": 16,
+    "summary": "早上情绪热建议10点跑路，但多数人认为情绪并不热反而怕挂",
+    "sentiment": "mixed",
+    "key_opinions": ["早盘情绪热先跑为敬减半仓", "情绪根本不热反而冷淡", "10点止损跑路不持续亏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "华为链4-5天快翻倍不敢追高，但有人认为还有空间",
+    "sentiment": "mixed",
+    "key_opinions": ["华为链快翻倍了不敢进", "不敢进时不会跌，敢进时就结束", "涨到进异动池再考虑买入"],
+    "mentioned_stocks": ["华丰科技", "生益科技", "胜宏科技", "深南电路"]
+  },
+  {
+    "index": 18,
+    "summary": "国算炒的是几十年后的国运，被质疑为宏大叙事和想象力炒作",
+    "sentiment": "mixed",
+    "key_opinions": ["低空经济商业航天也靠想象力", "哪里有热钱去哪里投机", "经典涨了就找利好"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "12月主线是国产替代，国产芯片占比从20%到90%万亿市场",
+    "sentiment": "positive",
+    "key_opinions": ["国产芯片28年占比90%万亿市场年增100%", "老黄被查海外芯片被切断加强替代逻辑", "PE六七百太离谱，每次说主线就补跌"],
+    "mentioned_stocks": ["588170", "北方华创"]
+  },
+  {
+    "index": 20,
+    "summary": "盛合3天涨60%国产链强劲，考虑卖其他票追国产",
+    "sentiment": "positive",
+    "key_opinions": ["盛合3天涨60%国产链太猛", "考虑卖蛆追国产", "盛合是图哥6月推的比金枪鱼强"],
+    "mentioned_stocks": ["盛合晶微"]
+  },
+  {
+    "index": 21,
+    "summary": "比亚迪80多能否回本，两头不讨好且公司内部问题多",
+    "sentiment": "negative",
+    "key_opinions": ["员工离职人才流失，靠营销和克扣维持利润", "欧洲限制大利空压着基本面", "从110补到94快绝望了"],
+    "mentioned_stocks": ["比亚迪"]
+  },
+  {
+    "index": 22,
+    "summary": "大摩称国家队资金60%富余，短期A股反弹可能性大，但存疑",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队资金60%富余短期反弹可能大", "按最高持仓算的不一定还会买满", "国家队子弹无限只有成本"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "创业板被抛弃只管科创，宁德时代拖累整个创业板",
+    "sentiment": "negative",
+    "key_opinions": ["宁德一个人拖累创业板11个点", "宁德好不了创业板也好不了", "四鬼拍门含金量没人比"],
+    "mentioned_stocks": ["宁德时代", "创业板", "寒武纪"]
+  },
+  {
+    "index": 24,
+    "summary": "讨论祖训（高开卖出策略），今天高开且缩量，上周五祖训已卖飞",
+    "sentiment": "mixed",
+    "key_opinions": ["高开要跑，祖训上周五卖飞了", "缩量了可能还要调整", "祖训的人卖飞了不会让上车"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "东山精密百亿成交量散户进出频繁，筹码换手极高持股时间短",
+    "sentiment": "negative",
+    "key_opinions": ["天天百亿成交，散户跟蝗虫一样", "筹码换手每天10%以上", "融资额度暴增9亿没人给散户抬轿"],
+    "mentioned_stocks": ["东山精密"]
+  },
+  {
+    "index": 26,
+    "summary": "大盘3674点反复攻不破，量化策略过3674卖出低位接回",
+    "sentiment": "mixed",
+    "key_opinions": ["3674像拉硬屎反复冲刺", "量化策略过3674卖低位接", "科技资金跑路拉银行跷跷板"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "柯蓝软件连续跌停成交量极低无人接盘，散户被套严重",
+    "sentiment": "negative",
+    "key_opinions": ["跌停成交量才1600万没人跑得掉", "明天放不了最好后天开板", "量化和ETF被动接盘"],
+    "mentioned_stocks": ["柯蓝软件"]
+  },
+  {
+    "index": 28,
+    "summary": "凯莱英、北方华创、泸州老窖三选一或各买1/3讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["稳一点先插眼再加仓", "华创一手太贵仓位压力大", "买华创不如买588170一模一样"],
+    "mentioned_stocks": ["凯莱英", "北方华创", "泸州老窖", "588170"]
+  },
+  {
+    "index": 29,
+    "summary": "券商板块无人问津被称为狗都不玩，踏空整段行情",
+    "sentiment": "negative",
+    "key_opinions": ["券商狗都不玩踏空整段行情", "所有推券商的主播都是骗人的", "压盘工具人暴涨秀肌肉暴跌路边一条"],
+    "mentioned_stocks": ["券商"]
+  },
+  {
+    "index": 30,
+    "summary": "尾盘可能暴拉走势，直接拉上3700不给抛压反应机会",
+    "sentiment": "positive",
+    "key_opinions": ["尾盘狂暴拉升走势", "直接拉上3700不让反应"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "稀土板块再度拉升，尾盘快速拉板洗散户手法重复",
+    "sentiment": "mixed",
+    "key_opinions": ["稀土来回洗散户，昨日拉板今日震荡", "2点过后快速拉升甩散户下车", "北方稀土昨天剧本重演"],
+    "mentioned_stocks": ["北方稀土"]
+  },
+  {
+    "index": 32,
+    "summary": "中际旭创（中大哥）和新易盛（新二哥）走势低迷，筹码消化中",
+    "sentiment": "negative",
+    "key_opinions": ["中际旭创快跟赵姨一桌了", "没量裤不够大伙都穿", "还在消化11月抛压筹码问题"],
+    "mentioned_stocks": ["中际旭创", "新易盛", "宁德时代", "东山精密", "胜宏科技"]
+  },
+  {
+    "index": 33,
+    "summary": "常山北明能否带动三国题材炒作，玄学概念再次发散",
+    "sentiment": "mixed",
+    "key_opinions": ["常山北明赵子龙等三国玄学炒作", "想象力不如你们感到羞愧", "短线不让炒了，卧龙叠加jjr概念"],
+    "mentioned_stocks": ["常山北明", "卧龙电驱", "卧龙新能", "东吴证券", "蜀道装备", "青龙管业", "常山药业"]
+  },
+  {
+    "index": 34,
+    "summary": "感谢华为带动行情，但提醒出货时别骂华为",
+    "sentiment": "positive",
+    "key_opinions": ["华为是民族企业民族骄傲", "出货时别骂华为", "华为韬定律套了不少人"],
+    "mentioned_stocks": ["华为"]
+  },
+  {
+    "index": 35,
+    "summary": "稀土三兄弟尾盘偷袭拉升，剧本和昨天一模一样",
+    "sentiment": "mixed",
+    "key_opinions": ["尾盘2点后直线拉升甩散户", "在中钨持股体验很差", "跟昨天剧本一模一样"],
+    "mentioned_stocks": ["北方稀土", "中钨高新"]
+  },
+  {
+    "index": 36,
+    "summary": "玄学炒作巴菲特概念股，各种谐音梗搞笑",
+    "sentiment": "mixed",
+    "key_opinions": ["共进午餐概念603118", "巴安水务退市绝版完美契合", "沃伦巴菲特沃特股份谐音"],
+    "mentioned_stocks": ["603118", "巴安水务", "比亚迪", "中石油", "阿里巴巴", "沃特股份"]
+  },
+  {
+    "index": 37,
+    "summary": "智谱港股高开4%后暴跌11%，被老庄收割",
+    "sentiment": "negative",
+    "key_opinions": ["高开4点吃16个点巨亏", "港股通不能被做空大资金收割", "没国家队护盘就是这样"],
+    "mentioned_stocks": ["智谱"]
+  },
+  {
+    "index": 38,
+    "summary": "稀土板块暴拉涨停，工信部加强总量控制与兼并重组催化",
+    "sentiment": "positive",
+    "key_opinions": ["稀土三兄弟全部涨停穿云箭", "工信部加强稀土总量控制兼并重组", "稀土拉动带动半导体材料上攻"],
+    "mentioned_stocks": ["北方稀土", "中钨高新"]
+  },
+  {
+    "index": 39,
+    "summary": "腿式机器人出口管制，是否成为主线存在分歧",
+    "sentiment": "mixed",
+    "key_opinions": ["别人卡我们算力我们卡机器人", "不让出口怎么赚钱是利空", "长远来看影响不大国内不够用"],
+    "mentioned_stocks": ["宇树科技", "特斯拉"]
+  },
+  {
+    "index": 40,
+    "summary": "讨论论坛发帖员带任务灌水，观点混乱纯恶心人",
+    "sentiment": "negative",
+    "key_opinions": ["发帖员同时输出相反观点纯恶心", "有些是串子有些是赌钱亢奋", "反正都是对手盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "大盘连续两天进攻3674失败，是牛熊分界线压力位",
+    "sentiment": "mixed",
+    "key_opinions": ["3674是大A牛熊分界线", "必须科技主线带上去才算站稳", "证券打助攻非要站稳3674"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "瑞银下调年末金价目标价至4250美元",
+    "sentiment": "negative",
+    "key_opinions": ["瑞银下调金价目标至4250美元"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 43,
+    "summary": "大胆看多持有，不频繁做T，跌的空间有限",
+    "sentiment": "positive",
+    "key_opinions": ["大胆持有不用频繁做T", "银行红了就走", "别频繁做T卖飞了"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 44,
+    "summary": "午盘最后5分钟指数直线拉升，疑似反量化策略手法",
+    "sentiment": "mixed",
+    "key_opinions": ["最后5分钟指数全拉直线", "拉5分钟直线泄2小时斜线反量化", "一天天太吓人了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "国产替代逻辑类似去年存储和海外链行情",
+    "sentiment": "positive",
+    "key_opinions": ["类似去年存储和海外链逻辑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "歌尔股份暴跌原因不明，可能涉及芯片采购和国补取消",
+    "sentiment": "negative",
+    "key_opinions": ["涨时畏缩跌时重拳出击", "老黄听证会芯片不卖致跌", "明年无家电国补还有别的原因"],
+    "mentioned_stocks": ["歌尔股份"]
+  },
+  {
+    "index": 47,
+    "summary": "华为链直线起飞，因DS证实华为卡性价比高且国产替代加速",
+    "sentiment": "positive",
+    "key_opinions": ["华为链从上周四快翻倍了", "DS证实华为卡价格有性价比", "国产只差光刻机全链条跑通"],
+    "mentioned_stocks": ["华为"]
+  },
+  {
+    "index": 48,
+    "summary": "中际旭创持续疲软被均线压制，机构转向国产标的",
+    "sentiment": "negative",
+    "key_opinions": ["中际最差被均线压死", "机构把海外仓移到国产上", "直接588170别买有的没的"],
+    "mentioned_stocks": ["中际旭创", "588170"]
+  },
+  {
+    "index": 49,
+    "summary": "行情持续上涨考验散户心理，降低仓位后天天涨踏空感强烈",
+    "sentiment": "positive",
+    "key_opinions": ["降低仓位就天天涨强烈踏空感", "不割懦夫割患得患失的", "这几天要建立信心赌国运"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "推荐适合做T的ETF，中韩半导体T+0最受推荐",
+    "sentiment": "mixed",
+    "key_opinions": ["中韩半导体T+0适合做T", "黄金ETF也可做T", "沪深300适合稳健做T"],
+    "mentioned_stocks": ["中韩半导体ETF", "黄金ETF", "沪深300", "中证2000", "516730"]
+  }
+]
+```
