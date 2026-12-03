@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论韩国股市六连阳表现，对比A股国家队救市效果，指出韩国也有类似救市措施。",
+    "sentiment": "negative",
+    "key_opinions": ["韩国六连阳表现强于A股", "A股3674点久攻不下", "韩国也有国家队救市"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "超短交易者计划重拾超短策略，讨论龙空龙交易模式，分析华为板块内龙头与跟风股的选择。",
+    "sentiment": "mixed",
+    "key_opinions": ["盈利来自主升核心，亏损来自杂毛追单", "龙头不敢买就别买该题材", "板块内高低切节点需谨慎"],
+    "mentioned_stocks": ["常山", "拓维", "华胜", "证通", "城地", "哈药", "九阳"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论'久留美'魔咒周四效应，网友关注国家队是否会拉升创业板，整体情绪偏调侃。",
+    "sentiment": "mixed",
+    "key_opinions": ["久留美魔咒周四大概率下跌", "国家队午盘拉升创业板救市", "国家意志面前市场规律失效"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论华为是否为'东方英伟达'，部分人看好华为链前景，部分人质疑缺乏业绩支撑。",
+    "sentiment": "mixed",
+    "key_opinions": ["华为链还在山脚，现在不敢进翻十倍才进", "没业绩散户接盘风险大", "华为不是上市公司无法直接买"],
+    "mentioned_stocks": ["华为链", "海光"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论北化和江南化工因央企重组利好一字板，分析股权划转方案及追涨风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["北化100%股权划转是核心标的", "利好或已提前消化，谨慎追涨", "有埋伏资金的票非常难做"],
+    "mentioned_stocks": ["北化", "江南化工", "特化", "新华"]
+  },
+  {
+    "index": 6,
+    "summary": "预测黄金短期继续下跌至700左右，明年横盘，后年启动，引发黄金投资逻辑讨论。",
+    "sentiment": "mixed",
+    "key_opinions": ["黄金短期还有10%跌幅", "降息预期下明年可能提前启动", "黄金更多是资产配置而非增值"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 7,
+    "summary": "孙宇晨称AI交易顶峰已过，引发关于虚拟币与AI竞争关系及美债收益率讨论。",
+    "sentiment": "negative",
+    "key_opinions": ["虚拟币与AI是天然对手盘", "十年期美债收益率重回5%", "虚拟币主要用途是洗钱"],
+    "mentioned_stocks": ["虚拟币", "美债"]
+  },
+  {
+    "index": 8,
+    "summary": "楼主想看美股笑话未果，网友指出英伟达人事风波等事件已是笑话，讨论美股与A股对比。",
+    "sentiment": "mixed",
+    "key_opinions": ["美股10月11月连续下跌也是笑话", "英伟达人事动荡影响巨大", "美股公司业绩真实PE合理"],
+    "mentioned_stocks": ["英伟达", "纳指"]
+  },
+  {
+    "index": 9,
+    "summary": "推荐移远通信作为端侧AI标的，看好业绩增长和机器人落地场景，计划中长线持仓。",
+    "sentiment": "positive",
+    "key_opinions": ["移远通信业绩实打实增收增利", "工业和割草机器人已充分落地", "比广和通估值更合理"],
+    "mentioned_stocks": ["移远通信", "广和通", "沪硅"]
+  },
+  {
+    "index": 10,
+    "summary": "讨论中远海控能否走中国神华的去周期化老路，多数人认为业务单一难以类比。",
+    "sentiment": "mixed",
+    "key_opinions": ["神华靠一体化平滑周期影响", "中远仍是纯粹周期股", "海狗业务太单一难去周期"],
+    "mentioned_stocks": ["中国神华", "中远海控"]
+  },
+  {
+    "index": 11,
+    "summary": "讨论大盘普涨是否接近尾声，多数人已获利丰厚，市场分歧加大，量能有所缩量。",
+    "sentiment": "mixed",
+    "key_opinions": ["不少人大赚三四十个点该收手了", "量缩难维持普涨会分化", "国产替代可能相对强一些"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "论坛全是华为话题，讨论周四魔咒是否应验，华为板块可能面临分化抢跑。",
+    "sentiment": "negative",
+    "key_opinions": ["论坛全是华为需警惕", "华为链可能面临分化", "最近炒小炒差妖股多"],
+    "mentioned_stocks": ["华为"]
+  },
+  {
+    "index": 13,
+    "summary": "任正非称超越美国只是时间问题，引发华为与英伟达对比讨论，部分人觉得利好过多存疑。",
+    "sentiment": "mixed",
+    "key_opinions": ["利好消息频发恐散户接盘", "华为份额已超英伟达增量", "时间问题是最大不确定性"],
+    "mentioned_stocks": ["华为", "英伟达"]
+  },
+  {
+    "index": 14,
+    "summary": "踏空后追高买入被套，讲述反复冲高回落的煎熬经历，多数人劝不要追高。",
+    "sentiment": "negative",
+    "key_opinions": ["追高买入当天冲高回落很难受", "昨天回调不冲今天冲什么", "错过可以不做不做就不亏"],
+    "mentioned_stocks": ["恒生科技", "真视通"]
+  },
+  {
+    "index": 15,
+    "summary": "讨论英伟达国会听证期间股价在150美元附近震荡，关注后续政治风险影响。",
+    "sentiment": "mixed",
+    "key_opinions": ["国会听证前股价在150震荡", "明年民主党上台问询更严格", "黄仁勋可能再次被开除"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 16,
+    "summary": "美股即将实行23小时交易，讨论对恒生科技创新药持仓的影响及流动性担忧。",
+    "sentiment": "negative",
+    "key_opinions": ["担心港股流动性被美股抽走", "23小时交易徒增噪音", "手续费会大幅增加"],
+    "mentioned_stocks": ["恒生科技", "创新药"]
+  },
+  {
+    "index": 17,
+    "summary": "小米二老板套现37亿引发讨论，部分人指出减持计划早已预告，部分人质疑金额真实性。",
+    "sentiment": "negative",
+    "key_opinions": ["减持计划一年前已预告", "一天减完一年额度激进", "开公司就是为了卖公司"],
+    "mentioned_stocks": ["小米"]
+  },
+  {
+    "index": 18,
+    "summary": "讨论持有港股科技标的白天看A股晚上祈祷美股，反映投资者双重焦虑心态。",
+    "sentiment": "negative",
+    "key_opinions": ["白天看A股晚上祈祷美股", "拿着港股科技很烧心", "23小时交易可以一直祈祷了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "讨论周四一致看跌是否构成反向信号，国家队提前出手维护市场情绪。",
+    "sentiment": "mixed",
+    "key_opinions": ["一致看跌不算真正一致", "国家队提前出手护盘", "一致跌真的会跌一致涨也跌"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 20,
+    "summary": "盛合3天涨60%引发关注，国产链表现强势，讨论是否应追涨国产替代标的。",
+    "sentiment": "positive",
+    "key_opinions": ["盛合3天涨60%国产链极强", "考虑追涨国产替代标的", "盛合当年被推荐现已大涨"],
+    "mentioned_stocks": ["盛合"]
+  },
+  {
+    "index": 21,
+    "summary": "闲聊圣诞节怎么过，多数人因股票收益决定消费计划，轻松话题。",
+    "sentiment": "positive",
+    "key_opinions": ["怎么过取决于A股赚多少钱", "圣诞节在家待着过元旦", "轻度娱乐讨论"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "华为链有情绪无业绩仍被炒作，讨论该板块是短线投机还是可持续主线。",
+    "sentiment": "mixed",
+    "key_opinions": ["华为链情绪好但无业绩支撑", "位置不高不高阈值很低容易涨", "一季度以上反弹才是主线"],
+    "mentioned_stocks": ["华为链", "润和"]
+  },
+  {
+    "index": 23,
+    "summary": "调研显示华为昇腾950运营经济账不确定，只有少数厂商愿兜底，质疑华为链炒作逻辑。",
+    "sentiment": "negative",
+    "key_opinions": ["昇腾950经济账待考证", "华为链本就是题材炒作", "上下游利润率低不受兜底影响"],
+    "mentioned_stocks": ["华为链", "昇腾950", "哈勃"]
+  },
+  {
+    "index": 24,
+    "summary": "调侃黄仁勋不穿皮衣改穿行政夹克，引发美股AI链利空的幽默讨论。",
+    "sentiment": "mixed",
+    "key_opinions": ["皮衣没了灵魂也没了", "行政夹克暗示体制保护", "纯属调侃性质"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 25,
+    "summary": "咨询有月月分红的红利ETF，讨论ETF分红与股票股息的区别及具体产品。",
+    "sentiment": "mixed",
+    "key_opinions": ["央企红利ETF月月分红10万分400", "ETF分红是净值分配不是股息", "场外南方红利50可月月分"],
+    "mentioned_stocks": ["央企红利ETF", "南方红利50", "华泰"]
+  },
+  {
+    "index": 26,
+    "summary": "柯蓝软件连续跌停流动性极差，讨论ST股跌停板放量少、ETF被动买入等现象。",
+    "sentiment": "negative",
+    "key_opinions": ["成交极低跑不掉很惨", "明天放不了最好后天开板", "ETF被动买入流动性差的股票"],
+    "mentioned_stocks": ["柯蓝软件"]
+  },
+  {
+    "index": 27,
+    "summary": "分享央国企价值投资逻辑，部分认同分红稳定、不担心退市，部分批评央企体制问题。",
+    "sentiment": "mixed",
+    "key_opinions": ["央国企分红稳定不怕退市", "地方国企债务问题可能隐匿", "A股更适合投机不适合价值投资"],
+    "mentioned_stocks": ["中国银行", "中国移动", "中国海油", "中国石油", "中国石化"]
+  },
+  {
+    "index": 28,
+    "summary": "楼主与母亲就常山是否回本卖出产生分歧，讨论家庭投资决策和止损策略。",
+    "sentiment": "negative",
+    "key_opinions": ["回本就走还是贪行情看法分歧", "挂条件单破板走控制风险", "教别人炒股的下场很惨"],
+    "mentioned_stocks": ["常山"]
+  },
+  {
+    "index": 29,
+    "summary": "质疑国家队为何小幅下跌就出手救市，讨论国家队意图和周四前的市场预期。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队小幅下跌就救市太积极", "怕散户跑路维持信心", "担心美股23小时交易抽走资金"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 30,
+    "summary": "华为链4-5天接近翻倍，投资者犹豫不敢追高，讨论追高风险和替代标的。",
+    "sentiment": "negative",
+    "key_opinions": ["越涨越高越不敢进", "敢进时行情差不多结束", "不能做空拉一倍后出货容易"],
+    "mentioned_stocks": ["华为链", "华丰科技", "生益科技", "深南电路"]
+  },
+  {
+    "index": 31,
+    "summary": "富时A50指数调整引发讨论，多数人批评指数高位接盘、调入调出时机不当。",
+    "sentiment": "negative",
+    "key_opinions": ["指数调整高位接盘没眼光", "6月调入科技吃满下跌浪", "调入就会被做空"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "建议本周减仓防范下周美股23小时交易抽血风险，讨论行情阶段性特征。",
+    "sentiment": "negative",
+    "key_opinions": ["防止23小时交易抽血拖累", "行情三波现在还在第一波", "大伙都清仓才开始减太晚"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "理性讨论凯莱英、北方华创、泸州老窖哪个更适合买入，关注买入时机和仓位分配。",
+    "sentiment": "mixed",
+    "key_opinions": ["稳一点先插眼再加仓", "华创一手太贵占仓位大", "华创可用ETF替代一模一样"],
+    "mentioned_stocks": ["凯莱英", "北方华创", "泸州老窖", "588170"]
+  },
+  {
+    "index": 34,
+    "summary": "调侃珍惜500元以下的中际旭创，达链光模块预期不高。",
+    "sentiment": "negative",
+    "key_opinions": ["珍惜低股价的中际旭创", "达链光模块预期有限", "吃点好的别买垃圾"],
+    "mentioned_stocks": ["中际旭创"]
+  },
+  {
+    "index": 35,
+    "summary": "调侃可口可乐被拉涨是国家队行为，讨论美股和A股的市场生态差异。",
+    "sentiment": "mixed",
+    "key_opinions": ["可乐涨一个点不算拉升", "可乐市盈率偏高", "只有一条裤子大家抢穿"],
+    "mentioned_stocks": ["可口可乐", "纳指"]
+  },
+  {
+    "index": 36,
+    "summary": "讨论国内是否有渠道购买英伟达芯片，走私渠道受阻后国产替代被迫推进。",
+    "sentiment": "mixed",
+    "key_opinions": ["买不到达子卡不代表昇腾强", "走私渠道少数人捞钱", "没得选只能用国产替代"],
+    "mentioned_stocks": ["英伟达", "昇腾", "寒武纪"]
+  },
+  {
+    "index": 37,
+    "summary": "科技红利换来换去不如躺着持有中远海控，讨论航运股的周期性和持仓策略。",
+    "sentiment": "mixed",
+    "key_opinions": ["海狗是万能铲子股出海必运", "新船下水不必然影响运力", "模拟仓全仓海狗比实盘强"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 38,
+    "summary": "美股半导体翻红期待明日A股跟涨，讨论中美股市联动关系。",
+    "sentiment": "positive",
+    "key_opinions": ["美股半导体翻红明天A股跟涨", "美股在跟A股走", "纳指连阳该回调了"],
+    "mentioned_stocks": ["纳指"]
+  },
+  {
+    "index": 39,
+    "summary": "讨论3674点成为强压力位，多次冲高回落，关注行情是否就此结束。",
+    "sentiment": "mixed",
+    "key_opinions": ["3674多次冲不破是强压力", "3600也是强支撑看多方力量", "国家队还有万亿子弹不会结束"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "调侃'久留美'周四魔咒屡试不爽，建议周四开空单捡钱，但美股走势存变数。",
+    "sentiment": "mixed",
+    "key_opinions": ["周四开空单似乎稳赚", "美股今晚可能翻红打脸", "上周四开空单周五就被平了"],
+    "mentioned_stocks": ["纳指"]
+  },
+  {
+    "index": 41,
+    "summary": "讨论明天低开预期，原因包括美股盘前下跌、周四魔咒、3674未站稳等多重因素。",
+    "sentiment": "negative",
+    "key_opinions": ["美股盘前下跌导致低开预期", "周四做多意愿本就不强", "连续两天未站稳3674压力大"],
+    "mentioned_stocks": ["纳指"]
+  },
+  {
+    "index": 42,
+    "summary": "传闻长鑫HBM良率达60-70%，讨论国产存储技术进展与股价相关性，提醒勿信消息。",
+    "sentiment": "mixed",
+    "key_opinions": ["长鑫HBM良率60-70%是好消息", "短期股价看资金情绪不看技术", "越看好科技越该看空科技股"],
+    "mentioned_stocks": ["长鑫存储", "海力士"]
+  },
+  {
+    "index": 43,
+    "summary": "期待明天高低切换，看好AIDC电源链个股，持仓信心较足。",
+    "sentiment": "positive",
+    "key_opinions": ["期待明天高低切换行情", "AIDC电源链一条龙看好", "已有持仓准备继续持有"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "小票情绪股回暖，九阳和真视通被监管，科技主线不死小票难以持续。",
+    "sentiment": "mixed",
+    "key_opinions": ["九阳西落东升情绪回暖", "九阳真视通被强行监管", "科技不死小票起不来"],
+    "mentioned_stocks": ["九阳", "真视通"]
+  },
+  {
+    "index": 45,
+    "summary": "讨论油价新一轮上涨开启的原因，包括伊朗局势、战争风险溢价和地缘政治影响。",
+    "sentiment": "mixed",
+    "key_opinions": ["油价短期底部反转开启上涨", "战争风险溢价支撑油价", "明年油价中枢在90-100美元"],
+    "mentioned_stocks": ["原油"]
+  },
+  {
+    "index": 46,
+    "summary": "美国司法部向英伟达发出传票调查芯片走私，国会质询中黄仁勋推责给CFO和法务。",
+    "sentiment": "negative",
+    "key_opinions": ["司法部调查芯片走私英伟达被传唤", "黄仁勋推责给CFO和法务", "明年民主党上台质询更严格"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 47,
+    "summary": "讨论明天市场分化是上车机会还是下车契机，建议观察华为概念走势判断方向。",
+    "sentiment": "mixed",
+    "key_opinions": ["华为不跌则可放心买华为跌则跑", "暂避周四风险下周一再操作", "被套的既没子弹上车也舍不得下车"],
+    "mentioned_stocks": ["华为概念"]
+  },
+  {
+    "index": 48,
+    "summary": "质疑国产链逻辑不硬，龙头股无业绩支撑，讨论真正的国产替代标的应在科创板。",
+    "sentiment": "negative",
+    "key_opinions": ["国产链领头股无业绩逻辑不硬", "真龙头在688科创股", "国产链和华为题材是两回事"],
+    "mentioned_stocks": ["中芯国际", "盛合晶微", "华丰科技", "深南电路", "长电科技", "沪电股份"]
+  },
+  {
+    "index": 49,
+    "summary": "日元贬值突破161引发讨论，关注日本卖美债救汇率、日元贬值对旅游和经济影响。",
+    "sentiment": "negative",
+    "key_opinions": ["日元贬值突破161需卖美债托底", "去日本旅游性价比提高", "日本抵押美债换美元救汇率"],
+    "mentioned_stocks": ["日元", "美债"]
+  },
+  {
+    "index": 50,
+    "summary": "吐槽券商板块踏空整段行情，呼吁远离券商股，认为券商只是牛市工具股。",
+    "sentiment": "negative",
+    "key_opinions": ["券商狗都不玩踏空整段行情", "推券商的主播都是骗子", "券商是压盘工具暴涨秀肌肉暴跌路边一条"],
+    "mentioned_stocks": ["券商"]
+  }
+]
+```
