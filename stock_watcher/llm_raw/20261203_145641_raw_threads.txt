@@ -1,0 +1,319 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论恒生/港股是否见底，有人认为低位可买入，但普遍缺乏信心，被套居多",
+    "sentiment": "mixed",
+    "key_opinions": ["恒生已跌至低位，部分港股较便宜", "美国滞胀风险可能令港股继续下跌", "被套太深已无耐心，缺乏增量资金入场"],
+    "mentioned_stocks": ["恒生指数", "恒生科技"]
+  },
+  {
+    "index": 2,
+    "summary": "伊朗外交部要求尊重航行自由和石油出口，讨论中东局势对油价及地缘博弈影响",
+    "sentiment": "negative",
+    "key_opinions": ["封锁反而让美俄沙特获利，油价已脱敏", "伊朗文官政府难约束革命卫队", "美国继续经济封锁施压伊朗"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "讨论明天能否放量大涨，多数人不乐观，认为需要利好刺激或技术面配合",
+    "sentiment": "mixed",
+    "key_opinions": ["明天又是关键一天，缺乏利好恐难拉起", "收下影线则短期有戏", "有人满仓期待反弹但信心不足"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论科技股是否借外围利好出货，多数人认为是正常波动而非出货",
+    "sentiment": "mixed",
+    "key_opinions": ["散户思维：涨跌横盘都说出货", "走势正常有承接，不必过度恐慌", "高位出货逻辑过于简单化"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "轮动太快难以把握，建议空仓观望或管住手，别轻易追涨",
+    "sentiment": "negative",
+    "key_opinions": ["轮动太快追不上，观望为主", "开超市容易被套", "伸手必挨打，不如不操作"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "感叹A股跳不动也涨不动，3500家上涨但指数绿，涨跌不跌的诡异局面",
+    "sentiment": "mixed",
+    "key_opinions": ["跌不动涨不动，盘面平稳让人心慌", "3500家上涨但指数仍是绿的", "不跌只是资金没卖，一卖就崩"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "疑惑昨天宽基突然爆量买盘的意图，猜测是维稳或护盘操作",
+    "sentiment": "mixed",
+    "key_opinions": ["爆量买盘可能是维稳大盘", "留着今天拉配合外围突破更好", "给市场打激素先吊着命"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "满仓胜宏科技未达预期，纠结是否清仓，建议适当减仓控风险",
+    "sentiment": "negative",
+    "key_opinions": ["该涨不涨考虑清仓或减仓", "连续冲3674失败需回去筑底", "有利润该走就走一半落袋为安"],
+    "mentioned_stocks": ["胜宏科技"]
+  },
+  {
+    "index": 9,
+    "summary": "寒武纪不跟随指数反弹，讨论华为GPU竞争、机构偏好小票及反腐影响",
+    "sentiment": "negative",
+    "key_opinions": ["华为入局GPU可能冲击寒武纪", "年底机构不拉大票偏爱小票", "国产芯片反腐影响不可忽视"],
+    "mentioned_stocks": ["寒武纪"]
+  },
+  {
+    "index": 10,
+    "summary": "寻找非科技方向的超跌板块轮动机会，讨论房地产、恒科、白酒等",
+    "sentiment": "mixed",
+    "key_opinions": ["超跌板块等量化资金拉升", "房地产和恒科缺乏资金关注", "白酒、光伏、电池底部待轮动"],
+    "mentioned_stocks": ["恒生科技", "房地产ETF", "光伏ETF"]
+  },
+  {
+    "index": 11,
+    "summary": "发帖者薅了一天利润表示感恩",
+    "sentiment": "positive",
+    "key_opinions": ["当日操作获利，表示感谢"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "讨论银行板块被拉抬护指数，科技股走势如心电图",
+    "sentiment": "negative",
+    "key_opinions": ["银行被直接买盘拉升护指数", "科技股如心电图毫无活力", "银行卖盘少于科技所以被选中"],
+    "mentioned_stocks": ["中芯国际", "银行ETF"]
+  },
+  {
+    "index": 13,
+    "summary": "光迅科技大涨原因讨论：华为链、游资炒作、量子通信及解禁前拉升",
+    "sentiment": "mixed",
+    "key_opinions": ["华为链和量子通信概念助推", "游资短线炒作拉涨停", "16号解禁前拉升出货嫌疑"],
+    "mentioned_stocks": ["光迅科技", "兆易创新"]
+  },
+  {
+    "index": 14,
+    "summary": "九阳股份跌停，讨论炒作退潮后被套赌徒的命运",
+    "sentiment": "negative",
+    "key_opinions": ["热点退潮后跌停套住赌徒", "九阳已非热点聪明资金已撤", "留在里面的只剩不理智的人"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 15,
+    "summary": "建议本周减仓，担心下周被外部风险拖累，讨论卡脖子行情三阶段",
+    "sentiment": "negative",
+    "key_opinions": ["担心外部风险拖累应减仓", "利空太多这只是反弹", "卡脖子行情仍在第一波炒作期"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "讨论英伟达技术护城河及黄仁勋不可替代性",
+    "sentiment": "positive",
+    "key_opinions": ["英伟达技术是核心护城河", "黄仁勋亲临基层技术不可替代", "黄仁勋学术背景强于普通商人"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 17,
+    "summary": "科技股渡劫失败讨论，有人认为是正常调整，也有人担忧C杀开始",
+    "sentiment": "mixed",
+    "key_opinions": ["外盘利好也拉不动，担忧瀑布下跌", "基本面没变只是喊话维稳", "正常筹码交换，不必每天涨停"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "量子科技板块突然拉升，讨论量子加密及AI安全概念炒作",
+    "sentiment": "mixed",
+    "key_opinions": ["量子加密是AI安全延伸线", "NSA推动后量子加密过渡", "量化资金拉起同板块数字货币股"],
+    "mentioned_stocks": ["格尔软件", "天融信"]
+  },
+  {
+    "index": 19,
+    "summary": "航天板块连续两天异动，发帖者已买入航天发展",
+    "sentiment": "positive",
+    "key_opinions": ["航天板块连续两天异动", "已买入航天发展跟随"],
+    "mentioned_stocks": ["航天发展"]
+  },
+  {
+    "index": 20,
+    "summary": "观察到龙队未出手但场外资金护盘，讨论筹码互换和下周行情",
+    "sentiment": "mixed",
+    "key_opinions": ["场外资金在韩国跳水时护盘", "刚性空头离场阻力减小", "半导体设备弱得刻意，ETF材料飞了"],
+    "mentioned_stocks": ["半导体设备ETF"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论散户当耐心资本等待主力割肉捡筹码的可能性",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量观望或能捡到便宜筹码", "散户资金少最没耐心", "外部环境不好主力不敢轻动"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "3500+家上涨但指数全绿，感叹下跌无力而指数依然差",
+    "sentiment": "mixed",
+    "key_opinions": ["个股普涨但指数依然全绿", "跌不动但指数依然疲软"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "华为链下跌给其他股票供血，3500家红盘，讨论资金切换",
+    "sentiment": "mixed",
+    "key_opinions": ["华为链回调资金流向其他板块", "短线抱团被打压九阳就是例子", "大票进小票资金往大票切换"],
+    "mentioned_stocks": ["九阳股份", "证通电子", "华胜天成"]
+  },
+  {
+    "index": 24,
+    "summary": "建议直接拉银行保指数，3500家涨但指数仍绿",
+    "sentiment": "mixed",
+    "key_opinions": ["涨的个股对指数影响太小", "拉银行省钱省力护指数", "最好回踩3550给上车机会"],
+    "mentioned_stocks": ["银行ETF"]
+  },
+  {
+    "index": 25,
+    "summary": "场外资金不愿回来，缩量观望，讨论如何才能吸引增量资金",
+    "sentiment": "negative",
+    "key_opinions": ["拉涨拉跌都在缩量，资金不愿入场", "创业板不回调观望资金不敢进", "没增量资金怎么哄都是空谈"],
+    "mentioned_stocks": ["创业板指"]
+  },
+  {
+    "index": 26,
+    "summary": "资金行为癫狂，张江高科突然拉板又破板，量化资金制造波动",
+    "sentiment": "mixed",
+    "key_opinions": ["突然拉板又破板不知意欲何为", "量化资金测试跟风盘", "每天轮动拉几个票放人走"],
+    "mentioned_stocks": ["张江高科", "青龙管业"]
+  },
+  {
+    "index": 27,
+    "summary": "讨论北化和江南化工合并是否类似南北车合并，散户能否挤进去",
+    "sentiment": "mixed",
+    "key_opinions": ["疑似合并重组题材", "小散恐难以参与"],
+    "mentioned_stocks": ["北化股份", "江南化工"]
+  },
+  {
+    "index": 28,
+    "summary": "光大光二调整中成交量尚可，阴量不大随时可能再启动",
+    "sentiment": "positive",
+    "key_opinions": ["调整期阴量半量，随时再启动", "已满仓等待启动"],
+    "mentioned_stocks": ["光大证券"]
+  },
+  {
+    "index": 29,
+    "summary": "推荐移远通信，看好端侧AI和机器人落地场景，打底仓长期持有",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI少数能看的标的，业绩增收增利", "工业和割草机器人已充分落地", "估值相对合理优于同类标的"],
+    "mentioned_stocks": ["移远通信", "广和通"]
+  },
+  {
+    "index": 30,
+    "summary": "某票已翻倍但仍想拉升，资金吃独食不给散户机会",
+    "sentiment": "negative",
+    "key_opinions": ["几天翻倍还要拉太贪心", "九阳股份跌停不拉", "资金吃独食不给散户入场"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 31,
+    "summary": "认为一周只拉一根大阳，其余天数消化，这就是所谓稳定",
+    "sentiment": "mixed",
+    "key_opinions": ["一周一根大柱其余调整", "这种节奏就是所谓的稳定行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "讨论发帖员/串子的目的，疑似带任务扰乱或引流",
+    "sentiment": "negative",
+    "key_opinions": ["发帖员输出混乱观点，疑似串子恶心人", "不回复自己帖子的是发帖员", "反正都是你的对手盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "连续缩量难以操作，量化靠大涨大跌赚钱，散户体感极差",
+    "sentiment": "negative",
+    "key_opinions": ["缩量没得玩准备跑路", "量化靠大幅波动赚钱", "上午高抛下午低吸，放量就拿住"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "一跌反而活跃了，有资金托底，国家队在里面不慌",
+    "sentiment": "positive",
+    "key_opinions": ["跌不下去有资金托着，周五或突破", "国家队在场跌了可以继续加仓", "担心复刻11月行情需要洗一轮"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "讨论国内是否还有渠道购买英伟达芯片，走私渠道及国产替代",
+    "sentiment": "negative",
+    "key_opinions": ["一直买不到但以前靠东南亚机房", "走私渠道存在但成本高昂", "没得选只能用国产芯片"],
+    "mentioned_stocks": ["英伟达", "寒武纪"]
+  },
+  {
+    "index": 36,
+    "summary": "男子与Claude聊天扬言炸毁Anthropic总部被FBI跨国调查",
+    "sentiment": "negative",
+    "key_opinions": ["AI安全和监管问题引发讨论", "跨国执法引发隐私担忧", "AI平台封号原因令人不安"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "美日韩齐涨而A股趴着不动，感叹跟跌不跟涨",
+    "sentiment": "negative",
+    "key_opinions": ["美日韩起飞A股趴着", "只跟跌不跟涨的老毛病", "4000家红盘但指数仍弱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "讨论今天能否战胜'久留美'，个股红多绿少但指数绿",
+    "sentiment": "mixed",
+    "key_opinions": ["久留美不败金身或破功", "只有恒科真跌其余像洗盘", "国家队不动手就是自由落体"],
+    "mentioned_stocks": ["恒生科技"]
+  },
+  {
+    "index": 39,
+    "summary": "持仓票依托5天线轮流启动，走势清晰但需关注创业板是否破5日线",
+    "sentiment": "positive",
+    "key_opinions": ["大部分票踩5天线就弹起", "创业板跌破5日线太多需减仓", "收在5日线附近就继续持有"],
+    "mentioned_stocks": ["光迅科技"]
+  },
+  {
+    "index": 40,
+    "summary": "上午卖光后下午准备满仓买回，做T操作",
+    "sentiment": "mixed",
+    "key_opinions": ["下午2:30满仓买入冲就完事", "每天高卖低买做T", "今天不如外围强但可操作"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "网红债基回撤剧烈，信用债风险暴露，讨论债券投资策略",
+    "sentiment": "negative",
+    "key_opinions": ["信用债受华发影响回撤很大", "金股债都亏不如放余额宝", "买债基应选国债类或货基"],
+    "mentioned_stocks": ["债基", "余额宝"]
+  },
+  {
+    "index": 42,
+    "summary": "长鑫兆易基本面好但被市场抛弃，存储股被提前交易业绩萎缩",
+    "sentiment": "negative",
+    "key_opinions": ["存储锁单赚钱能力强但被抛弃", "七月A杀后趋势难反转", "真赚钱的反而被提前交易萎缩"],
+    "mentioned_stocks": ["长鑫存储", "兆易创新", "英伟达"]
+  },
+  {
+    "index": 43,
+    "summary": "中际旭创走势极差被称为总熊头，对比寒武纪和茅台",
+    "sentiment": "negative",
+    "key_opinions": ["中际旭创是科技股中最差的", "寒武纪跌幅也很大但相对好些", "茅台股价最稳几乎没动"],
+    "mentioned_stocks": ["中际旭创", "寒武纪", "贵州茅台", "新易盛"]
+  },
+  {
+    "index": 44,
+    "summary": "A股两次战胜'久留美'，认为在GJD护盘下走势会转好",
+    "sentiment": "positive",
+    "key_opinions": ["GJD护盘下市场稳定", "科技股今日全在猛冲", "大半仓在科技里面信心较足"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "疑似黑周四再现，担忧被'久留美'打败",
+    "sentiment": "negative",
+    "key_opinions": ["黑周四魔咒或再现", "久留美传说源自早期动画"],
+    "mentioned_stocks": []
+  }
+]
+```
