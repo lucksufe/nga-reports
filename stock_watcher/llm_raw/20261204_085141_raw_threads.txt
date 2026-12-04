@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论加密货币暴跌与A股科技股波动对比，有用户用杠杆做空盈利但差点被强平",
+    "sentiment": "mixed",
+    "key_opinions": ["加密市场波动不如A股科技大", "币圈高杠杆放大波动风险", "跌15%也算大跌了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "美日韩股市大涨，讨论A股能否突破，多数人持怀疑态度认为会被拉回",
+    "sentiment": "mixed",
+    "key_opinions": ["每次以为突破都会被打回来", "关键日3000点操盘手有自己打法", "突破最好机会但信心不足"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "讨论2026年度热词图片，围绕\"明天很关键\"\"站在光里\"等股市流行语展开",
+    "sentiment": "mixed",
+    "key_opinions": ["明天很关键是年度热词", "缺少站在光里等经典语录", "致敬多头"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "韩国指数修复至暴跌底部，对比A股各指数远未回到该位置，认为A股偏弱",
+    "sentiment": "negative",
+    "key_opinions": ["A股各指数远未修复到位", "对比韩国仍显弱势"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "调侃韩国股市暴涨，讨论国家队慢节奏调控A股的策略差异",
+    "sentiment": "mixed",
+    "key_opinions": ["韩国涨势凶猛如同大口喝水", "国家队强调长远智慧节奏慢"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "讨论加密算法若被攻破的影响，有人想买实体黄金避险，讨论银行安全性",
+    "sentiment": "negative",
+    "key_opinions": ["链被攻破银行也不安全", "买实体黄金和粮食避险", "银行安全防线比区块链多层"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "国家队护盘两天后韩国股市涨幅已追上A股，讨论独立行情还是共振",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队护盘效果被韩国追平", "不确定是独立行情还是共振"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "讨论全仓买入标的选择：三美股份、亚钾国际、华夏航空、中概互联网ETF等",
+    "sentiment": "mixed",
+    "key_opinions": ["红利股在熊市更稳，国家队护盘", "华夏航空弹性好但风险大不如春秋", "中概互联需关注字节竞争"],
+    "mentioned_stocks": ["三美股份", "亚钾国际", "华夏航空", "中概互联网ETF", "春秋航空", "牧原股份", "腾讯", "阿里巴巴"]
+  },
+  {
+    "index": 9,
+    "summary": "OpenAI和Anthropic澄清未攻破RSA-2048，但市场信心已受打击，讨论炒作",
+    "sentiment": "negative",
+    "key_opinions": ["安全不确定性令资金厌恶", "AI成加密货币达摩克利斯之剑", "有人借消息反复收割炒币者"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "港交所考虑增设早市和夜市共10小时交易时段，讨论对市场影响",
+    "sentiment": "negative",
+    "key_opinions": ["多跌十小时没有意义", "利好券商业绩", "港股通更显尴尬"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "纳指翻红，讨论国内存储股不跟涨美股，A股与美股脱钩趋势",
+    "sentiment": "mixed",
+    "key_opinions": ["国内存储不跟国外存储涨势", "A股不跟涨美股但跟跌", "外存基本面好于内存"],
+    "mentioned_stocks": ["ANT", "纳指"]
+  },
+  {
+    "index": 12,
+    "summary": "下周利空集中：美股23小时交易、科创板解禁、美联储加息，多数认为已消化",
+    "sentiment": "negative",
+    "key_opinions": ["摩尔线程解禁是核心利空", "都是预期内利空", "科创板解禁影响巨大"],
+    "mentioned_stocks": ["摩尔线程", "科创50"]
+  },
+  {
+    "index": 13,
+    "summary": "美国总统称不想任内发生金融危机，讨论两党态度和真实意图",
+    "sentiment": "mixed",
+    "key_opinions": ["没有政客希望任内发生危机", "可能是认怂的信号", "民主党等着危机后上台救市"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "市场预期今天拉大阳线，讨论是否会突破还是冲高回落",
+    "sentiment": "mixed",
+    "key_opinions": ["横盘三天是变盘前奏", "都看涨反而可能冲高回落", "3700是高压线"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "科创板主升行情，华丰、盛和晶微等个股四天涨80-90%，接近监管线",
+    "sentiment": "positive",
+    "key_opinions": ["科创板个股远强于创业板", "涨太快可能触发异动监管", "华为链明牌抄底行情"],
+    "mentioned_stocks": ["华丰", "盛和晶微", "华海诚科"]
+  },
+  {
+    "index": 16,
+    "summary": "全职炒股三年亏损腰斩心态崩溃，高点追涨又亏数万，不知如何是好",
+    "sentiment": "negative",
+    "key_opinions": ["追高反复亏损已到崩溃边缘", "建议断舍离退出股市", "这波反弹若不会做该考虑退役"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "MiniMax发布国产最强模型且价格低，讨论大模型竞争格局和行业浪费",
+    "sentiment": "mixed",
+    "key_opinions": ["大参数模型碾压小参数模型", "国内大模型太多资源分散", "市场占有率才是真证明"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "韩国股市五连阳将回调，对比A股国家队操作手法差异",
+    "sentiment": "mixed",
+    "key_opinions": ["韩国国家队真金白银拉盘", "外资持续爆买韩国股市", "A股K线也五连阳"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "美股12月6日起23小时交易，讨论海外基金和ETF的结算方式变化",
+    "sentiment": "mixed",
+    "key_opinions": ["基金结算方式应该不变", "参考黄金ETF结算模式", "延长夜盘不影响净值计算"],
+    "mentioned_stocks": ["海外基金", "海外ETF"]
+  },
+  {
+    "index": 20,
+    "summary": "传闻特斯拉要跑路撤离中国，讨论消息真实性和市场影响",
+    "sentiment": "mixed",
+    "key_opinions": ["传闻可信度存疑之前炒作过", "真卖的话特斯拉股价会涨", "马斯克更想讲科技故事融资"],
+    "mentioned_stocks": ["特斯拉"]
+  },
+  {
+    "index": 21,
+    "summary": "短线实盘记录，多次亏损到腰斩，反思追高和满仓操作的教训",
+    "sentiment": "negative",
+    "key_opinions": ["短线追高频繁被收割", "满仓时往往危机不远", "坚持模式内交易减少随手单"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "讨论国产大模型利好是否影响美股科技股下跌，观点分歧大",
+    "sentiment": "mixed",
+    "key_opinions": ["国模发布利好消息炒作", "国模难以真正影响美股AI", "美股跌主要是自身AI capex风险"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "铜价反弹上涨，附图讨论有色金属行情",
+    "sentiment": "positive",
+    "key_opinions": ["铜价开始上涨", "紫金矿业被调侃"],
+    "mentioned_stocks": ["紫金矿业"]
+  },
+  {
+    "index": 24,
+    "summary": "剑桥科技15.2亿收购苏州鼎芯20%股权估值翻9倍，交易所发问询函",
+    "sentiment": "negative",
+    "key_opinions": ["估值短时间内翻9倍涉嫌利益输送", "大股东掏空上市公司", "可能面临ST风险"],
+    "mentioned_stocks": ["剑桥科技", "永鼎股份", "苏州鼎芯", "中际旭创"]
+  },
+  {
+    "index": 25,
+    "summary": "AI安全概念持续上涨数天，讨论是否有出货风险",
+    "sentiment": "mixed",
+    "key_opinions": ["连续上涨疑似出货信号", "涨幅超过华为链", "普涨掩盖了出货信息"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "推荐移远通信，端侧AI标的，业绩增长估值合理，机器人场景已落地",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI优质标的业绩扎实", "工业机器人场景已落地", "估值完爆同行业对手"],
+    "mentioned_stocks": ["移远通信", "广和通"]
+  },
+  {
+    "index": 27,
+    "summary": "比特币暴跌，因加密算法疑似被破解和沉睡钱包激活，引发恐慌",
+    "sentiment": "negative",
+    "key_opinions": ["沉睡比特币账户被激活引发恐慌", "传言加密算法被破解", "跌后可能再辟谣拉爆空头"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "纳指强势反弹，讨论资金从加密货币流向美股美债黄金等资产",
+    "sentiment": "positive",
+    "key_opinions": ["加密资金流入美股美债黄金", "空头拥挤触发逼空行情", "黄金白银科技同步拉升"],
+    "mentioned_stocks": ["纳指", "黄金"]
+  },
+  {
+    "index": 29,
+    "summary": "讨论美股23小时交易对A股流动性、散户和量化交易的影响",
+    "sentiment": "negative",
+    "key_opinions": ["可能导致A股流动性被吸走", "散户承受更多情绪波动", "定价更充分可能反而利好"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "黄仁勋警告过度限制芯片出口利好对手本土市场，引发政策讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["限制芯片出口给对手创造市场", "闭门会结果不利于英伟达", "封锁反而加速国产替代"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 31,
+    "summary": "黄仁勋在参议院听证会被质询，民主党攻击党争色彩明显",
+    "sentiment": "mixed",
+    "key_opinions": ["听证会本质是两党争斗", "民主党攻击猛烈共和党温和", "老黄配合不同党派态度迥异"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 32,
+    "summary": "讨论Anthropic股价大涨原因，关联比特币暴跌和密码学突破传闻",
+    "sentiment": "mixed",
+    "key_opinions": ["比特币暴跌带动AI安全股上涨", "暗示主流加密算法不可靠", "NSA公告要求迁移算法"],
+    "mentioned_stocks": ["Anthropic"]
+  },
+  {
+    "index": 33,
+    "summary": "比特币暴跌利好黄金和存储需求，讨论存储股与实体黄金的投资机会",
+    "sentiment": "mixed",
+    "key_opinions": ["密码学危机利好个人存储需求", "存储股涨幅远不及半导体材料", "国内存储公司受制于海外"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "VOO转涨，黄仁勋听证会表现强势舌战民主党议员，市场情绪转好",
+    "sentiment": "positive",
+    "key_opinions": ["黄仁勋听证会表现游刃有余", "民主党攻击未能击倒", "NVDA盘中拉升"],
+    "mentioned_stocks": ["VOO", "NVDA"]
+  },
+  {
+    "index": 35,
+    "summary": "纳斯达克期货跳水，讨论是正常波动还是趋势转折",
+    "sentiment": "negative",
+    "key_opinions": ["盘前跌1%属正常波动", "美债与纳指形成反指关系", "大类资金避险流入美债"],
+    "mentioned_stocks": ["纳斯达克", "美债"]
+  },
+  {
+    "index": 36,
+    "summary": "黄金倒T操作结束，反思持有黄金的得失，寄望加密爆仓利好黄金",
+    "sentiment": "negative",
+    "key_opinions": ["黄金死拿未做好预期管理", "跟随车手操作收益不错", "加密暴跌利好黄金"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 37,
+    "summary": "讨论若加密算法被攻破，钱包地址能否逆向破解私钥的安全隐患",
+    "sentiment": "negative",
+    "key_opinions": ["数字钱包安全性存疑", "私钥可穷举需算力极大", "AI算力膨胀增加过半攻击风险"],
+    "mentioned_stocks": ["拉卡拉"]
+  },
+  {
+    "index": 38,
+    "summary": "闪迪盘中大涨引发讨论，日内10个点属正常波动，Meme股属性强",
+    "sentiment": "mixed",
+    "key_opinions": ["闪迪日涨10个点属正常波动", "闪迪更像Meme股", "美光基本面更扎实"],
+    "mentioned_stocks": ["闪迪", "美光"]
+  },
+  {
+    "index": 39,
+    "summary": "讨论加密被破解是否会影响银行股，多数认为影响不大或反而利好",
+    "sentiment": "mixed",
+    "key_opinions": ["银行安全防线多不易被破解", "真破解股市将熔断", "黄金才是终极避险"],
+    "mentioned_stocks": ["四大行"]
+  },
+  {
+    "index": 40,
+    "summary": "专家称黄金是AI量子计算和通胀最佳对冲资产，引发讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["实物黄金是最佳避险选择", "AI攻防同源很快被修补", "武器粮食房地产才是硬通货"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 41,
+    "summary": "英伟达股价逆势下跌，其他股都涨就它绿，老黄正在国会听证",
+    "sentiment": "negative",
+    "key_opinions": ["英伟达逆势下跌令人失望", "听证会不确定性压制股价"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 42,
+    "summary": "AI安全事件发酵，网安公司股票明天可能大涨，但担心利好出尽",
+    "sentiment": "mixed",
+    "key_opinions": ["网安股可能成为新跨年龙", "网安公司产品面临AI冲击", "顶板周末发酵周一派发套路"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "加密货币崩盘引发纳指跳水，讨论两者关联和风险传导机制",
+    "sentiment": "negative",
+    "key_opinions": ["加密崩盘引发流动性连锁风险", "老黄听证会加大避险情绪", "全球资产热钱铁锁连环"],
+    "mentioned_stocks": ["纳斯达克", "NVDA"]
+  },
+  {
+    "index": 44,
+    "summary": "梳理近两月大跌中需避坑的龙头标的，比亚迪万华钼业等被点名",
+    "sentiment": "negative",
+    "key_opinions": ["传统行业龙头相对抗跌", "新能源光伏汽车行业过饱和", "比亚迪不分红不回购非好人股"],
+    "mentioned_stocks": ["比亚迪", "万华化学", "钼业", "牧原股份", "美的集团", "伊利股份", "中芯国际", "宁德时代"]
+  },
+  {
+    "index": 45,
+    "summary": "比特币崩盘后资金流向讨论，黄金债市股市外汇期货均被提及",
+    "sentiment": "mixed",
+    "key_opinions": ["资金可能流入黄金债市股市", "高波动资金偏好外汇期货", "黄金成避险资金首选港湾"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 46,
+    "summary": "中钨高新股价持续下跌，讨论钨板块内个股强弱对比",
+    "sentiment": "negative",
+    "key_opinions": ["中钨高新跌势惨烈反弹乏力", "不如厦门钨业", "筹码结构尚可但缺乏资金"],
+    "mentioned_stocks": ["中钨高新", "厦门钨业"]
+  },
+  {
+    "index": 47,
+    "summary": "12月关键变盘日临近，下周多重利空叠加，建议防守或减仓",
+    "sentiment": "negative",
+    "key_opinions": ["明天是近两周最重要一天", "下周利空集中建议减仓防守", "国家队控盘效果有限信心难恢复"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "加密算法疑似被破解比特币暴跌，传言椭圆曲线也被攻破引发恐慌",
+    "sentiment": "negative",
+    "key_opinions": ["比特币瀑布式下跌", "传言椭圆曲线加密也被破解", "暗示大事件但不明说恶心"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 49,
+    "summary": "AI攻破加密引发网络安全恐慌，讨论网络世界安全性与避险方式",
+    "sentiment": "negative",
+    "key_opinions": ["网络从来没有绝对安全", "真破解股票也不安全", "买黄金金砖实物避险"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "网红债基回撤猛烈，信用债受华发事件影响暴跌，投资者亏损严重",
+    "sentiment": "negative",
+    "key_opinions": ["信用债回撤远超预期", "信用债风险大不碰为好", "不如余额宝省心"],
+    "mentioned_stocks": ["网红债基"]
+  }
+]
+```
