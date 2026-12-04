@@ -1,0 +1,548 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论国债逆回购与定期存款哪个更划算，结论是定期利率略高但差距不大。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "定期一年利率约1.35%",
+      "定期比逆回购稍多但差别不大"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "帖子讨论某争议事件，涉及军工资金和人物恩怨，情绪激烈且观点分化。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "讨论军工资金流向问题",
+      "帖子讨论内容两极分化",
+      "有人建议关停相关事物"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "午盘拉升引发猜测是否国家队救市，下午指数转红，科创表现较好。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "午盘拉升疑似国家队救市",
+      "下午指数有望拉红",
+      "科创已翻红"
+    ],
+    "mentioned_stocks": ["科创ETF"]
+  },
+  {
+    "index": 4,
+    "summary": "在论坛被嘲讽时买入白酒，反而获利十几个点，验证逆向思维。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "被嘲讽后买入白酒获利十几个点",
+      "逆向投资反被验证"
+    ],
+    "mentioned_stocks": ["白酒股"]
+  },
+  {
+    "index": 5,
+    "summary": "空仓者看着午盘拉升心痒，讨论是否追入，多数建议谨慎不追高。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "没底仓不建议追高",
+      "外围差时拉升多为托盘",
+      "等待更好买点再介入"
+    ],
+    "mentioned_stocks": ["旋极信息"]
+  },
+  {
+    "index": 6,
+    "summary": "讨论主动ETF调仓动态，普遍批评国内机构追涨杀跌、缺乏专业水平。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "国内机构投机短线，水平不高",
+      "机构用别人的钱压力不同",
+      "涨了看涨跌了看跌"
+    ],
+    "mentioned_stocks": ["主动ETF"]
+  },
+  {
+    "index": 7,
+    "summary": "外盘持续下跌引发A股下午恐慌预期，批评A股跟跌不跟涨的独立行情问题。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "下午恐腥风血雨",
+      "外围大跌是买入机会",
+      "A股跟跌不跟涨只能永远3000"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "全球市场集体跳水引发猜测，讨论非农数据、银行坏账、流动性等可能原因。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "亚洲市场集体跳水必有隐情",
+      "今晚非农数据是关键变量",
+      "美国社区银行坏账引发流动性担忧"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "散户恐慌卖出后股价拉回，讨论割肉与持有策略，有人指出未破20日线不必卖。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "卖出后股价拉回3个点",
+      "放量下砸下午局势不明",
+      "未有效跌破20日线不必跑"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "讨论宁德时代对创业板的巨大拖累，认为新能源行业整体低迷，仅剩出口出路。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "宁德拖累创业板下跌10多个点",
+      "宁德是创业板权重最高股",
+      "新能源整体萎靡仅靠出口"
+    ],
+    "mentioned_stocks": ["宁德时代", "双创ETF"]
+  },
+  {
+    "index": 11,
+    "summary": "吐槽市场反弹乏力、高开低走反复磨人，部分人选择获利离场。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "反弹不延续每天高开低走",
+      "有人选择提前离场保利润",
+      "熊市比牛市操作更舒服"
+    ],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 12,
+    "summary": "讨论高位追入被套的情况，有色开盘黄金股涨幅跑输金价，预判下跌情绪浓厚。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "上午放量追入被套",
+      "黄金股涨幅跑输金价",
+      "有色开盘不卖等于挂上去"
+    ],
+    "mentioned_stocks": ["有色股", "黄金股"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论巴菲特对美国金融的重要性，对比黄仁勋对AI的作用，观点分歧。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "巴菲特声誉资本对美股重要",
+      "金融行业个人没那么关键",
+      "货币本质是信用"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "尾盘放量拉升引发猜测，有人认为是国家队维护，对下午走势看法分歧。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "尾盘ETF放量疑似国家队护盘",
+      "外围差下周恐不妙",
+      "汪汪队信用已降至零"
+    ],
+    "mentioned_stocks": ["科创50ETF", "中证ETF"]
+  },
+  {
+    "index": 15,
+    "summary": "茅台接近去年高点，白酒逆向投资者获利颇丰，科技投资者不以为然。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "茅台快回到去年高点",
+      "论坛反买白酒获利十几个点",
+      "科技人看不上茅台涨幅"
+    ],
+    "mentioned_stocks": ["茅台", "白酒股"]
+  },
+  {
+    "index": 16,
+    "summary": "全职炒股三年亏损腰斩，心态崩溃想收手又不甘心，评论区有类似遭遇者。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "七月份来累计亏损25%已腰斩",
+      "高点追入又亏好几万",
+      "建议断舍离或退役"
+    ],
+    "mentioned_stocks": ["半导体材料"]
+  },
+  {
+    "index": 17,
+    "summary": "吐槽每天上午9:55准时砸盘，认为与机构放开卖出和量化开机有关。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "机构放开卖出加量化开机致砸盘",
+      "不限制量化永远暴涨暴跌",
+      "外围也炸了不全是内因"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "华为链持续上涨被称为稳稳的幸福，但也有观点质疑无业绩支撑、恐高位退潮。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "华为链不受外围影响天天涨",
+      "多数是无业绩亏损股",
+      "大A炒的就是没业绩有情绪的"
+    ],
+    "mentioned_stocks": ["华为链概念股"]
+  },
+  {
+    "index": 19,
+    "summary": "尾盘突袭拉升引发买入冲动，但多数人劝阻不要追，认为容易隔天被套。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "尾盘突袭拉升容易埋人",
+      "尾盘拉升不要买入",
+      "紫光国微涨有风险"
+    ],
+    "mentioned_stocks": ["紫光国微"]
+  },
+  {
+    "index": 20,
+    "summary": "讨论中证1000量价走势，上午下跌较为顺滑，部分人认为是买入良机。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "十点半下跌非常丝滑",
+      "跌下去才是买入良机",
+      "砸得不够低不进场"
+    ],
+    "mentioned_stocks": ["中证1000"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论密码学进展和RSA-2048是否会被攻破，涉及量子计算和AI突破传闻。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "AI破解RSA-2048传闻引发关注",
+      "只要有算法就有被攻破可能",
+      "AI放在百年前就是全知神"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "韩国股市暴跌引发惊讶，尚未确认具体利空消息市场已恐慌。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "韩国市场暴跌如同自杀",
+      "利空消息未公布就被吓死"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "吐槽A股特色：科技利空拖累所有板块，内资机构软骨头跟跌不跟涨。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "科技跌其他板块全部陪跌",
+      "内资机构软骨头十多年未变",
+      "钱就那么多跌了抽别的补"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "散户割肉后反弹、追入又下跌，感叹自己成反指，操作节奏总是踩错。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "割肉后涨了几十个点再追被套",
+      "不如不炒股把钱留着花",
+      "涨了几十点再追吃回调没常识"
+    ],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论下周一摩尔线程解禁影响，12月科创板解禁集中，市值超1200亿。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "12月全A解禁约4771亿",
+      "科创板解禁约1291亿集中爆发",
+      "摩尔线程解禁或有冲击"
+    ],
+    "mentioned_stocks": ["摩尔线程", "科创板"]
+  },
+  {
+    "index": 26,
+    "summary": "发车推荐移远通信，看好端侧AI和机器人方向，已建底仓计划长期持有。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "端侧AI少数可看标的",
+      "业绩增收增利估值合理",
+      "工业和割草机器人已落地"
+    ],
+    "mentioned_stocks": ["移远通信", "广和通"]
+  },
+  {
+    "index": 27,
+    "summary": "认为A股AI硬风险大、B反可能结束，正在减仓并分析市场偏好中小市值。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "A股AI硬风险非常大",
+      "B反可能已经结束",
+      "市场只拉中小市值华为链"
+    ],
+    "mentioned_stocks": ["CRWV", "SNDK"]
+  },
+  {
+    "index": 28,
+    "summary": "讨论午间是否会有政策喊话救市，多数人对监管表态已不抱期待。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "午间可能不再喊话救市",
+      "跟外围共振下跌不值得开会",
+      "领导喊话只为套散户"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "期待百点长阳突破3750，但多数人持怀疑态度，认为已横盘一周难以突破。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "希望百点长阳突破3750",
+      "现在已不是牛市",
+      "每周都有百点长阳是熊市吗"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "盘中突然跳水引发困惑，分析认为是OpenAI利空和外围共振所致。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "OpenAI利空带崩市场",
+      "日韩同样大跌是外围问题",
+      "国家队已在高位出货"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "期待在美日韩大涨背景下突破，但多数人持怀疑态度，担心被拉高砸盘。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "美日韩大涨是突破良机",
+      "每次都以为要突破就被砸",
+      "狗队可能趁机回收子弹"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "分析技术面回调需求，认为日内回调修复为主，MA20是关键支撑位置。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "大阳线后有回调需求",
+      "日内回调加修复概率大",
+      "MA20是最后上车机会"
+    ],
+    "mentioned_stocks": ["上证指数"]
+  },
+  {
+    "index": 33,
+    "summary": "讨论中午国家队提前护盘动作，近期操作比以往更积极。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "中午就动手淡化外部风险",
+      "最近国家队操作更积极",
+      "尾盘放量明显超前几天"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "号召抱团九阳股份，有人看好有人警惕高位风险，建议换标的。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "号召抱团九阳科技股",
+      "位置太高危险进易出难",
+      "抱团标的该换华胜或子龙"
+    ],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 35,
+    "summary": "买入茅台作为AI时代不可替代品牌，看好其护城河和股息回报。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "茅台是AI时代无法替代的品牌",
+      "茅台有三个点股息回报",
+      "技术护城河企业将被淘汰"
+    ],
+    "mentioned_stocks": ["茅台", "九阳股份", "牧原股份", "601919"]
+  },
+  {
+    "index": 36,
+    "summary": "期待DeepSeek等国产模型带动国产链上涨，各家新模型年后训练已完成。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "期待DS带动国产链冲高",
+      "各厂商新模型后训练完成",
+      "年底春节前有望冲业绩"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "科创50尾盘爆拉引发讨论，多数认为是国家队护盘的经典钩子操作。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "尾盘爆拉疑似国家队出手",
+      "经典鱼钩操作反复出现",
+      "或为边砸边吸的策略"
+    ],
+    "mentioned_stocks": ["科创50", "ETF"]
+  },
+  {
+    "index": 38,
+    "summary": "吐槽市场天天只上一分钟班，短暂拉升即回落，用小钱做表面功夫。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "天天只上一分钟班",
+      "花小钱办大事的护盘操作"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "讨论回踩是否到来，观点分歧，有人认为是回踩买入机会，有人觉得是大跌。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "5000多家下跌不算回踩",
+      "真能回踩3450做W底可买",
+      "OpenAI业绩停滞引发担忧"
+    ],
+    "mentioned_stocks": ["中证500"]
+  },
+  {
+    "index": 40,
+    "summary": "一键清仓认输，感慨存量博弈互相倾轧，对市场失去信心。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "一键清仓认堵服输",
+      "存量博弈互相倾轧",
+      "抱有太多幻想终于认清"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "建议本周减仓防下周利空，分析国产替代行情分三波，当前仍在第一波。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "本周该减仓防利空",
+      "国产替代行情分三波进行",
+      "第一波涨最凶不是最终赢家"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "清仓离场，用幽默段子描绘股民回到现实谋生的场景，有人追高被困。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "上午加仓后T+1出不去",
+      "护盘只是不暴跌非大涨",
+      "股民回到现实谋生"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "讨论是否出现尾盘钩子，有人借钩子做T，预判成功已卖出。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "想借钩子做个T",
+      "预判钩子成功已卖出",
+      "市场已有预判钩子的意识"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "复盘早上跳水加尾盘拉钩子的固定剧情，下午走势不确定，纳指期货仍在跌。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "跳水加钩子剧情发生无数次",
+      "大资金敏感很少过周末",
+      "纳指期货还在跌下午有风险"
+    ],
+    "mentioned_stocks": ["纳斯达克期货"]
+  },
+  {
+    "index": 45,
+    "summary": "讨论大模型公司营收增速见顶，质疑AI商业化前景和美国AI发展模式。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "大模型营收增速全部见顶",
+      "AI工业落地场景有限有骗钱嫌疑",
+      "美国all in AI成则积累败则连累全球"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "国家队逆势接飞刀，有人跟着买入，也有人提醒风险和反向操作。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "国家队恐慌时主动接飞刀",
+      "跟着买入觉得是好机会",
+      "汪汪队1级也可操作"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "科创170暴拉2个点，认为是国家队偏爱科创，创业板花钱不如科创效果好。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "科创170暴拉2个点",
+      "创业板花钱效果不如科创",
+      "阿姨偏爱科创"
+    ],
+    "mentioned_stocks": ["科创ETF", "创业板ETF"]
+  },
+  {
+    "index": 48,
+    "summary": "中午收盘前留钩子钓鱼，感叹市场套路反复，配合图片展示走势。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "午盘收盘前放钩子钓鱼",
+      "市场套路太深被称为钓鱼大师"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 49,
+    "summary": "时隔数日再次在上午收盘前启动护盘操作，用图片展示放量拉升。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "上午收盘前再次开机护盘",
+      "与之前操作模式相同"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "放量下跌引发大资金是否跑路的担忧，成交量超3000亿伴随大跌。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "放量下跌大资金或在跑路",
+      "放量3000亿伴随大跌",
+      "上周进场的资金是否已撤离"
+    ],
+    "mentioned_stocks": []
+  }
+]
+```
