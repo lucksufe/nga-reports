@@ -1,0 +1,340 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论大A难以再有全面牛市，股票太多资金不足，只有结构性行情，散户悲观。",
+    "sentiment": "negative",
+    "key_opinions": ["上市股票太多市场没钱推动普涨牛市", "以后只有板块结构性行情如科技牛红利牛", "核心是有人坐庄定期割韭菜"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论企业上市动机，认为上市主要是为了套现卖公司，真赚钱的不急着上市。",
+    "sentiment": "negative",
+    "key_opinions": ["能上市谁都想上市等于白捡几十亿", "A股上市公司基本是不行了才上市套现", "华为不上市和公司架构及老任有关"],
+    "mentioned_stocks": ["华为", "米哈游"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论沪指死守3600点，无量支撑靠银行拉升，大家对能否守住存疑。",
+    "sentiment": "mixed",
+    "key_opinions": ["没有成交量只能拖住3600", "银行一发力就能轻松守住", "3600是稳稳的幸福底线"],
+    "mentioned_stocks": ["银行股"]
+  },
+  {
+    "index": 4,
+    "summary": "讨论白酒内需板块不受外围影响，年底惯例上涨，现金流充沛受追捧。",
+    "sentiment": "positive",
+    "key_opinions": ["内需板块不怕外部制裁不做外国人生意", "年底涨白酒是惯例", "白酒现金流几百亿比借钱发展的科技稳"],
+    "mentioned_stocks": ["白酒股", "茅台", "牛奶"]
+  },
+  {
+    "index": 5,
+    "summary": "2-3个月亏掉6年盈利，科技股暴跌加浮盈加仓导致重大亏损，信仰动摇。",
+    "sentiment": "negative",
+    "key_opinions": ["浮盈加仓和追高科技股导致巨亏", "忽视科技股短期暴跌50%的风险", "炒股大忌是买在人声鼎沸时"],
+    "mentioned_stocks": ["AI龙头(达哥)", "科技股"]
+  },
+  {
+    "index": 6,
+    "summary": "重要经济工作会议前后市场拉涨又回落，失望情绪蔓延，会议效果被质疑。",
+    "sentiment": "negative",
+    "key_opinions": ["开会拉红了也撑不到收盘很弱", "今明最重要的经济会议都拉不动", "重点不在经济在其他方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "建议不要有自己判断，跟着资金趋势吃溢价就好，务实交易策略。",
+    "sentiment": "mixed",
+    "key_opinions": ["跟着资金趋势吃溢价就够了", "能听进去多少看个人悟性"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "科技股暴涨暴跌频繁，等其稳定才是真正的底部，当前没人敢参与。",
+    "sentiment": "negative",
+    "key_opinions": ["科技停止暴涨暴跌才是真到底", "当前行情波动太大没人玩得动"],
+    "mentioned_stocks": ["科技股"]
+  },
+  {
+    "index": 9,
+    "summary": "吐槽量化交易操控股价，散户被割，科技股里已无活人操作。",
+    "sentiment": "negative",
+    "key_opinions": ["量化随心所欲操控股价太恶劣", "科技股里没活人要么割完了要么躺平", "美股去散户是因为能躺赚A股只能腰斩"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "讨论买红利为何不选港股，A/H价差大但存在汇率、税费和开户门槛问题。",
+    "sentiment": "mixed",
+    "key_opinions": ["A/H差价30%远超港股通股息税成本", "汇率问题不大赚的是人民币会补偿", "港股通门槛高开户难是实际障碍"],
+    "mentioned_stocks": ["港股红利", "B股"]
+  },
+  {
+    "index": 11,
+    "summary": "量化资金被散户大单压单狙击，讽刺数据可能被隐藏不给看。",
+    "sentiment": "mixed",
+    "key_opinions": ["每分钟5亿成交量被散户压单压住", "明天可能又关闭数据不让看了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "质疑AI逻辑能否普惠化，担忧算力降价导致泡沫破裂，类似光伏故事。",
+    "sentiment": "negative",
+    "key_opinions": ["AI普惠化存疑步子迈太大扯着蛋", "词元降价如同光伏泡沫必破", "算力白菜价则炒的铲子股应跌"],
+    "mentioned_stocks": ["光模块"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论东山精密走势，筹码密集区抛压大，大单对轰，等突破100看涨。",
+    "sentiment": "mixed",
+    "key_opinions": ["90-100筹码密集区抛压逆天不像散户", "AI硬件拉升肯定少不了东山", "突破100密集区可能上130"],
+    "mentioned_stocks": ["东山精密"]
+  },
+  {
+    "index": 14,
+    "summary": "6月入市赚20个点后追高大唐和创业板ETF被套11个点，操作信心全无。",
+    "sentiment": "negative",
+    "key_opinions": ["6月底入市前期赚20%后追高被套", "10月买大唐11月买创业板ETF全套牢", "被套后完全不想操作了"],
+    "mentioned_stocks": ["创业板ETF", "大唐"]
+  },
+  {
+    "index": 15,
+    "summary": "吐槽A股每次选方向都向下，狗A永不让人失望，上涨无钱支撑。",
+    "sentiment": "negative",
+    "key_opinions": ["每次选方向都是向下走", "狗A在让人失望方面不会让人失望", "向下是阻力最小的因为恐慌加速"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "会议刚结束建议尾盘买入，看好明天修复，跟国家队脚步操作。",
+    "sentiment": "positive",
+    "key_opinions": ["尾盘可以买明天肯定修复", "跟上国家队的脚步", "消费强是因为会议提前了"],
+    "mentioned_stocks": ["消费股"]
+  },
+  {
+    "index": 17,
+    "summary": "观察科达制造K线协调，老庄有水平，感觉随时启动主升浪。",
+    "sentiment": "positive",
+    "key_opinions": ["K线协调老庄很有水平", "感觉随时要启动走主升", "怕自己一手买崩了"],
+    "mentioned_stocks": ["科达制造"]
+  },
+  {
+    "index": 18,
+    "summary": "万科涨停又开板被骗，房地产短期难反转，建议买银行或港股物业更稳。",
+    "sentiment": "negative",
+    "key_opinions": ["真利好是瞬间30亿封死不是骗炮", "房地产几年内很难反转别买", "买房地产不如买银行或港股物业"],
+    "mentioned_stocks": ["万科A", "我爱我家", "银行股", "港股物业", "中建"]
+  },
+  {
+    "index": 19,
+    "summary": "讽刺说板块跌不动的都是弱智，化工证券所谓见底后来都继续跌。",
+    "sentiment": "negative",
+    "key_opinions": ["说板块跌不动的直接当弱智处理", "化工所谓底部后来又跌了两波", "证券见底说法也被打脸"],
+    "mentioned_stocks": ["化工股", "证券股", "金牛"]
+  },
+  {
+    "index": 20,
+    "summary": "用鱼钩图片讽刺市场拉涨骗人接盘的套路，生动形象。",
+    "sentiment": "negative",
+    "key_opinions": ["拉涨就是钓鱼钩的套路", "生动形象地讽刺骗人接盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "复杂行情下建议休息不做了，红利躺平比追科技稳，等跌透再跟国家队。",
+    "sentiment": "mixed",
+    "key_opinions": ["行情复杂心累不如休息不做了", "满仓红利没怎么跌比追科技强", "只适合跌到天怒人怨时跟国家队吃一波"],
+    "mentioned_stocks": ["红利股", "科技股"]
+  },
+  {
+    "index": 22,
+    "summary": "超节点需要更多光模块，科技内需也是内需，讽刺扩大内需转型吴京。",
+    "sentiment": "mixed",
+    "key_opinions": ["超节点需要更多光模块", "科技内需也算内需扩大内需转型"],
+    "mentioned_stocks": ["光模块"]
+  },
+  {
+    "index": 23,
+    "summary": "想梭哈常山被劝退，常山在卡异动有风险，空仓不会亏钱。",
+    "sentiment": "negative",
+    "key_opinions": ["常山在卡异动现在进去只有风险", "空仓不会亏钱别赌", "快结账了买常山是去买单"],
+    "mentioned_stocks": ["常山", "华胜", "东华", "长虹", "东山精密"]
+  },
+  {
+    "index": 24,
+    "summary": "互金板块直线拉升银之杰拉红，又因开会消息刺激但很快打回原形。",
+    "sentiment": "mixed",
+    "key_opinions": ["银之杰-4直线拉红互金启动", "开会规格通天消息刺激", "分分钟打回原样哄堂大笑"],
+    "mentioned_stocks": ["银之杰", "万科A", "我爱我家"]
+  },
+  {
+    "index": 25,
+    "summary": "讽刺市场硬了5分钟又软回去，机构双创套牢，创业板逆势逆转科创。",
+    "sentiment": "negative",
+    "key_opinions": ["喊话嗑药硬了5分钟又套一批人", "机构基金在双创套死持仓比例高", "散户砸盘还抓散户太好笑"],
+    "mentioned_stocks": ["创业板", "科创"]
+  },
+  {
+    "index": 26,
+    "summary": "讽刺银之杰直线拉涨后被抱摔，量化-10接盘修正，市场套路重复。",
+    "sentiment": "negative",
+    "key_opinions": ["银之杰直线拉起又抱摔太好笑", "-10接盘胜率高尾盘量化修正", "好多股还要腰斩一次才能出清"],
+    "mentioned_stocks": ["银之杰", "汇金"]
+  },
+  {
+    "index": 27,
+    "summary": "推荐移远通信作为端侧AI标的，业绩增收增利估值合理，准备长期持仓。",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI标的业绩实打实增收增利", "工业和割草机器人已充分落地", "估值合理完爆同行业竞争对手"],
+    "mentioned_stocks": ["移远通信", "广和通"]
+  },
+  {
+    "index": 28,
+    "summary": "批评基金散户化导致追涨杀跌，排名机制扭曲，机构应落实T+3。",
+    "sentiment": "negative",
+    "key_opinions": ["排名机制导致基金经理追涨杀跌", "亏了不影响自己奖金只管排名", "机构该落实T+3先做耐心资本"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "有人看多再来一波，有人空仓看戏，满仓的已成乌龟资本等待。",
+    "sentiment": "mixed",
+    "key_opinions": ["信了三个月已成为乌龟资本", "有人满仓有人空仓观点分裂", "空仓看戏等待确定性机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "讨论国家队铁了心保3600点，拉银行即可但银行死了一天，纠结是铁底否。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队想保3600拉银行就完了", "看到铁底和磕头就觉得要完", "手快手慢都得被抓只有不伸手"],
+    "mentioned_stocks": ["银行股"]
+  },
+  {
+    "index": 31,
+    "summary": "讽刺伸手必被抓，还有人喊牛市说明不是牛，市场处于呕吐物阶段。",
+    "sentiment": "negative",
+    "key_opinions": ["还在喊牛市说明还要跌", "有人喊牛就不是真牛", "牛市的呕吐物阶段又绿又臭"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "呼吁学习24年初量化关机救市经验，但估值太高拖慢下跌而已。",
+    "sentiment": "negative",
+    "key_opinions": ["24年初量化关机机构禁卖才救市", "现在估值太高只有拖慢下跌进程", "尾盘300上量真是穷只有这套路"],
+    "mentioned_stocks": ["微盘股"]
+  },
+  {
+    "index": 33,
+    "summary": "光模块跌回起涨点，机构资金铁了心出逃，短期方向不能看了。",
+    "sentiment": "negative",
+    "key_opinions": ["光模块20cm反弹全跌没了", "机构预期没了每次反弹都出逃", "两个月换手240%还没出完货"],
+    "mentioned_stocks": ["光模块"]
+  },
+  {
+    "index": 34,
+    "summary": "讨论Anthropic CEO呼吁AI减速，被批为忽悠中国减速背后偷偷加速。",
+    "sentiment": "negative",
+    "key_opinions": ["忽悠老中减速美国背后偷偷加速", "要减速也是美国先进AI减速", "此人纯沙比多次提到老钟"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "求推荐低位好人股，讨论科技估值仍贵红利价格高，建议拿钱等。",
+    "sentiment": "mixed",
+    "key_opinions": ["现在科技跌了估值仍贵红利涨了价格高", "低位股票不涨是有原因的", "推荐宏发股份铝业云天化等"],
+    "mentioned_stocks": ["中钨", "澜起", "宏发股份", "铝业", "中铝", "云天化", "紫薯布丁"]
+  },
+  {
+    "index": 36,
+    "summary": "讽刺市场鱼钩拉涨套路，第二次用没人跟了，只有量化能捕捉。",
+    "sentiment": "negative",
+    "key_opinions": ["同样伎俩第二次用明显不行了", "市场里没啥活人只有量化在动", "除了量化谁买房地产"],
+    "mentioned_stocks": ["房地产股"]
+  },
+  {
+    "index": 37,
+    "summary": "雅戈尔持续新高，被赞老板赚钱养股东，调侃大A伯克希尔哈撒韦。",
+    "sentiment": "positive",
+    "key_opinions": ["老板赚钱养股东持续新高", "被喻为大A的伯克希尔哈撒韦", "发现被关注可能要清仓一部分"],
+    "mentioned_stocks": ["雅戈尔"]
+  },
+  {
+    "index": 38,
+    "summary": "讨论AI写汇报领导AI读的资源浪费问题，对AI实用性意见分歧。",
+    "sentiment": "mixed",
+    "key_opinions": ["AI写报告AI读报告资源白白消耗", "AI对普通人只是高级搜索工具", "AI扩大化在现阶段是错误的"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "讨论放弃科技含量转向消费内需，定调大市场，不受海外影响。",
+    "sentiment": "mixed",
+    "key_opinions": ["重新定调大市场转向消费内循环", "科技里拴成交量来多少都是肉包子打狗", "内循环喊了五六年了效果存疑"],
+    "mentioned_stocks": ["万科A", "白酒股", "消费股", "恒生科技"]
+  },
+  {
+    "index": 40,
+    "summary": "提醒别太激动，增量资金来源存疑，今天消费明天可能变科技下场。",
+    "sentiment": "negative",
+    "key_opinions": ["没增量资金消费的明天就是科技的今天", "多头全被埋指望空头格局不现实", "不是没钱是不想买而已"],
+    "mentioned_stocks": ["科技股", "消费股"]
+  },
+  {
+    "index": 41,
+    "summary": "又上当被套，会议只救房地产不救科技，半导体光模块白兴奋了。",
+    "sentiment": "negative",
+    "key_opinions": ["记忆只有7秒次次都被钓", "只说了救房地产没说救科技", "地主当然救房地产不救科技"],
+    "mentioned_stocks": ["万科A", "半导体", "光模块"]
+  },
+  {
+    "index": 42,
+    "summary": "白酒已走出趋势行情，酱香也是含科量，现在追可能两头挨打。",
+    "sentiment": "mixed",
+    "key_opinions": ["白酒悄无声息走出趋势行情", "酱香浓香科技也含科", "现在追买可能两头挨打"],
+    "mentioned_stocks": ["白酒股"]
+  },
+  {
+    "index": 43,
+    "summary": "展示自己卖在高点的截图，被调侃每次都卖在尖尖上太厉害。",
+    "sentiment": "mixed",
+    "key_opinions": ["每次都卖在尖尖上太厉害", "连滚带爬跑掉纯属运气", "被调侃是砸盘的人"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "紧急呼叫国家队救588170科创芯片ETF，信仰撑不到下午。",
+    "sentiment": "mixed",
+    "key_opinions": ["紧急请求国家队给588080打钱", "588170在主升浪中", "通信ETF两天两个-6太惨"],
+    "mentioned_stocks": ["588170", "588080", "通信ETF"]
+  },
+  {
+    "index": 45,
+    "summary": "全球突然拉升，疑似量化统一发力，但拉了一下就结束了。",
+    "sentiment": "mixed",
+    "key_opinions": ["整个世界量化一起发力拉涨", "就港股拉得猛不是全球", "鱼钩行情坐下已经结束了"],
+    "mentioned_stocks": ["港股"]
+  },
+  {
+    "index": 46,
+    "summary": "讽刺市场鱼钩拉涨套路太明显，量化被钓活人不该再上当。",
+    "sentiment": "negative",
+    "key_opinions": ["钓鱼都不带演的太离谱", "这根直线只有量化被钓了", "半仓红利半仓科技感觉好多了"],
+    "mentioned_stocks": ["东山精密"]
+  },
+  {
+    "index": 47,
+    "summary": "讽刺开会就是在讨论如何套人，指数从哪来回哪去。",
+    "sentiment": "negative",
+    "key_opinions": ["开会是讨论如何套人的", "指数从哪来又回哪去了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "市场突然拉涨，可能是会议定调消费和稳定资本市场，有人猜是国家队出手。",
+    "sentiment": "mixed",
+    "key_opinions": ["会议定调消费和稳定资本市场", "国家队出手或年底保3600目标", "超级大V鱼钩行情公屏刷喇叭"],
+    "mentioned_stocks": ["消费股"]
+  }
+]
+```
