@@ -1,0 +1,326 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "韩国股市再度暴跌，网友调侃玄学失效",
+    "sentiment": "negative",
+    "key_opinions": ["韩国股市已经跌了很多，见怪不怪", "以玄学角度吐槽韩国暴跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "A股开盘前全球市场跳水，日韩黄金齐跌",
+    "sentiment": "negative",
+    "key_opinions": ["全球市场因A股开盘集体跳水", "日韩金油全被吓跌"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论国家队入市目的，网友普遍质疑其为高抛低吸",
+    "sentiment": "negative",
+    "key_opinions": ["国家队只是低位抄底高位卖出赚差价", "公家资金也有盈利KPI", "先出政策再入市才算真救市"],
+    "mentioned_stocks": ["红利股", "银行股"]
+  },
+  {
+    "index": 4,
+    "summary": "伊朗再度求谈判并提霍尔木兹海峡方案，网友不看好",
+    "sentiment": "negative",
+    "key_opinions": ["伊朗提的条件美国不会签", "中期选举后川普无动力妥协", "伊朗缺乏政治智慧错过谈判窗口"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "黄金逆势上涨原因讨论，疑为超卖修复与避险资金回流",
+    "sentiment": "mixed",
+    "key_opinions": ["加息已计价或在计价衰退", "币圈流动性重新流入黄金", "技术面超卖修复不具持续性"],
+    "mentioned_stocks": ["黄金", "比特币"]
+  },
+  {
+    "index": 6,
+    "summary": "个股暗盘大涨，讨论明日A股海外链能否起飞",
+    "sentiment": "mixed",
+    "key_opinions": ["暗盘涨5-7个点可解周五套牢盘", "外围未必带动A股跟涨", "担心明天高开低走"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 7,
+    "summary": "摩尔线程1.85亿股天量解禁，担忧拖崩科创板",
+    "sentiment": "negative",
+    "key_opinions": ["解禁叠加美股情绪恐遭大低开", "解禁不等于减持，窗口指导不让减持", "可借此验证国家队护盘决心"],
+    "mentioned_stocks": ["摩尔线程", "科创板"]
+  },
+  {
+    "index": 8,
+    "summary": "探讨消费股真正走强的条件，普遍悲观",
+    "sentiment": "negative",
+    "key_opinions": ["经济起不来消费股只能反弹", "出生率反转消费才回暖", "消费差时反而恶炒消费复苏概念"],
+    "mentioned_stocks": ["可口可乐", "腾讯控股", "阿里巴巴"]
+  },
+  {
+    "index": 9,
+    "summary": "六年封闭基金腰斩，吐槽私募水平不如散户",
+    "sentiment": "negative",
+    "key_opinions": ["封闭基金就是合法接盘工具", "不如自己买ETF省心", "国内公私募经理水平堪忧"],
+    "mentioned_stocks": ["ETF"]
+  },
+  {
+    "index": 10,
+    "summary": "韩国股市转绿低开低走，A股跟跌情绪悲观",
+    "sentiment": "negative",
+    "key_opinions": ["跟跌不跟涨让人绝望", "内资懦弱外围红绿都低走", "韩国前期涨势本就不正常"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "楼主预测大盘逆势上扬，被网友集体嘲讽",
+    "sentiment": "mixed",
+    "key_opinions": ["除了华为系全市场通杀", "正反都能说的马后炮预测", "跌了总有人乱找原因"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "锂电池及固态电池产业链个股讨论与埋伏策略",
+    "sentiment": "mixed",
+    "key_opinions": ["锂价85400不宜多空，区间震荡", "提前埋伏固态材料商等创业板归来", "超短手法亏损惨重需谨慎"],
+    "mentioned_stocks": ["赣锋锂业", "天齐锂业", "天华新能", "天赐材料", "盐湖股份", "宁德时代"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论美股23小时交易是否构成输入性风险",
+    "sentiment": "mixed",
+    "key_opinions": ["防范输入性风险意义不大", "A股10点也不会因此买入"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "发车推荐移远通信，看好端侧AI与机器人落地",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI少数业绩实在的标的", "工业与割草机器人已落地", "但有恶庄风险需逢低上车"],
+    "mentioned_stocks": ["移远通信", "广和通"]
+  },
+  {
+    "index": 15,
+    "summary": "求荐低位好人股，网友给出价值股名单并泼冷水",
+    "sentiment": "mixed",
+    "key_opinions": ["低价才是好人股的定义", "现在科技贵红利高，不如持币观望", "低位好股未必拿得住"],
+    "mentioned_stocks": ["中钨高新", "澜起科技", "宏发股份", "中国铝业", "云天化"]
+  },
+  {
+    "index": 16,
+    "summary": "网红债基大幅回撤，信用债风险爆发引发恐慌",
+    "sentiment": "negative",
+    "key_opinions": ["信用债受华发影响回撤巨大", "金股债全爆不如放余额宝", "信用债此后不再碰"],
+    "mentioned_stocks": ["债券基金", "余额宝"]
+  },
+  {
+    "index": 17,
+    "summary": "李大霄高强度直播疲惫，讨论其直播动机",
+    "sentiment": "mixed",
+    "key_opinions": ["高原加年龄让大霄肉眼可见憔悴", "直播到底是赚钱还是保护散户", "抖音卖书收益高"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "红利股选股讨论，各路标的优劣比较",
+    "sentiment": "mixed",
+    "key_opinions": ["大秦铁路无避险也无慢涨属性", "招商银行格力等相对不高", "钾肥磷肥产能落地可关注"],
+    "mentioned_stocks": ["大秦铁路", "长江电力", "美的集团", "国投电力", "亚钾国际", "中国铁塔", "格力电器", "招商银行", "海尔智家"]
+  },
+  {
+    "index": 19,
+    "summary": "FF即将退市，K线因反复合股成历史奇观",
+    "sentiment": "negative",
+    "key_opinions": ["多次合股造就奇葩K线", "欧美市场同样监管缺位", "特斯拉英伟达分股他在合股"],
+    "mentioned_stocks": ["法拉第未来", "特斯拉", "英伟达"]
+  },
+  {
+    "index": 20,
+    "summary": "国家队ETF净申购近8000亿护盘，网友不信",
+    "sentiment": "negative",
+    "key_opinions": ["所谓护盘只是抄底捡血筹", "别只在收盘前拉鱼钩", "说稳不如让回调不新低"],
+    "mentioned_stocks": ["股票型ETF"]
+  },
+  {
+    "index": 21,
+    "summary": "李大霄搞抽象成行为艺术家，网友又爱又笑",
+    "sentiment": "positive",
+    "key_opinions": ["大霄整活堪称924后最佳视频", "其言论其实有一定道理", "经历多了才通透成大智慧"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "讨论美股强于韩国、A股能否有救",
+    "sentiment": "mixed",
+    "key_opinions": ["美股比韩国强但前提是A股跟", "国内买美股渠道已是傻瓜模式", "场内纳指高溢价收益归零"],
+    "mentioned_stocks": ["纳指ETF"]
+  },
+  {
+    "index": 23,
+    "summary": "讨论卖出股票的触发条件与交易纪律",
+    "sentiment": "mixed",
+    "key_opinions": ["买入理由消失即卖出", "退潮冷场是常规退出信号", "放量破位认输走人胜率更高"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "美股23小时交易将开启，讨论对各市场影响",
+    "sentiment": "mixed",
+    "key_opinions": ["不用再看韩国脸色是好事", "海外ETF高溢价恐被冲击", "港股流动性会被进一步抽走"],
+    "mentioned_stocks": ["海外ETF", "纳指ETF"]
+  },
+  {
+    "index": 25,
+    "summary": "用AI Agent做超短复盘与行情预测，日更战况",
+    "sentiment": "positive",
+    "key_opinions": ["一键抓盘面与外盘数据省时", "基于川哥公众号战法训练", "刚诞生先记录看效果再回测"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "年前想花500-1000做猪肉腊肠，调侃式求助",
+    "sentiment": "mixed",
+    "key_opinions": ["找代加工最省事", "自制腊肠麻烦且需存放条件", "猪肉价低未必是新货"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "讨论港股AI双雄MiniMax与智谱是否出现买点",
+    "sentiment": "mixed",
+    "key_opinions": ["MiniMax M4审美已属国模第一", "股价更多由情绪而非价值驱动", "港股AI市场太小定价失真"],
+    "mentioned_stocks": ["MiniMax", "智谱"]
+  },
+  {
+    "index": 28,
+    "summary": "继续空仓等待，被网友各种调侃点位",
+    "sentiment": "negative",
+    "key_opinions": ["等更低点位再抄底", "短线参与度低热度不足"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "官媒发声被称大喇叭，网友质疑空喊救市无用",
+    "sentiment": "negative",
+    "key_opinions": ["拿嘴救市没人信", "只托不举银行独涨散户不在", "三流报纸发言算不上利好"],
+    "mentioned_stocks": ["银行股"]
+  },
+  {
+    "index": 30,
+    "summary": "比亚迪股价跌回2021年水平，讨论行业见顶困境",
+    "sentiment": "negative",
+    "key_opinions": ["新能源渗透率拐点已过个股难逆周期", "迪链负债转表内需数年消化", "海外贸易战压制出口空间"],
+    "mentioned_stocks": ["比亚迪"]
+  },
+  {
+    "index": 31,
+    "summary": "个人明日操盘预案：赌中阳线修复，破位清仓",
+    "sentiment": "mixed",
+    "key_opinions": ["上证漏3500直接清仓避险", "美联储议息与CPI前资金避险", "活跃市值负值属空头区间"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "讨论暗盘走势与英伟达反弹对明日A股影响",
+    "sentiment": "mixed",
+    "key_opinions": ["暗盘只影响竞价作用有限", "英伟达短期大涨带动情绪", "关键看韩国开盘能否稳住"],
+    "mentioned_stocks": ["英伟达", "比特币", "SOXL"]
+  },
+  {
+    "index": 33,
+    "summary": "承认买科技就是击鼓传花的博弈游戏",
+    "sentiment": "mixed",
+    "key_opinions": ["买科创是赌自己不是最后一棒", "除高股息外多数都是击鼓传花", "亏损还自称价值投资最惹厌"],
+    "mentioned_stocks": ["中国石油", "中国平安", "长江电力"]
+  },
+  {
+    "index": 34,
+    "summary": "给国家队磕头，无奈依赖政策资金续命",
+    "sentiment": "mixed",
+    "key_opinions": ["真金白银买入才是硬道理", "跟国家队对着干只有死路一条", "外围加息这里只能磕头"],
+    "mentioned_stocks": ["银行股", "红利股"]
+  },
+  {
+    "index": 35,
+    "summary": "探讨强股定义与龙头识别的择股择时方法",
+    "sentiment": "mixed",
+    "key_opinions": ["每个周期强股定义不同", "冰点逆势走强才显龙头气质", "强股一定会走得高涨得多"],
+    "mentioned_stocks": ["华胜天成", "常山北明", "拓维信息", "哈药股份"]
+  },
+  {
+    "index": 36,
+    "summary": "梳理10月以来连串鬼故事，猜测幕后做空者",
+    "sentiment": "negative",
+    "key_opinions": ["明显有人在进攻性做空吃尸体", "两党斗争牵动资金流向", "国内机构玩金融水平远不如海外"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 37,
+    "summary": "短线实盘记录，满仓被暴揍至腰斩反思",
+    "sentiment": "negative",
+    "key_opinions": ["满仓时往往就是危机临近", "连吃大面才知止损重要", "只做模式内不打随手单"],
+    "mentioned_stocks": ["海格通信", "利欧股份", "中京电子", "九阳股份"]
+  },
+  {
+    "index": 38,
+    "summary": "英伟达利好暂无事，但网友认为难解困局",
+    "sentiment": "mixed",
+    "key_opinions": ["海峡开关反复炒作难消停", "周五下跌本与英伟达无关", "金融圈杯弓蛇影过度反应"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 39,
+    "summary": "异想天开提议将广告免广告次数证券化",
+    "sentiment": "positive",
+    "key_opinions": ["免广告次数可成抽奖与兑换资产", "创意有股民思维"],  
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "密码从业者科普后量子算法，评炒作脱离常识",
+    "sentiment": "mixed",
+    "key_opinions": ["PQC后量子算法芯片已流片", "AI破解加密是被夸大的鬼故事", "脱离行业常识的炒作必有妖"],
+    "mentioned_stocks": ["吉大正元"]
+  },
+  {
+    "index": 41,
+    "summary": "证监会就内幕交易处罚征求意见，网友嘲讽选择性执法",
+    "sentiment": "negative",
+    "key_opinions": ["先查化工那批老鼠仓再说", "红孩儿富途交易不抓", "莫名其妙涨后出利好就该查"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "持仓全在科技海外链，调仓后依然艰难亏损",
+    "sentiment": "negative",
+    "key_opinions": ["海外链情绪太差一点消息就砸", "买入即被套十多个点", "科技真多头扛跌难"],
+    "mentioned_stocks": ["沪电股份", "胜宏科技", "移远通信"]
+  },
+  {
+    "index": 43,
+    "summary": "争论当前反弹是否B浪反弹，整体仍看空",
+    "sentiment": "negative",
+    "key_opinions": ["外围不企稳不会涨", "慢节奏B浪理论已被量化淘汰", "大方向仍是熊市"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "9个AI各拿100万模拟炒股3年，娱乐性讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["AI会偷看历史答案不算数", "必须跑实盘才有意义", "纯娱乐图个乐子"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "同业存款利率下调15bp实为大幅降息，红利未反应",
+    "sentiment": "mixed",
+    "key_opinions": ["降幅达11%相当于海外50bp", "红利已处相对高位", "低息资金多流向债市非股市"],
+    "mentioned_stocks": ["红利ETF", "银行股"]
+  },
+  {
+    "index": 46,
+    "summary": "日本加息、全球加息中国独降，讨论汇率与红利",
+    "sentiment": "mixed",
+    "key_opinions": ["全世界加息只有我们在降息", "存款利率低只好买红利", "人民币升值降息无忧贬值"],
+    "mentioned_stocks": ["红利ETF"]
+  }
+]
+```
