@@ -1,0 +1,333 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论上证3600是否为铁底，多数人持怀疑态度，认为铁底言论反复出现但不断被跌破。",
+    "sentiment": "negative",
+    "key_opinions": ["每次出现铁底言论没两天就破了", "指数回来了钱没回来", "铁底数字半年从4000降到3450"],
+    "mentioned_stocks": ["沪深300", "上证指数", "创业板"]
+  },
+  {
+    "index": 2,
+    "summary": "讨论如何挑选独立走势个股，多数认为独立走势多为庄股，大票已被量化同质化。",
+    "sentiment": "mixed",
+    "key_opinions": ["独立走势大多是庄股不是好事", "大票已被量化同质化齐涨齐跌", "小票杀跌时更狠风险大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "讨论卖飞股票后的心理煎熬，多人分享做T卖飞经历，纠结是否追回。",
+    "sentiment": "negative",
+    "key_opinions": ["卖飞比吃跌停还难受", "可以不卖但绝不追高", "做T容易卖飞心态炸裂"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 4,
+    "summary": "FOMO情绪下急求买入标的，多人推荐科创相关ETF，情绪亢奋。",
+    "sentiment": "positive",
+    "key_opinions": ["多人推荐588170科创ETF", "机器人ETF也被提及", "情绪化追涨明显"],
+    "mentioned_stocks": ["588170", "588710", "588200", "159530"]
+  },
+  {
+    "index": 5,
+    "summary": "有人将当前走势类比2015年9月14日，回复者表示质疑和冷淡。",
+    "sentiment": "mixed",
+    "key_opinions": ["当前走势与2015年9.14相似", "回复者对类比持怀疑态度", "讨论热度很低"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "讨论科创板补跌vs创业板表现，盘中出现V形反转，板块轮动讨论。",
+    "sentiment": "mixed",
+    "key_opinions": ["科创板开始补跌", "创业板V形反转可买入", "板块走势分化明显"],
+    "mentioned_stocks": ["创业板", "科创板", "创业板ETF"]
+  },
+  {
+    "index": 7,
+    "summary": "科创板三分钟拉升一个多点，有人追高有人T飞，讨论急拉原因。",
+    "sentiment": "mixed",
+    "key_opinions": ["拉升急促生怕散户上车", "缩量回调后暴力反弹", "感觉是甩人下车手法"],
+    "mentioned_stocks": ["科创板"]
+  },
+  {
+    "index": 8,
+    "summary": "市场暴跌暴拉极端波动，讨论这种走势容易套人，有人指出大单硬拉。",
+    "sentiment": "negative",
+    "key_opinions": ["暴跌暴拉最容易套人", "熊市多急涨需警惕", "科创50被大买单硬拉四个点"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论午盘拉升是否为鱼钩陷阱，多数人怀疑是诱多，谨慎观望。",
+    "sentiment": "negative",
+    "key_opinions": ["午盘鱼钩已被钓太多次", "平量拉升不可信", "可能是诱多陷阱"],
+    "mentioned_stocks": ["中韩半导体ETF"]
+  },
+  {
+    "index": 10,
+    "summary": "讨论是否为第18次大奇迹日，多数人半信半疑，认为高走当天可能套人。",
+    "sentiment": "mixed",
+    "key_opinions": ["冲高回落会把人挂树上", "要信早信不信拉倒", "大奇迹日当天高走后几天套人"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "下午批量涨停引发兴奋，有人理性提醒外围风险和国家队拉盘的套路。",
+    "sentiment": "mixed",
+    "key_opinions": ["批量涨停引发追涨冲动", "警惕下午外围血崩抱摔", "国家队拉阳线牛回套路反复"],
+    "mentioned_stocks": ["通信板块"]
+  },
+  {
+    "index": 12,
+    "summary": "讨论购买实体黄金的渠道和价格，寻求更便宜靠谱的购买方式。",
+    "sentiment": "mixed",
+    "key_opinions": ["阿里10g金8225元接近大盘价", "银行金更靠谱", "寻找更低价渠道"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "讨论大盘涨1个多点是否可信，多人质疑量能不足，建议观望或减仓。",
+    "sentiment": "mixed",
+    "key_opinions": ["涨一天跌三天容易挂树上", "五日线和1.8万亿量能是关键", "卖盘枯竭导致缩量普涨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "抱怨比亚迪左右挨打表现差，有人庆幸提前清仓，股价持续弱势。",
+    "sentiment": "negative",
+    "key_opinions": ["比亚迪左右挨打表现差", "股价已跌破70", "提前清仓减少损失"],
+    "mentioned_stocks": ["比亚迪"]
+  },
+  {
+    "index": 15,
+    "summary": "讨论移远通信和瑞芯微的炒作逻辑，确认为端侧AI和边缘计算方向。",
+    "sentiment": "positive",
+    "key_opinions": ["端侧AI芯片应用广泛", "瑞芯微边缘计算芯片很强", "科技票中成才性强套牢盘少"],
+    "mentioned_stocks": ["移远通信", "瑞芯微", "富瀚微", "博通", "乐鑫"]
+  },
+  {
+    "index": 16,
+    "summary": "分析分众传媒收购新潮后股息率影响，乐观约5%股息率，长期五年不能涨价是风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["收购后股息率约4.5%-5%还算不错", "公开数据分析意义不大需看确定性", "合并后五年不能涨价是利空"],
+    "mentioned_stocks": ["分众传媒"]
+  },
+  {
+    "index": 17,
+    "summary": "调侃江苏北人厂名与地点不符的命名问题，纯闲聊无实质分析。",
+    "sentiment": "mixed",
+    "key_opinions": ["江苏北人厂在苏州却叫苏北人", "纯八卦闲聊讨论", "提及中际旭创老板也是苏北人"],
+    "mentioned_stocks": ["江苏北人", "中际旭创"]
+  },
+  {
+    "index": 18,
+    "summary": "感叹行情无聊，闲聊吹水，有人建议全仓逆回购观望。",
+    "sentiment": "negative",
+    "key_opinions": ["行情无聊至极", "有人建议全仓逆回购", "不知道还能买什么"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "分享夜钓读书感悟，借《悉达多》反思交易纪律，被调侃为空军自我按摩。",
+    "sentiment": "mixed",
+    "key_opinions": ["交易纪律需要修行般坚持", "被调侃当空军还高大上", "A股天天4000下跌难赚钱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "讨论是否为大奇迹日，双创低开V红，但缩量拉早引发午后跳水担忧。",
+    "sentiment": "mixed",
+    "key_opinions": ["双创低开V红牛回速归", "缩量拉升太早后三小时难撑", "10点就红透出货风险大"],
+    "mentioned_stocks": ["创业板", "科创板"]
+  },
+  {
+    "index": 21,
+    "summary": "普涨大阳线但量能不足，多数人感慨还没回本，有人开盘卖飞后悔。",
+    "sentiment": "mixed",
+    "key_opinions": ["昨天跌的还没涨回来", "量能不够还有11个跌停", "开盘卖了现在卖飞4%"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "愤怒抱怨创业板持续下跌无反弹，死磕到底，讨论是否换仓科创板。",
+    "sentiment": "negative",
+    "key_opinions": ["创业板短期腰斩毫无反弹", "考虑换仓到科创板", "等宁德时代破200再看"],
+    "mentioned_stocks": ["创业板", "宁德时代"]
+  },
+  {
+    "index": 23,
+    "summary": "工商银行跌2.3%破位，讨论银行股下跌利好科技和大盘，股息率不足4%争议。",
+    "sentiment": "mixed",
+    "key_opinions": ["工行跌破30日线破位利好大盘", "股息率不到4%不如买科技", "银行下跌资金流向科技"],
+    "mentioned_stocks": ["工商银行", "创业板"]
+  },
+  {
+    "index": 24,
+    "summary": "用钓鱼比喻当前拉升，认为诱多明显，平量拉升不可信。",
+    "sentiment": "negative",
+    "key_opinions": ["拉升像鱼钩打窝", "平量拉升信不过", "放量2000亿才有戏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "猜测下午科技ETF涨停可能，多人质疑消息来源，称装懂哥。",
+    "sentiment": "mixed",
+    "key_opinions": ["猜测科技ETF下午涨停", "无人知道具体消息", "被指责装懂哥"],
+    "mentioned_stocks": ["科技ETF"]
+  },
+  {
+    "index": 26,
+    "summary": "讨论摩尔线程解禁日异常强势，疑似利空落地或大资金抄底，给长鑫热场。",
+    "sentiment": "positive",
+    "key_opinions": ["天量解禁反而被拉起是积极信号", "解禁日低开买入有利可图", "可能扭亏转盈参考寒武纪"],
+    "mentioned_stocks": ["摩尔线程", "寒武纪", "长鑫", "沐曦", "科创ETF"]
+  },
+  {
+    "index": 27,
+    "summary": "批判宁德时代为低估值陷阱，持续创新低，对比腾讯已反弹而宁德仍在下跌。",
+    "sentiment": "negative",
+    "key_opinions": ["宁德时代是最大低估值陷阱", "腾讯PE跌到11已反弹但宁德没有", "宁德持续创新低很恨人"],
+    "mentioned_stocks": ["宁德时代", "腾讯"]
+  },
+  {
+    "index": 28,
+    "summary": "午盘突然直线拉升引发讨论，疑似消息驱动或国家队介入，有人警惕鱼钩。",
+    "sentiment": "mixed",
+    "key_opinions": ["午盘直线拉升疑似消息驱动", "台积电三星暂停中国车规芯片", "警惕拉升是鱼钩诱多"],
+    "mentioned_stocks": ["半导体"]
+  },
+  {
+    "index": 29,
+    "summary": "讨论北化股份和江南化工合并炒作，警惕老鼠仓和内幕交易，类比南北车教训。",
+    "sentiment": "negative",
+    "key_opinions": ["国企合并老鼠仓太多", "套路是消息前拉一波后套人", "南北车合并套人教训深刻"],
+    "mentioned_stocks": ["北化股份", "江南化工"]
+  },
+  {
+    "index": 30,
+    "summary": "讨论今日未大跌原因，归因于降息预期和外部因素，国内通缩与美国通胀不同。",
+    "sentiment": "mixed",
+    "key_opinions": ["降息预期支撑市场", "国内通缩与美国通胀不同", "中小盘更强但量能存疑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "讨论德业股份突发跌停原因，有人认为是情绪杀是买入机会，基本面强劲。",
+    "sentiment": "mixed",
+    "key_opinions": ["可能是特斯拉暴跌引发情绪杀", "业绩强劲70以下可站回", "人民币升值是短期压力"],
+    "mentioned_stocks": ["德业", "特斯拉"]
+  },
+  {
+    "index": 32,
+    "summary": "祈祷下午不要跳水，讨论量能不足和机构行为，银行下跌可能是好事。",
+    "sentiment": "negative",
+    "key_opinions": ["担心下午跳水", "银行下跌有利市场稳定", "量能不足上涨难以持续"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 33,
+    "summary": "追高沪硅产业被套，后悔在熊市反弹期大仓追高，讨论是否止损或等反弹。",
+    "sentiment": "negative",
+    "key_opinions": ["熊市反弹期追高大仓位风险大", "止损要果断不看盈亏", "半导体筹码干净但追高即套"],
+    "mentioned_stocks": ["沪硅产业", "有研硅"]
+  },
+  {
+    "index": 34,
+    "summary": "期待今日不同走势以弥补本月亏损，仅一张图片讨论极少。",
+    "sentiment": "mixed",
+    "key_opinions": ["期待今天能回本", "本月亏损待弥补", "讨论极少"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "清仓科技后立即上涨引发懊恼，讨论卖盘枯竭导致缩量普涨的原因。",
+    "sentiment": "negative",
+    "key_opinions": ["刚清完科技就涨心态炸了", "卖盘枯竭导致缩量普涨", "底部全是利空真假难辨"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 36,
+    "summary": "建议缩量普涨行情打小票野，科技量能不足不碰，有人已进机器人。",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量普涨可打小票", "科技量能不足不要碰", "有人已买入机器人"],
+    "mentioned_stocks": ["机器人"]
+  },
+  {
+    "index": 37,
+    "summary": "讨论国产算力芯片公司比较，认为燧原业绩兑现性最高，寒武纪成交量不足。",
+    "sentiment": "mixed",
+    "key_opinions": ["燧原预付存货和合同负债最高", "寒武纪成交量不足难拉升", "用预付存货判断成长性有争议"],
+    "mentioned_stocks": ["寒武纪", "燧原", "沐曦", "摩尔线程"]
+  },
+  {
+    "index": 38,
+    "summary": "仅表达磕头情绪，无实质讨论内容。",
+    "sentiment": "negative",
+    "key_opinions": ["纯情绪宣泄", "无实质分析", "暗示行情令人绝望"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "OpenAI CFO反驳WSJ增长放缓报道，称Q3营收同比增长140-150%。",
+    "sentiment": "positive",
+    "key_opinions": ["Q3营收100亿美元同比增140-150%", "Q4增速保持类似水平", "WSJ报道与CFO说法矛盾"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "药明康德不知不觉回本，情绪激动感激，无需再焦虑。",
+    "sentiment": "positive",
+    "key_opinions": ["药明康德已回本", "之前焦虑现在释然", "对股票表示感激"],
+    "mentioned_stocks": ["药明康德"]
+  },
+  {
+    "index": 41,
+    "summary": "建议拉证券而非银行，银行大跌反而利好市场，股息率4%是建仓线。",
+    "sentiment": "mixed",
+    "key_opinions": ["拉证券比拉银行好", "银行大跌利好全A", "工行股息回4%可建仓"],
+    "mentioned_stocks": ["工商银行", "证券"]
+  },
+  {
+    "index": 42,
+    "summary": "缩量1.5万亿却普涨引发困惑，怀疑拔网线或机构受限，担心下午抱摔。",
+    "sentiment": "mixed",
+    "key_opinions": ["量能只有1.5万亿却普涨", "可能拔了机构网线", "上午量耗尽下午恐抱摔"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "短线实盘记录，反思满仓追高被套，分享交易模式和复盘心得。",
+    "sentiment": "negative",
+    "key_opinions": ["满仓追高被套巨面", "短线擒熊只做主跌浪战绩差", "反思满仓时危机不远"],
+    "mentioned_stocks": ["常山", "中京", "圣剑", "九阳"]
+  },
+  {
+    "index": 44,
+    "summary": "讨论牛市是否到来，拉升后乐观与冷嘲并存，调侃涨跌操作如捡钱。",
+    "sentiment": "mixed",
+    "key_opinions": ["拉升引发牛市幻想", "金鱼般记忆容易忘痛", "涨卖跌买如捡钱是反讽"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "展示猎奇操作支持科技板块，被调侃赌大小和摸三相电。",
+    "sentiment": "mixed",
+    "key_opinions": ["猎奇操作支持科技", "被调侃是赌大小", "风险极高如摸三相电"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "讨论游戏板块前景，从业者认为A股游戏公司多为垃圾，仅世纪华通出海跑通。",
+    "sentiment": "negative",
+    "key_opinions": ["A股游戏公司基本都是垃圾", "世纪华通出海跑通值得看", "游戏板块无人问津一日游"],
+    "mentioned_stocks": ["世纪华通", "巨人网络", "吉比特", "完美世界", "游戏ETF"]
+  },
+  {
+    "index": 47,
+    "summary": "有人打广告推短线擒龙课程，被群嘲智商低不靠谱，建议做多消费。",
+    "sentiment": "negative",
+    "key_opinions": ["广告推销被群嘲", "有预测能力何必开群", "建议做多消费别被骗"],
+    "mentioned_stocks": []
+  }
+]
+```
