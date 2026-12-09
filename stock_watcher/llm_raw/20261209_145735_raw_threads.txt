@@ -1,0 +1,340 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "九阳大帝炒作终结，讨论接替者，猴概念股昭衍新药、峨眉山等被提及，调侃情绪浓厚。",
+    "sentiment": "mixed",
+    "key_opinions": ["九阳被监管废了，炒作终结", "昭衍新药、峨眉山等猴概念或接替", "纯属想象力炒作，投机氛围浓"],
+    "mentioned_stocks": ["昭衍新药", "峨眉山"]
+  },
+  {
+    "index": 2,
+    "summary": "短线交易模式分享，从超短打板转向抱团趋势，市场偏好大市值趋势股，连板策略难做。",
+    "sentiment": "mixed",
+    "key_opinions": ["连板风格失灵，被迫转向抱团趋势", "只买龙头少做套利，严格控仓", "市场偏好大市值趋势票，超短难做"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "趣味讨论：回到过去10年vs预知未来2年哪个技能更有利于炒股，多数人选回到过去。",
+    "sentiment": "positive",
+    "key_opinions": ["回到过去相当于无限次预知未来", "回到过去还能年轻10岁", "预知未来不一定结果是好的"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "吐槽尾盘拉升套路，从神奇2:30变为3:00收盘竞价拉指数，质疑拉升无道理。",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘拉上证50/沪深300是固定套路", "竞价拉升成本比2:30更低", "今日涨幅尚可并非大跌才拉"],
+    "mentioned_stocks": ["上证50", "沪深300"]
+  },
+  {
+    "index": 5,
+    "summary": "科创50涨幅最高票年营收10亿市值1000亿，国产交换芯片高估值引发争议。",
+    "sentiment": "mixed",
+    "key_opinions": ["国产交换机芯片独苗，估值逻辑特殊", "亏损无PE，筹码游戏硬怼", "类似前几个月银行，资金驱动"],
+    "mentioned_stocks": ["科创50", "中芯国际", "华虹", "裕太微"]
+  },
+  {
+    "index": 6,
+    "summary": "特朗普助手向美联储施压降息，讨论总统干预美联储的历史与可行性，调侃为主。",
+    "sentiment": "negative",
+    "key_opinions": ["历史上总统从未成功干预美联储", "特朗普施压做样子，不会有效果", "尼克松干预曾导致严重衰退"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "讨论近期持续拉科创50的原因：国产链、抛压小、易拉升，创业板难拉被放弃。",
+    "sentiment": "mixed",
+    "key_opinions": ["创业板抛压大难拉，科创抛压小易拉", "狗队保面子，拉科创等于拉上证", "科创解禁潮已提前定价"],
+    "mentioned_stocks": ["科创50", "创业板"]
+  },
+  {
+    "index": 8,
+    "summary": "中远海控放量下跌引发讨论，跌幅不到2%被戏称大跌，散户观望或抄底心态。",
+    "sentiment": "negative",
+    "key_opinions": ["放量下跌引发恐慌但幅度不大", "有散户认为是上船机会", "缩量下跌说明抛压不强"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 9,
+    "summary": "大盘久攻不破，散户信心消散，讨论市场人心涣散与国家队尾盘护盘的矛盾。",
+    "sentiment": "negative",
+    "key_opinions": ["突破迟迟不来人心已散大半", "尾盘竞价可能拉红护盘", "量化砸盘加剧人心涣散"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "大盘拉红但4000多股下跌，资金集中在科创50、国产链和华为链，散户困惑。",
+    "sentiment": "mixed",
+    "key_opinions": ["资金集中拉科创和国产链", "存储见顶仍在拉不合理", "科创50和机器人是主攻方向"],
+    "mentioned_stocks": ["科创50", "588080", "588170", "588200"]
+  },
+  {
+    "index": 11,
+    "summary": "AI发展导致网络安全治理成本远大于收益，AI攻防不对称加剧安全风险，失业治理隐忧。",
+    "sentiment": "negative",
+    "key_opinions": ["AI辅助攻击造成巨大成本差异", "防御端升级成本极高仍存疑", "AI失业治理成本尚未显现"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "市场缩量僵持，指数不敢跌也拉不起来，板块轮动混乱，磨底阶段难熬。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量僵持，拉不起来也砸不动", "科技一拉就砸，红利不拉", "一周只拉红一天其余阴跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "大摩建议做多A股引发讨论，散户不信任外资机构观点，质疑其动机和历史判断。",
+    "sentiment": "negative",
+    "key_opinions": ["大摩自己都在减持，建议别信", "除全球崩盘外A股难创新低", "外资投行言行不一致"],
+    "mentioned_stocks": ["A股", "银行股"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论国家队尾盘拉升（钩子）的可能性，小仓位做T卖出获利。",
+    "sentiment": "mixed",
+    "key_opinions": ["尾盘国家队可能再拉钩子", "小加仓位准备做T高卖", "跟随国家队操作博弈"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "讨论真视通、中京电子等有量有换手却A杀的个股，归因监管、热点分散和出货。",
+    "sentiment": "negative",
+    "key_opinions": ["拉高后出货无人接盘就A杀", "监管函压制，未到异动线也被管", "热点分散，题材炒作接力断裂"],
+    "mentioned_stocks": ["真视通", "中京电子"]
+  },
+  {
+    "index": 16,
+    "summary": "调侃九阳大帝炒作终结后，常山药业即将接棒，看好后续5个板。",
+    "sentiment": "positive",
+    "key_opinions": ["常山药业有望接替九阳炒作", "预计还有5个板空间", "妖股轮动投机"],
+    "mentioned_stocks": ["常山药业"]
+  },
+  {
+    "index": 17,
+    "summary": "讨论国家队持续买科创50是否因预判今晚不加息，质疑其护盘目的和信息来源。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队不可能有美联储内幕", "大概率是常规护盘而非博弈加息", "买周四CPI数据的可能性更大"],
+    "mentioned_stocks": ["科创50", "创业板"]
+  },
+  {
+    "index": 18,
+    "summary": "尾盘国家队拉升被量化砸断，讨论国家队与量化的博弈，批评双方各有立场。",
+    "sentiment": "negative",
+    "key_opinions": ["量化砸盘压制国家队拉升", "限制量化才能解决根本问题", "国家队拉升力度太小不够坚挺"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "讨论博主实盘发车后被狙击下跌，公域发车风险大，筹码转手给散户。",
+    "sentiment": "negative",
+    "key_opinions": ["公域发车容易被狙击", "发车可能是转移筹码给散户", "应等通道下沿再介入"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "科创持续拉升引发猜测：拔线控卖或美联储内鬼泄密，讨论今晚重大事件前买入风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量拉升可能是拔线控制卖出", "今晚多个重要节点风险大", "没交易量的拉升不可持续"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 21,
+    "summary": "中芯联合创始人称6年后中国半导体追上美国，讨论国产替代进度与现实差距。",
+    "sentiment": "mixed",
+    "key_opinions": ["看好中芯过前高最迟明年", "DUV设备不足，追赶存疑", "追上后会卷死美荷溢价"],
+    "mentioned_stocks": ["中芯国际"]
+  },
+  {
+    "index": 22,
+    "summary": "大盘拉红但个股仍在低点，选股不对被套，分化严重，科创和银行证券稍强。",
+    "sentiment": "negative",
+    "key_opinions": ["没买科创的都被套在低点", "除了银行证券其他表现差", "选股决定收益，指数拉红无用"],
+    "mentioned_stocks": ["科创50", "创业板"]
+  },
+  {
+    "index": 23,
+    "summary": "创业板在无国家队拉升下接近翻红，讨论是否见底，但全天仍是最弱指数。",
+    "sentiment": "mixed",
+    "key_opinions": ["创业板全天仍是最弱，还需探底", "有资金在拉但拉不动", "东财等权重能否发力是关键"],
+    "mentioned_stocks": ["创业板", "东方财富"]
+  },
+  {
+    "index": 24,
+    "summary": "讨论不必强拉指数翻红，但国家队坚持护盘，科创被重点扶持，明日议息关键。",
+    "sentiment": "mixed",
+    "key_opinions": ["没必要为拉红而拉，自然调整更好", "科创已成国家队亲儿子", "明日议息会议是关键节点"],
+    "mentioned_stocks": ["科创50", "银行股"]
+  },
+  {
+    "index": 25,
+    "summary": "药明康德从亏损回本，感慨医药股抗跌表现，心态从绝望到释然。",
+    "sentiment": "positive",
+    "key_opinions": ["药明回本喜极而泣", "CXO板块抗跌表现好", "从套牢到回本不易"],
+    "mentioned_stocks": ["药明康德"]
+  },
+  {
+    "index": 26,
+    "summary": "药明康德回撤小表现强，CXO业绩好扛跌，但有人警告吹捧即是见顶信号。",
+    "sentiment": "mixed",
+    "key_opinions": ["药明抗跌业绩好，但吹捧或为见顶信号", "CXO在大盘下跌时独强", "白酒没涨，吃药喝酒行情不对"],
+    "mentioned_stocks": ["药明康德", "贵州茅台"]
+  },
+  {
+    "index": 27,
+    "summary": "警告与国家队反着做没前途，建议跟着国家队买科创50，市场操纵明显。",
+    "sentiment": "mixed",
+    "key_opinions": ["与国家队反着做会被打压", "跟着国家队满仓科创50", "盘外招多，散户无胜算"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 28,
+    "summary": "宁德时代破200创低，高套牢者补仓绝望，被戏称双创指数调节器。",
+    "sentiment": "negative",
+    "key_opinions": ["270元高成本套牢难回本", "宁德是双创指数调节工具", "反弹无力像便秘"],
+    "mentioned_stocks": ["宁德时代"]
+  },
+  {
+    "index": 29,
+    "summary": "缩量缓慢向上蠕动，疑似拔线控卖操纵指数。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量蠕动上行疑似拔线", "缺乏真实买盘支撑", "市场被操纵迹象明显"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "大盘缩量拉升接近翻红，散户困惑拉什么，调侃牛回速归但无量虚拉。",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量狂拉缺乏持续性", "拉完没人跟还得自己花钱", "看不清拉升方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "个股波动减小呈织布机形态，疑似量化被关停，多空观望等待方向选择。",
+    "sentiment": "mixed",
+    "key_opinions": ["量化疑似被区域性关停", "多方死水等方向选择", "关停量化有利于稳定"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "4000家下跌上证却翻红，科创50和国产替代独扛，结构性行情极端分化。",
+    "sentiment": "mixed",
+    "key_opinions": ["科创50一人扛起全场", "摩尔等国产替代涨幅最大", "指数与个股严重分化"],
+    "mentioned_stocks": ["科创50", "摩尔线程", "银行股"]
+  },
+  {
+    "index": 33,
+    "summary": "11月汽车销量下滑10.7%，内销暴跌出口涨，讨论汽车股避雷和产能过剩问题。",
+    "sentiment": "negative",
+    "key_opinions": ["内销暴跌23%产能过剩严重", "车企明年日子更苦", "不可能出清，新玩家持续进入"],
+    "mentioned_stocks": ["赛力斯", "长安汽车"]
+  },
+  {
+    "index": 34,
+    "summary": "讨论今日尾盘博弈今晚美联储加息态度，预测25bp加息概率大，关注后续态度。",
+    "sentiment": "mixed",
+    "key_opinions": ["12月加息25bp概率95%", "博弈一两天太累不值得", "后续加息态度比本次更重要"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "大盘最后时刻拉升翻红，全场聚焦一个力量表演，评论其行为滑稽。",
+    "sentiment": "negative",
+    "key_opinions": ["最后一刻强行拉红", "全场看一个人表演很搞笑", "市场操纵行为明显"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "科创50被国家队重点扶持独强，创业板被冷落，解禁前接盘意图引发质疑。",
+    "sentiment": "mixed",
+    "key_opinions": ["科创是亲儿子，创业板成弃子", "拉科创或为解禁接盘", "ETF不许卖迹象明显"],
+    "mentioned_stocks": ["科创50", "588080", "创业板", "宁德时代"]
+  },
+  {
+    "index": 37,
+    "summary": "推荐韩国三星生物股票，AI总结其产能、签约额和盈利数据，附投资逻辑。",
+    "sentiment": "positive",
+    "key_opinions": ["三星生物产能和签约额持续增长", "全年营收增长指引20%", "韩股投资渠道存疑"],
+    "mentioned_stocks": ["三星生物"]
+  },
+  {
+    "index": 38,
+    "summary": "讨论涨价去库存政策的负面影响，套牢消费主力导致通缩，类比拉高出货。",
+    "sentiment": "negative",
+    "key_opinions": ["涨价去库存套牢消费主力致通缩", "政策本质是拉高出货", "六个钱包同样不合理"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "美股风险下A股缩量拉升，散户不敢跟，对市场走势困惑不安。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量拉升散户不敢跟", "美股风险压制情绪", "市场操作看不懂"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "总结A股周内规律，周一抄底周二清仓其他观望，调侃周末效应和关键事件。",
+    "sentiment": "mixed",
+    "key_opinions": ["周一抄底周二清仓是规律", "周末和议息前资金谨慎", "每天都有不确定因素"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "讨论ETF左手倒右手拉升指数的可行性，指出套利机制制约和国家队操作嫌疑。",
+    "sentiment": "negative",
+    "key_opinions": ["ETF对倒拉升会被套利制约", "天天对倒指数早过万了", "暗示国家队对倒假装救市"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "看到抓人小作文，指天风和私募可能被查，机构恶意行为待整治。",
+    "sentiment": "negative",
+    "key_opinions": ["天风和私募可能被调查", "有机构在恶意操弄市场", "抓人是否有效待观察"],
+    "mentioned_stocks": ["天风证券"]
+  },
+  {
+    "index": 43,
+    "summary": "中国长城启动拉升，号召跟买，新易盛换仓后错失最佳买点。",
+    "sentiment": "positive",
+    "key_opinions": ["中国长城启动建议跟买", "犹豫一秒从-2涨到+3", "换仓时机难以把握"],
+    "mentioned_stocks": ["中国长城", "新易盛"]
+  },
+  {
+    "index": 44,
+    "summary": "讨论美联储加息路径，市场计价25+25，担忧持续加息最坏情况，黄金横盘观望。",
+    "sentiment": "mixed",
+    "key_opinions": ["市场计价12月和1月各加息25bp", "最坏情况是持续加息不停", "加息后或开始预期降息"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "吐槽传力度很大猛干一周只硬一天就萎，讽刺猛干的其实是散户。",
+    "sentiment": "negative",
+    "key_opinions": ["猛干一周实际是猛干散户", "融资盘加仓反被收割", "口号喊完就萎了"],
+    "mentioned_stocks": ["贵州茅台"]
+  },
+  {
+    "index": 46,
+    "summary": "市场被随意拉升砸盘，散户无奈调侃谁在赢，只有高位跑路者获利。",
+    "sentiment": "negative",
+    "key_opinions": ["想拉就拉想砸就砸散户无力", "只有高位跑路的赢了", "市场只剩国家队能做多"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "疑似平准资金入场拉升大盘，缩量拉红，个股却仍绿，散户困惑不解。",
+    "sentiment": "mixed",
+    "key_opinions": ["疑似平准资金入场拉升", "缩量拉红太变态", "大盘红了自己还绿"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "逆势买入海外链股博大反弹，被提醒明天英伟达财报+议息+CPI多重风险。",
+    "sentiment": "negative",
+    "key_opinions": ["逆向博弈海外链大反弹风险极高", "明天多重重磅事件叠加", "轮盘赌式买入被调侃"],
+    "mentioned_stocks": ["英伟达", "中际旭创"]
+  }
+]
+```
