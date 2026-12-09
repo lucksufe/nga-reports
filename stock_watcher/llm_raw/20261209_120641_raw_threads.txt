@@ -1,0 +1,326 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "国家队尾盘拉升被量化打压，讨论国家队实力弱、量化砸盘是否该限制",
+    "sentiment": "negative",
+    "key_opinions": ["国家队尾盘拉抬被量化打断，实力不足", "量化砸盘应被限制监管", "量化被放任养大反噬市场"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "预期美联储加息25bp态度温和，讨论午后资金博弈加息结果的短线操作",
+    "sentiment": "mixed",
+    "key_opinions": ["大概率25bp加息且态度温和", "短线博弈累且变数不大", "民主党或有意让泡沫在特朗普任内破裂"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "sai发新车后股票连续暴跌，讨论是否被大资金狙击还是巧合",
+    "sentiment": "negative",
+    "key_opinions": ["公域发车后被狙击风险极大", "可能跟大户同车被砸", "逆周期开车本身就高风险"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "银行股强势拉升压制科技反弹，讨论银行与科技的跷跷板效应",
+    "sentiment": "mixed",
+    "key_opinions": ["银行走强压制科技股反弹", "科技跌有奖励涨有惩罚", "银行告诫散户别买科技"],
+    "mentioned_stocks": ["银行", "科技"]
+  },
+  {
+    "index": 5,
+    "summary": "警告不要碰机构票会亏钱，讨论散户、机构、游资各自持仓的亏损经历",
+    "sentiment": "negative",
+    "key_opinions": ["机构票使人不幸，血的教训", "散户多的票也不好做", "行情差时远离机构票是对的"],
+    "mentioned_stocks": ["沃尔核材", "移远通信", "京东方"]
+  },
+  {
+    "index": 6,
+    "summary": "人福医药回撤很小表现强势，有人踏空有人想回调加仓",
+    "sentiment": "positive",
+    "key_opinions": ["人福回撤少表现很硬", "买了3万直接起飞踏空", "被奶怕了不敢再吹"],
+    "mentioned_stocks": ["人福医药", "药明康德"]
+  },
+  {
+    "index": 7,
+    "summary": "警告不要碰海外链概念，熊市退潮题材都会不幸，与爱国无关",
+    "sentiment": "negative",
+    "key_opinions": ["熊市退潮题材碰了会不幸", "熊市纯防守什么都不好使", "市场不好散户只能做多才是爱国"],
+    "mentioned_stocks": ["胜宏科技"]
+  },
+  {
+    "index": 8,
+    "summary": "韩国股市在美股大跌时表现韧性十足，对比A股救市政策透明度不足",
+    "sentiment": "negative",
+    "key_opinions": ["韩国提前发救市公告展现韧性", "韩国公布稳市基金规模扩大", "A股救市透明度太低令人悲哀"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "峨眉山股票暴涨暴跌原因不明，被戏称为耍猴概念或炒作",
+    "sentiment": "mixed",
+    "key_opinions": ["每天暴涨暴跌像耍猴概念", "可能是互联网野人概念炒作", "有人卖飞后悔"],
+    "mentioned_stocks": ["峨眉山"]
+  },
+  {
+    "index": 10,
+    "summary": "讨论3600点是防线而非起点，稳预期是穿了能回来而非持续上涨",
+    "sentiment": "mixed",
+    "key_opinions": ["3600是防线不是地基", "稳预期是跌了能回3600", "真正的防线在国家队买入位置"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "太辰光前期强势突然补跌，讨论补跌机制和个股节奏踏空的痛苦",
+    "sentiment": "negative",
+    "key_opinions": ["前期太强后补跌很正常", "海外链跌导致补跌", "机构抱团分歧抢跑导致下跌"],
+    "mentioned_stocks": ["太辰光"]
+  },
+  {
+    "index": 12,
+    "summary": "11月CPI同比涨0.6%低于前值，讨论通缩压力和消费刺激政策预期",
+    "sentiment": "negative",
+    "key_opinions": ["CPI持续走低显示内需不足", "排除食品后接近温和通胀", "消费不振有人非必要不消费"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "明天周四是法定砸盘日的鬼故事，讨论周四恐惧和加息不确定性",
+    "sentiment": "negative",
+    "key_opinions": ["周四是法定砸盘杀恐慌盘", "周五才是真正杀恐慌盘", "预判你的预判导致提前砸盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "上午尾盘是否有人拉一把，结果拉拉就反了或被打断",
+    "sentiment": "mixed",
+    "key_opinions": ["尾盘套路式拉升没有出现", "中芯被拉了但效果不大", "钩子被人打断有点搞笑"],
+    "mentioned_stocks": ["中芯国际", "科创50"]
+  },
+  {
+    "index": 15,
+    "summary": "分析3600防线意义不大，真正想拉升需要正面进攻或先弃后取",
+    "sentiment": "negative",
+    "key_opinions": ["防线没什么实际作用", "真想拉需要先弃后取反攻3800", "现在磨叽是怕散户跑了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "今天4000+绿但跌停不多，讨论是否在酝酿大跌还是受美联储议息影响",
+    "sentiment": "mixed",
+    "key_opinions": ["跌停少说明可能舍不得砸", "美联储议息是总开关", "可能今天刹车明天跌停"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "中芯突破400和量能1.5万亿，感慨市场没有持续性完全依赖国家队",
+    "sentiment": "negative",
+    "key_opinions": ["市场持续性完全依赖国家队买入", "量能只能维持1.5万亿", "被伤透了信心难修复"],
+    "mentioned_stocks": ["中芯国际"]
+  },
+  {
+    "index": 18,
+    "summary": "怒斥量化交易不要脸，讨论量化因子趋同导致同买同卖赚不到钱",
+    "sentiment": "negative",
+    "key_opinions": ["量化策略同质化趋同无法盈利", "因子趋同高度一致性缺乏分歧", "主动基金跑不赢指数是必然"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 19,
+    "summary": "根据思科和ANET走势预判明年网络设备概念，关注中兴等标的",
+    "sentiment": "positive",
+    "key_opinions": ["AI驱动网络设备大规模更新", "6G和算力网建设带来机会", "网络设备概念股需加入观察"],
+    "mentioned_stocks": ["中兴通讯", "中科曙光", "浪潮信息", "紫光股份", "锐捷网络"]
+  },
+  {
+    "index": 20,
+    "summary": "11月汽车销量同比下滑10.7%，讨论汽车股避雷和产能过剩问题",
+    "sentiment": "negative",
+    "key_opinions": ["内销暴跌23.1%出口大增", "产能过剩无处消化持续内卷", "国补刺激后还债明年更苦"],
+    "mentioned_stocks": ["赛力斯", "长安汽车"]
+  },
+  {
+    "index": 21,
+    "summary": "给国家队磕头感谢护盘，感恩国家队真金白银买入稳定市场",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队两个月买了7000多亿", "跟国家队站一起才有饭吃", "真金白银买入才是硬道理"],
+    "mentioned_stocks": ["上证指数", "创业板"]
+  },
+  {
+    "index": 22,
+    "summary": "国家队不为赚钱但总赚钱，讨论ETF大量净申购和跟随策略",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队入场赚钱按5年持仓算", "跟进宽基拿两三年套利可行", "国家队买入不是为了短期赚钱"],
+    "mentioned_stocks": ["沪深300", "股票型ETF"]
+  },
+  {
+    "index": 23,
+    "summary": "科创50拉升同时创业板被卖出，讨论资金从创业板流向科创50的趋势",
+    "sentiment": "negative",
+    "key_opinions": ["创业板资金出逃抱团科创50", "海外链在创业板急着往外跑", "科创50被拉升提供缓冲"],
+    "mentioned_stocks": ["科创50", "创业板", "宁德时代", "中际旭创"]
+  },
+  {
+    "index": 24,
+    "summary": "药明康德回撤少表现强势，讨论CXO扛跌和业绩好",
+    "sentiment": "positive",
+    "key_opinions": ["药明回撤少表现很硬", "今年业绩确实好", "吹了可能要跌了"],
+    "mentioned_stocks": ["药明康德"]
+  },
+  {
+    "index": 25,
+    "summary": "超短打板和抱团趋势实盘分享，讨论连板行情难做转做趋势",
+    "sentiment": "mixed",
+    "key_opinions": ["超短打板控制仓位稳定复利", "连板行情难做转做趋势", "市场偏好大市值趋势票"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "英伟达大幅下跌，普华永道考虑辞任审计引发恐慌",
+    "sentiment": "negative",
+    "key_opinions": ["普华永道辞任审计是重大利空", "1500亿回购可能受影响", "鬼故事一天一个"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 27,
+    "summary": "神州信息炸板回封21%换手率，害怕风险想溜",
+    "sentiment": "mixed",
+    "key_opinions": ["炸板回封换手率高风险大", "害怕想溜", "真爱楼胜率存疑"],
+    "mentioned_stocks": ["神州信息"]
+  },
+  {
+    "index": 28,
+    "summary": "亚翔集成涨停，有人还没上车很遗憾",
+    "sentiment": "positive",
+    "key_opinions": ["竞价盯到涨停没来得及买", "等着收复对面"],
+    "mentioned_stocks": ["亚翔集成"]
+  },
+  {
+    "index": 29,
+    "summary": "格力集团债券收益率暴涨至8%，讨论对格力电器是否有影响",
+    "sentiment": "negative",
+    "key_opinions": ["格力集团与格力电器已无关系", "债券风险可能波及格力电器", "珠海城投债风险值得关注"],
+    "mentioned_stocks": ["格力电器", "格力集团"]
+  },
+  {
+    "index": 30,
+    "summary": "银行股被抛弃还是调整，讨论银行涨太多、机构年底结账兑现",
+    "sentiment": "negative",
+    "key_opinions": ["银行涨太多给机构接盘", "年底机构结账兑现", "银行完成护盘历史使命"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 31,
+    "summary": "讨论光模块和新能源被淘汰，半导体和国产替代成为新主线",
+    "sentiment": "mixed",
+    "key_opinions": ["半导体和国产替代是新方向", "创业板不动可能补跌拖累", "拉踩成饭圈文化"],
+    "mentioned_stocks": ["588000", "588170"]
+  },
+  {
+    "index": 32,
+    "summary": "存量博弈市场靠震荡杀散户一致性赚钱",
+    "sentiment": "negative",
+    "key_opinions": ["各种反压散户预判", "拉高出货砸深水吸筹", "节奏踏不对就吃大套"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "传言大力度救市猛干一周，结果只有昨天硬一天今天就萎了",
+    "sentiment": "negative",
+    "key_opinions": ["救市力度不及预期只硬一天", "口号骗散户进场猛干散户", "融资盘加仓反被收割"],
+    "mentioned_stocks": ["茅台"]
+  },
+  {
+    "index": 34,
+    "summary": "抱怨A股还是跟着外盘走，有人说大A才是亚盘主导",
+    "sentiment": "negative",
+    "key_opinions": ["A股还是跟外盘联动", "大A是亚盘最大成交量市场", "美股只是蹭点成交量"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "中际旭创跌破400持续下跌，讨论是否又到珍惜低位时刻",
+    "sentiment": "negative",
+    "key_opinions": ["中际旭创一波打回原形", "走势像一个月前的宁德时代", "大光明年一季度才有反弹"],
+    "mentioned_stocks": ["中际旭创", "宁德时代"]
+  },
+  {
+    "index": 36,
+    "summary": "福建海峡概念板块因大校发言而异动，讨论是否一日游",
+    "sentiment": "mixed",
+    "key_opinions": ["海峡板块经常一日游", "股性差经常A杀", "市场没东西可炒"],
+    "mentioned_stocks": ["合富中国", "平潭发展"]
+  },
+  {
+    "index": 37,
+    "summary": "赤峰黄金老庄有预判能力，走势与大盘反向",
+    "sentiment": "mixed",
+    "key_opinions": ["大盘绿时他反而红", "老庄预判能力有说法", "逆势走势有庄家操控"],
+    "mentioned_stocks": ["赤峰黄金"]
+  },
+  {
+    "index": 38,
+    "summary": "铁盒芯片ETF走势极硬，有国家队明牌买入迹象",
+    "sentiment": "positive",
+    "key_opinions": ["大跌时有直线拉升硬得很", "国家队明牌买入科创50", "有人等10日线想上车"],
+    "mentioned_stocks": ["科创50", "588200"]
+  },
+  {
+    "index": 39,
+    "summary": "怒骂创业板短期腰斩无反弹，死磕创业板损失惨重",
+    "sentiment": "negative",
+    "key_opinions": ["创业板短期腰斩没反弹", "11年炒股没见过这种走势", "宁德和大光拖累创业板"],
+    "mentioned_stocks": ["创业板", "宁德时代", "科创50"]
+  },
+  {
+    "index": 40,
+    "summary": "海外链股票鬼故事不断，下跌通道越来越大",
+    "sentiment": "negative",
+    "key_opinions": ["海外链利空消息接连不断", "下跌通道持续扩大", "风险越来越大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "红利股调整完毕，中石油要突破，反推双创继续砸",
+    "sentiment": "mixed",
+    "key_opinions": ["红利股调整完毕准备上攻", "中石油突破迹象明显", "红利涨可能意味着双创继续跌"],
+    "mentioned_stocks": ["中石油"]
+  },
+  {
+    "index": 42,
+    "summary": "推荐通策医疗长线投资，历史低位低估值牙科龙头",
+    "sentiment": "positive",
+    "key_opinions": ["历史低位PE不到20估值极低", "牙科医院稳定盈利风险低", "老龄化趋势利好牙科需求"],
+    "mentioned_stocks": ["通策医疗", "爱尔眼科", "甘李药业"]
+  },
+  {
+    "index": 43,
+    "summary": "药明康德不知不觉回本了，感慨嚎着就回来了",
+    "sentiment": "positive",
+    "key_opinions": ["药明涨到回本了", "感谢药明的表现"],
+    "mentioned_stocks": ["药明康德"]
+  },
+  {
+    "index": 44,
+    "summary": "抗量子安全概念早上强势后炸板，题材炒作回落",
+    "sentiment": "negative",
+    "key_opinions": ["抗量子安全概念炸板", "美股量子概念批量结账", "A股消息利空题材难做"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "长线持股5年只买不卖的人吃肉了，赞叹其耐心和定力",
+    "sentiment": "positive",
+    "key_opinions": ["5年持续买入持有是真耐心", "只买不卖跑赢大部分散户", "长线不退市能赚到钱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "村龙走势直上直下非常变态，波动剧烈",
+    "sentiment": "negative",
+    "key_opinions": ["村龙走势直上直下极度波动", "节奏难以把握"],
+    "mentioned_stocks": []
+  }
+]
+```
