@@ -1,0 +1,340 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论量化交易被限制'拔线'的市场影响，担忧市场流动性枯竭和监管干预效果",
+    "sentiment": "negative",
+    "key_opinions": ["高倍量化导致暴涨暴跌，市场陷入死亡循环", "偶尔停量化比频繁拔线更有效", "今天量能异常，波动减小疑似被限制"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论高股息投资逻辑，分析年轻人消费趋势对不同行业的影响",
+    "sentiment": "mixed",
+    "key_opinions": ["部分高股息因悲观预期定价，业绩不可持续", "银行能源等刚需行业不受年轻人消费变化影响", "白酒叙事持续多年但部分红利股仍有价值"],
+    "mentioned_stocks": ["银行", "电力", "能源", "白酒", "长江电力", "中远海控", "山东高速", "招商银行", "中国平安", "伊利", "茅台", "青岛啤酒", "蒙牛"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论药明康德抗跌表现，称赞其科技属性和今年业绩",
+    "sentiment": "positive",
+    "key_opinions": ["药明回撤小，扛跌能力强", "今年业绩确实好，但开始吹可能要跌", "CXO板块国庆前表现坚挺"],
+    "mentioned_stocks": ["药明康德", "茅台", "白酒"]
+  },
+  {
+    "index": 4,
+    "summary": "讨论A股重题材轻基本面的市场特征，估值与走势脱节",
+    "sentiment": "negative",
+    "key_opinions": ["同题材个股走势趋同，PE高低不影响强弱", "流动性溢价导致普遍高估，变成筹码游戏", "周期股谈PE无意义，PE越低可能死得越快"],
+    "mentioned_stocks": ["华为链", "机器人"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论人形机器人的实际应用前景，认为玩具或情感陪护是主要出路",
+    "sentiment": "mixed",
+    "key_opinions": ["人形机器人不如机器狗/轮式+机械臂实用", "精神需求型应用如情感陪护是归宿", "未来发展类似显卡从娱乐到生产工具的演变"],
+    "mentioned_stocks": ["锋龙"]
+  },
+  {
+    "index": 6,
+    "summary": "讨论奥特曼关于AI奇点和通缩效应的言论，网友态度多为嘲讽",
+    "sentiment": "negative",
+    "key_opinions": ["奥特曼言论被批傲慢自大，缺乏盈利模式", "AI知识训练已尽，靠RSI造神", "4年没搞出盈利模式只会吹牛"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "讨论猪价下跌与牧原股价上涨的反向逻辑是否成立",
+    "sentiment": "mixed",
+    "key_opinions": ["猪价越低去化越快，未来缺口越大利好牧原", "猪周期可能因技术进步趋于平稳", "猪价下跌牧原应涨的逻辑基本成立"],
+    "mentioned_stocks": ["牧原"]
+  },
+  {
+    "index": 8,
+    "summary": "讨论海控持续回购注销对股价的支撑作用",
+    "sentiment": "positive",
+    "key_opinions": ["持续回购注销压制股价下行空间", "有人目标价看20元以上", "运价下跌可能改变回购意愿"],
+    "mentioned_stocks": ["海控"]
+  },
+  {
+    "index": 9,
+    "summary": "期货佬第六弹看票帖，网友提供个股请楼主分析走势",
+    "sentiment": "mixed",
+    "key_opinions": ["只回复有潜力的票，给出入场和止损价", "上次看票后大面基本全止损", "短线走势烂的不回复"],
+    "mentioned_stocks": ["沪硅产业", "长春高新", "盛和", "南大光电", "江丰电子", "移远通信", "腾龙", "新易盛", "隆平高科", "北化股份", "小熊电器", "直真科技", "招商轮船", "密尔克卫"]
+  },
+  {
+    "index": 10,
+    "summary": "股民抱怨神州数码持续下跌，华为链后排股票被淘汰",
+    "sentiment": "negative",
+    "key_opinions": ["华为链后排杂毛被淘汰，只买华胜拓维常山龙头", "有业绩有预期但走势极差，拉就被爆头", "题材分歧时只进龙头，后排都是亏钱点"],
+    "mentioned_stocks": ["神州数码", "华胜天成", "拓维信息", "常山北明", "华强"]
+  },
+  {
+    "index": 11,
+    "summary": "讨论今日A股上涨原因，找不到明确利好消息",
+    "sentiment": "mixed",
+    "key_opinions": ["无利好才是好事，有利好反而是骗人接盘", "可能只是技术性反弹维持趋势", "8个持仓红了7个，担心明天回吐"],
+    "mentioned_stocks": ["商业航天"]
+  },
+  {
+    "index": 12,
+    "summary": "观察美股思科走势强劲，分析网络设备更新周期逻辑",
+    "sentiment": "positive",
+    "key_opinions": ["思科天天涨不停，像做空英伟达", "大模型密码学进展推动设备换代需求", "互联网基础设施路由器更换周期长达五六年"],
+    "mentioned_stocks": ["思科", "英伟达"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论思源电气跌停是否可以抄底，质疑普涨行情买跌停股",
+    "sentiment": "negative",
+    "key_opinions": ["普涨日买放量跌停大盘股风险大", "机构清仓跑路可能性高", "疑似老鼠仓出逃导致莫名跌停"],
+    "mentioned_stocks": ["思源电气", "德业"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论今天缩量拉升是否为'断头饭'，分析市场反弹性质",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量拉可能是国家队护盘行为", "不宜过度悲观，A股常逆预期走势", "缩量微微下跌说明有新资金进入"],
+    "mentioned_stocks": ["创业板", "科创"]
+  },
+  {
+    "index": 15,
+    "summary": "短线实盘记录帖，作者自述多次腰斩经历和交易反思",
+    "sentiment": "negative",
+    "key_opinions": ["多次追高接盘导致亏损惨重", "满仓时往往接近危机", "尽量只做模式内交易，控制仓位"],
+    "mentioned_stocks": ["海格通信", "利欧股份", "常山北明", "中京电子", "九阳"]
+  },
+  {
+    "index": 16,
+    "summary": "外汇期货爆仓后翻倍回本，担忧遭遇黑天鹅",
+    "sentiment": "mixed",
+    "key_opinions": ["爆仓后回本翻几倍是经典悟道路径", "建议先拿出本金规避风险", "警惕后续黑天鹅事件"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "讨论A股受美股科技股影响走强，感叹缺乏独立行情",
+    "sentiment": "mixed",
+    "key_opinions": ["国内大资金喜欢预判美股走势", "每天预判你的预判很累", "A股和美股相关性高难走独立"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 18,
+    "summary": "讨论费半指数异常插针现象，担忧科技股大逃杀",
+    "sentiment": "negative",
+    "key_opinions": ["费半和英伟达都出现异常插针可能是量化砸盘", "科技大跌大概率带动全场下跌", "A股除红利外一律按科技处理"],
+    "mentioned_stocks": ["英伟达", "费半"]
+  },
+  {
+    "index": 19,
+    "summary": "夜钓读书心得帖，从《悉达多》感悟交易纪律",
+    "sentiment": "neutral",
+    "key_opinions": ["交易需要修行和觉悟", "散户亏损后自我反思是常态", "天气冷钓鱼无收获"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "讨论宁德时代近期异常下跌，有人想抄底",
+    "sentiment": "negative",
+    "key_opinions": ["有种暴雷的前兆", "想趁低点抄一把"],
+    "mentioned_stocks": ["宁德时代"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论美股高开低走类似A股走势，英伟达走弱",
+    "sentiment": "negative",
+    "key_opinions": ["美股学了A股高开低走的毛病", "英伟达走弱不知有何利空", "AI应用和硬件呈跷跷板效应"],
+    "mentioned_stocks": ["英伟达", "纳斯达克"]
+  },
+  {
+    "index": 22,
+    "summary": "讨论A股今天未大跌且中小盘走强的原因",
+    "sentiment": "mixed",
+    "key_opinions": ["降息预期是主要驱动力", "国内通缩与外部通胀不同", "可能是大A在推动美股走势"],
+    "mentioned_stocks": ["纳斯达克", "白酒"]
+  },
+  {
+    "index": 23,
+    "summary": "短线实盘记录帖，讨论超短打板和抱团趋势交易模式",
+    "sentiment": "mixed",
+    "key_opinions": ["超短连板亏损严重转战抱团趋势", "市场偏好大市值趋势票", "严格控制仓位不随手买"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "讨论市场小作文传闻，传两万亿护盘资金",
+    "sentiment": "mixed",
+    "key_opinions": ["传决心很大额度两万亿", "护盘不需太多资金", "靠小作文炒股是福是祸难说"],
+    "mentioned_stocks": ["HS300 ETF"]
+  },
+  {
+    "index": 25,
+    "summary": "AI辅助短线复盘工具分享，自动抓取盘面数据",
+    "sentiment": "positive",
+    "key_opinions": ["AI agent一键抓齐盘面和外盘数据", "炼化川哥公众号战法", "刚诞生记录贴，看个乐子"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "抱怨几千只股票同涨同跌，量化导致市场去散户化",
+    "sentiment": "negative",
+    "key_opinions": ["80%行业ETF走势完全一致，量化影响过大", "A股底层是筹码游戏非价值投资", "美股不会出现90%个股同时下跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "批评比亚迪管理层声称低估却不回购不分红",
+    "sentiment": "negative",
+    "key_opinions": ["管理层嘴上看多却不真金白银回购", "相比东鹏等公司诚意不足", "不分红不回购还得增发"],
+    "mentioned_stocks": ["比亚迪", "东鹏饮料", "中国远洋", "盐湖", "宁德时代"]
+  },
+  {
+    "index": 28,
+    "summary": "简短讨论美股思科走势强劲",
+    "sentiment": "positive",
+    "key_opinions": ["思科走势好强劲"],
+    "mentioned_stocks": ["思科"]
+  },
+  {
+    "index": 29,
+    "summary": "自制红利ETF组合求建议，讨论行业配置比例",
+    "sentiment": "mixed",
+    "key_opinions": ["银行配置过多应适当精简", "建议增加海油等高股息", "37只太多先精简持仓"],
+    "mentioned_stocks": ["分众传媒", "中国海油", "宁沪高速", "大秦铁路", "洪城环境", "中创智领", "宇通客车", "海澜之家"]
+  },
+  {
+    "index": 30,
+    "summary": "讨论纳指与费半出现分化趋势，软件涨硬件跌",
+    "sentiment": "mixed",
+    "key_opinions": ["软件涨硬件跌呈跷跷板效应", "相关性高最终难以分离", "A股也有前后排分化现象"],
+    "mentioned_stocks": ["纳斯达克", "费半"]
+  },
+  {
+    "index": 31,
+    "summary": "华尔街投行唱多中国AI股资本支出增长",
+    "sentiment": "mixed",
+    "key_opinions": ["华尔街只发文章不下场买入", "今天已涨过明天可能反手卖出", "资本支出确实一直在增加"],
+    "mentioned_stocks": ["华海清科"]
+  },
+  {
+    "index": 32,
+    "summary": "讨论友邦吊顶股票'百足之虫死而不僵'的走势",
+    "sentiment": "negative",
+    "key_opinions": ["还能吊着一口气但不敢买入", "进去可能变成仁东一样被收割"],
+    "mentioned_stocks": ["友邦吊顶"]
+  },
+  {
+    "index": 33,
+    "summary": "讨论做T技巧，如何减少卖飞和提高成功率",
+    "sentiment": "mixed",
+    "key_opinions": ["上涨趋势BS，下跌趋势快跑", "做T整体统计是亏的", "量化环境下小资金做T困难"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "经济日报发文强调市场稳定关乎民生，网友多持嘲讽态度",
+    "sentiment": "negative",
+    "key_opinions": ["8亿投资者数据可能含货币基金", "讲话越来越像金融战", "谁砸盘谁破坏信心大家心知肚明"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "讨论A股3641点缩量上涨的走势性质",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量拉升明天可能大幅波动", "止跌阶段不需要放量", "创业板权重股反弹不持久"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 36,
+    "summary": "讨论查看美股23小时实时行情的App推荐",
+    "sentiment": "neutral",
+    "key_opinions": ["同花顺盘前盘后数据不便", "东财更新后有全时行情", "需要能交易的平台才有用"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "讨论A股补跌机制，德业之前抗跌后突然跌停",
+    "sentiment": "negative",
+    "key_opinions": ["补跌说明本身估值未到合理位置", "普涨日资金抽离加速补跌", "之前硬挺的股最终都会补跌"],
+    "mentioned_stocks": ["德业", "沪电股份", "东山精密"]
+  },
+  {
+    "index": 38,
+    "summary": "推荐ST人福作为长线价值股，讨论其基本面和催化",
+    "sentiment": "positive",
+    "key_opinions": ["招商局增持+摘帽申请+定增推进", "波动小适合长线持有", "有壁垒很硬不怕人多"],
+    "mentioned_stocks": ["ST人福", "江苏金租", "伊利", "牧原"]
+  },
+  {
+    "index": 39,
+    "summary": "吐槽妈妈花2888买股票课，推荐的都是大市值蓝筹",
+    "sentiment": "negative",
+    "key_opinions": ["2888买股票课不值得", "推荐的票质量一般但不会有大雷", "网络大V割韭菜太赚钱"],
+    "mentioned_stocks": ["超威", "长电科技", "北方华创", "兆易创新", "光大证券", "长飞光纤", "沪电股份"]
+  },
+  {
+    "index": 40,
+    "summary": "讨论某大V置顶链接暗示底部，传两万亿护盘消息",
+    "sentiment": "mixed",
+    "key_opinions": ["置顶暗示可能见底", "传开会批两万亿护盘", "这两天被警告过"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "讨论九阳股份45度推土机式上涨的持续性",
+    "sentiment": "mixed",
+    "key_opinions": ["九阳比一般龙头多条命，持续性强", "现在玩九阳等于赌博", "科技股不如妖股有确定性"],
+    "mentioned_stocks": ["九阳股份", "中际旭创", "四川长虹", "海能达", "常山北明", "深圳华强", "大众交通"]
+  },
+  {
+    "index": 42,
+    "summary": "讨论当前2%以上理财产品的选择",
+    "sentiment": "negative",
+    "key_opinions": ["逆回购收益太低不是长久之计", "国债不到1.6%，要2%需承担风险", "小银行1.85%有保险兜底"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "推荐通策医疗作为长线标的，低位低估值",
+    "sentiment": "positive",
+    "key_opinions": ["20倍以下PE历史低位，牙科医院盈利稳定", "老龄化趋势利好牙科需求", "建议至少持有5年"],
+    "mentioned_stocks": ["通策医疗", "爱尔眼科", "甘李药业"]
+  },
+  {
+    "index": 44,
+    "summary": "讽刺散户不追涨，实为大盘缩量拉升散户无本金",
+    "sentiment": "mixed",
+    "key_opinions": ["主力资金拉升但散户不跟", "散户不是不追是没有本金了", "周四五才是关键时点"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "讨论东山精密扩产光模块和光芯片，担忧行业内卷",
+    "sentiment": "negative",
+    "key_opinions": ["扩产导致行业过度内卷利空", "美光海力士停扩产国内还在卷", "扩产的钱可能进了老板口袋"],
+    "mentioned_stocks": ["东山精密"]
+  },
+  {
+    "index": 46,
+    "summary": "讨论中概股尤其是阿里巴巴的投资价值",
+    "sentiment": "mixed",
+    "key_opinions": ["N卡获取稳定后预期向上", "阿里很难跌到70以下", "腾讯面临AI冲击轻资产优势减弱"],
+    "mentioned_stocks": ["阿里巴巴", "腾讯", "B站"]
+  },
+  {
+    "index": 47,
+    "summary": "平高许继西电同业竞争延期五年，重组预期落空",
+    "sentiment": "negative",
+    "key_opinions": ["同业竞争承诺延期五年，形同虚设", "特高压业绩好但被AI硬件吸血", "国企承诺函可以随意延期"],
+    "mentioned_stocks": ["平高电气", "许继电气", "中国西电"]
+  },
+  {
+    "index": 48,
+    "summary": "微软主张加强AI监管，网友认为其出于竞争目的",
+    "sentiment": "negative",
+    "key_opinions": ["微软没有领先技术才喊停监管", "就是说没我一杯羹我不干", "金毛不会让对面追上"],
+    "mentioned_stocks": []
+  }
+]
+```
