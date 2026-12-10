@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论加息落地后美股上涨引发看多情绪，质疑A股跟涨能力",
+    "sentiment": "mixed",
+    "key_opinions": ["美股涨了就唱多利空落地，逻辑重复但不看明年乐观", "短期不看空但长期达不到乐观程度", "屁股决定发言方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论科创50是否有主升浪，疑虑大资金吸筹后出货",
+    "sentiment": "mixed",
+    "key_opinions": ["她买完收集筹码后可能派发给散户", "老庄收集筹码后会狂暴拉升再派发", "不会顶着减持出货砸到1000点以下"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 3,
+    "summary": "关注今晚CPI数据对12月走势的关键影响，市场消息面主导",
+    "sentiment": "mixed",
+    "key_opinions": ["当前只看消息面不看基本面", "CPI数据决定12月走势和通胀是否缓解", "今天A股小阳修复，护盘方向小绿"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论加息利空是否落地，科技股和光伏链走势分化",
+    "sentiment": "mixed",
+    "key_opinions": ["鹰派发言不算利空落地，美债近5%", "国产链差点被带崩，GJD买科创50稳定", "建议控制仓位用盈利部分操作"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 5,
+    "summary": "分析真视通等个股有量有换手后A杀的原因",
+    "sentiment": "negative",
+    "key_opinions": ["热点分散导致行情不好时无人接盘A杀", "题材炒作出货后没接盘就快速下跌", "监管出手压制炒作"],
+    "mentioned_stocks": ["真视通", "中京电子"]
+  },
+  {
+    "index": 6,
+    "summary": "盘前是否有踏空感，讨论量能与追涨风险",
+    "sentiment": "mixed",
+    "key_opinions": ["踏空感来源要从一手消息推敲验证", "量没到2.5万亿不急着追", "等到大资金进来了再追大概率吃面"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "讨论网红赚钱后转炒币推票的产业链现象",
+    "sentiment": "negative",
+    "key_opinions": ["虚拟币交易所大喇叭，不能信其推票", "网红转炒股卖课是真正的卖铲子赚钱", "跟风炒币迟早亏光"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "A股融资和减持年近2万亿，负和博弈市场",
+    "sentiment": "negative",
+    "key_opinions": ["融资市为科技服务，散户只是耗材", "涨了不卖是傻子，减持套现合理", "公司质量差，赌徒跟风送钱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "采访还在持有易中天组合的投资者心态",
+    "sentiment": "mixed",
+    "key_opinions": ["搏反弹期望回到前高一半", "深套太多跑不了不如等业绩", "雪球大V也买入400万说明还有信心"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "加息后黄金不跌反涨，布油不动，市场反应异常",
+    "sentiment": "mixed",
+    "key_opinions": ["加息预期已打满，关键看后续加几次", "黄金已提前跌过，利空落地反弹", "等CPI数据再定论"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "英伟达盘后跌5%因黄仁勋离职假消息引发量化踩踏",
+    "sentiment": "mixed",
+    "key_opinions": ["量化抓到假消息触发自动交易", "报告误读导致先砸后拉回", "AI自动交易放大了市场波动"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 12,
+    "summary": "外围带高开后A股能否撑住，场外资金是否进场",
+    "sentiment": "negative",
+    "key_opinions": ["昨天缩量，美股涨没实际利好", "弱势市场高开必砸概率大", "高开去追买红利板块更稳"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "观察美股思科持续上涨，基础设施更换周期受益",
+    "sentiment": "positive",
+    "key_opinions": ["互联网基础设施路由器有长更换周期", "类似做空英伟达的对冲效果", "互联网泡沫后思科曾是龙头"],
+    "mentioned_stocks": ["思科", "英伟达"]
+  },
+  {
+    "index": 14,
+    "summary": "美联储预计明年底再加息50基点，2028年开始降息",
+    "sentiment": "negative",
+    "key_opinions": ["加息上去就很难降息，被逼紧缩", "个别票委降息预测可能是表忠心", "沃什再次缺席季度预测"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "讨论统一股份等海峡概念股的炒作机会",
+    "sentiment": "mixed",
+    "key_opinions": ["转让价18.16元等批准后可能炒作", "海峡概念股集体异动有预期", "长期炒题材的票不好把握"],
+    "mentioned_stocks": ["统一股份", "平潭发展"]
+  },
+  {
+    "index": 16,
+    "summary": "黄金大幅拉升疑似诱多，加息前后的市场博弈",
+    "sentiment": "mixed",
+    "key_opinions": ["开奖前拉升一般多为诱多", "黄金逆势涨过于离谱需警惕", "盘中已开始跳水回落"],
+    "mentioned_stocks": ["紫金矿业"]
+  },
+  {
+    "index": 17,
+    "summary": "科创受GJD保护拉升，创业板被冷落",
+    "sentiment": "mixed",
+    "key_opinions": ["科创是亲儿子，跌了就买回来", "创业板无人管只能继续跌", "科创买够筹码了所以拉，等创板买够就止跌"],
+    "mentioned_stocks": ["科创50", "宁德时代", "588080"]
+  },
+  {
+    "index": 18,
+    "summary": "美联储决议加息两次，明年加息预期偏鹰",
+    "sentiment": "negative",
+    "key_opinions": ["加息2次不是好消息，3次投票也不少", "有人填降息2次明显异常", "17名票委认为要加息2次以上"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "反思涨价去库存政策导致消费主力被套和通缩",
+    "sentiment": "negative",
+    "key_opinions": ["涨价去库存套牢消费主力引发大通缩", "拉高出货逻辑适用于股市和楼市", "不出清债务反而让问题恶化"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "讨论今天高开后走势，量化资金的高开博弈",
+    "sentiment": "mixed",
+    "key_opinions": ["竞价清仓回避高开低走风险", "等FOMO资金入场后再清仓", "创业板高开超1%通常低走收盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "认为技术面已到位，期待加息落地后反弹",
+    "sentiment": "positive",
+    "key_opinions": ["某队大量买入ETF仓位不轻", "MACD即将上穿0轴，反弹一触即发", "加息25已交易完，关键是发言态度"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 22,
+    "summary": "珠海航展签订军贸大单，关注军工板块机会",
+    "sentiment": "positive",
+    "key_opinions": ["航展本质就是军售大卖场", "订单对板块有刺激效果", "可能收到问询函导致合同流产"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "美股盘中V型反转，利空落地后补涨预期",
+    "sentiment": "mixed",
+    "key_opinions": ["拉尾盘花小钱办大事", "怎么走比怎么开更重要", "可能计价明年最坏情况快速暴跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "华为链个股今日走势决定后续方向",
+    "sentiment": "mixed",
+    "key_opinions": ["美股盘后涨，今天可能高开高走", "短线炒作开始与美股共振"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "超短打板和抱团趋势的实盘交易模式分享",
+    "sentiment": "mixed",
+    "key_opinions": ["首板打板三分之一仓，控制仓位", "当前市场偏好大市值趋势票", "做错的票隔夜跌停直接割肉"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "预计美联储今晚多空双杀，CPI数据更重要",
+    "sentiment": "negative",
+    "key_opinions": ["先涨杀空头再跌杀多头", "英伟达生意本质是老黄的生意", "今晚CPI数据才是关键"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 27,
+    "summary": "CPI未落地前趋势不明朗，建议轻仓观望",
+    "sentiment": "negative",
+    "key_opinions": ["美债反应诡异随时可能反转", "加息周期内尽量别碰股票", "等完一个事件又等下一个"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "讨论紫金矿业明日走势，部分人看好抄底",
+    "sentiment": "mixed",
+    "key_opinions": ["20元以下愿意接盘", "有人大胆说要涨停反向看多"],
+    "mentioned_stocks": ["紫金矿业"]
+  },
+  {
+    "index": 29,
+    "summary": "讨论川普提名美联储主席的独立性问题",
+    "sentiment": "negative",
+    "key_opinions": ["美联储主席不听话反而有利于市场", "沃什缺乏实权，其他票委不鸟他", "越让鸽越不可能鸽，因果报应"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "50倍杠杆做空英伟达面临爆仓风险",
+    "sentiment": "negative",
+    "key_opinions": ["50倍杠杆等于把脑袋别裤腰带上", "美股科技全线拉升随时爆仓", "不如用期权替代高杠杆"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 31,
+    "summary": "美股加息利空落地后V型反弹，黄金同步反转",
+    "sentiment": "mixed",
+    "key_opinions": ["跌多了就有安全边际", "明年加息2-3次预期还没落地", "数据中心融资是更大的隐患"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "黄金逆势拉升，博弈CPI数据和加息落地",
+    "sentiment": "mixed",
+    "key_opinions": ["加息超预期反而涨得更欢", "赌CPI转负和原油价格下降", "纯博弈行情无基本面解释"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "黄金多空剧烈博弈，走势扑朔迷离",
+    "sentiment": "mixed",
+    "key_opinions": ["红绿反复最后冲3900", "完全看不懂当前走势"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "纳斯达克尾盘拉升，模仿A股手法",
+    "sentiment": "mixed",
+    "key_opinions": ["小钱办大事偷袭式拉升"],
+    "mentioned_stocks": ["纳斯达克"]
+  },
+  {
+    "index": 35,
+    "summary": "加息前清仓避险，风险收益不成比例",
+    "sentiment": "negative",
+    "key_opinions": ["加息不确定性太大不愿赌明天", "提前计价说法不可靠每次都骗人", "预期内加息25概率大，看后续次数"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "英伟达从新高回落，面临生死关头",
+    "sentiment": "negative",
+    "key_opinions": ["10月才新高如今急剧下滑", "不知道是绝杀还是彻底结束"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 37,
+    "summary": "凌晨美联储会议加息25基点加明年加息预期",
+    "sentiment": "negative",
+    "key_opinions": ["加息25明年还加两次不是好消息", "3次加息可能性加大", "半导体反而V型反弹"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "美联储正式宣布加息25基点至4%-4.25%",
+    "sentiment": "mixed",
+    "key_opinions": ["12比0全票通过加息", "核心PCE通胀预计2027年才到2.7%", "长期利率中位数3.4%"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "三项对华芯片出口管制法案纳入国防法案正式立法",
+    "sentiment": "negative",
+    "key_opinions": ["对华芯片管制从口头变为正式立法", "光刻机出口需提前14天报告", "有人觉得这是国产替代利好"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "假消息称美联储降息25基点，纯属恶搞",
+    "sentiment": "mixed",
+    "key_opinions": ["太假的消息大家当笑话看", "厕所消息不可信"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "美光大涨引发AI硬件反弹，巨额回购提振信心",
+    "sentiment": "positive",
+    "key_opinions": ["美光900亿美元回购注销提振股价", "A股公司高位回购激励不如真注销", "存储厂不扩产回报股东"],
+    "mentioned_stocks": ["美光", "SK海力士"]
+  },
+  {
+    "index": 42,
+    "summary": "FOMO情绪上升，讨论是否遵循高开祖训",
+    "sentiment": "mixed",
+    "key_opinions": ["预期内利空落地后有1-2天跑路窗口", "看日韩走势和GJD动向判断", "放鸽就拿死，放鹰就高点清仓"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "市场对加息反应平淡，涨幅不及预期",
+    "sentiment": "mixed",
+    "key_opinions": ["加50可能性小，市场预判小涨", "涨幅不大说明大家用高杠杆玩"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "神州数码逆势下跌，华为链后排个股被淘汰",
+    "sentiment": "negative",
+    "key_opinions": ["题材分歧只能进龙头后排全是坑", "有业绩有预期但拉高就被爆头", "最近涨势好的票一调头就A杀"],
+    "mentioned_stocks": ["神州数码", "华胜天成", "拓维信息", "常山北明"]
+  },
+  {
+    "index": 45,
+    "summary": "期待科技股明天起飞，黄金股老庄预判准确",
+    "sentiment": "positive",
+    "key_opinions": ["还是等加完息看发言再定", "降息25基点放鸽则大A冲6000", "黄金股老庄预判加息利好正确"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "用AI做短线复盘和行情预测的工具分享",
+    "sentiment": "mixed",
+    "key_opinions": ["自动抓取盘面数据生成复盘", "基于川哥公众号战法训练AI", "刚诞生还在记录阶段看个乐子"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "短线实盘记录，被暴揍至腰斩仍在坚持",
+    "sentiment": "negative",
+    "key_opinions": ["7月单月腰斩后继续交易", "满仓时危机往往不远了", "尽量只做模式内不开随手单"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 48,
+    "summary": "完美世界名字好但炒不起来，市值大业绩不差",
+    "sentiment": "negative",
+    "key_opinions": ["名字不沾赢学和玄学", "市值太大不够差不够妖", "已变成周期股炒不动"],
+    "mentioned_stocks": ["完美世界"]
+  },
+  {
+    "index": 49,
+    "summary": "中兴通讯业绩持续下滑，通信行业整体低迷",
+    "sentiment": "negative",
+    "key_opinions": ["运营商资本开支放缓导致业绩差", "PE个位数的科技股很罕见", "趋势终结者，涨了说明市场没东西可拉"],
+    "mentioned_stocks": ["中兴通讯", "大唐发电"]
+  },
+  {
+    "index": 50,
+    "summary": "批评A股公司用闲钱理财而非分红回购注销",
+    "sentiment": "negative",
+    "key_opinions": ["理财比分红回购注销更受公司偏爱", "高点定增后闲钱理财最可恶", "高位回购被骂是智商捉急"],
+    "mentioned_stocks": ["雅戈尔", "中际旭创"]
+  }
+]
+```
