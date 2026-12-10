@@ -1,0 +1,347 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "剩余10%仓位该买入什么标的，讨论创业板ETF、科创50、中证500等方向",
+    "sentiment": "positive",
+    "key_opinions": ["图稳可分散买创业板ETF和中证500", "科创50基本面好可等回落买", "588170无脑打入"],
+    "mentioned_stocks": ["创业板ETF", "588170（科创半导体ETF）", "中证500", "科创50"]
+  },
+  {
+    "index": 2,
+    "summary": "吐槽移远通信大盘共振也拉不起来，引发讨论是否该割肉",
+    "sentiment": "negative",
+    "key_opinions": ["移远通信表现差，跟随者不满", "割了就新高的反向指标", "骂人出现反而是上车信号"],
+    "mentioned_stocks": ["移远通信"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论今天大盘大涨后是否还敢追高买入",
+    "sentiment": "mixed",
+    "key_opinions": ["今天涨太多不敢追高", "急拉已两次抱摔风险大", "看普反大光位置是黄金坑"],
+    "mentioned_stocks": ["半导体", "ETF"]
+  },
+  {
+    "index": 4,
+    "summary": "提醒华为系股票准备离场，情绪已散风险加大",
+    "sentiment": "negative",
+    "key_opinions": ["大盘普涨华为系调整说明情绪散了", "算力不崩后排也要淘汰", "结账给时间走但位置接不好"],
+    "mentioned_stocks": ["四川长虹", "华为系股票"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论移远通信跟车亏损及sai佬买点问题，呼吁盈亏自负",
+    "sentiment": "mixed",
+    "key_opinions": ["炒股盈亏自负别像巨婴", "sai佬买点不好但长期持股", "跟车需能接受大幅回撤"],
+    "mentioned_stocks": ["移远通信", "中际旭创"]
+  },
+  {
+    "index": 6,
+    "summary": "认为588170科创半导体ETF是当前总龙头，多次大幅拉升",
+    "sentiment": "positive",
+    "key_opinions": ["588170三次超级大拉升超越光模块", "ETF已回到10月初高点", "国产替代主线下ETF难以被狙击"],
+    "mentioned_stocks": ["588170（科创半导体ETF）", "科创50"]
+  },
+  {
+    "index": 7,
+    "summary": "低点卖出天源迪科高点追入588170，操作失误亏损惨重",
+    "sentiment": "negative",
+    "key_opinions": ["低卖高追一来一回亏损爆炸", "13%追高半导体风险极大", "趋势股不能追高"],
+    "mentioned_stocks": ["天源迪科", "588170（科创半导体ETF）", "科创50", "创业板"]
+  },
+  {
+    "index": 8,
+    "summary": "昨日减仓银行买入588170今天大涨，分享操作心得",
+    "sentiment": "positive",
+    "key_opinions": ["588170表现强劲资金力保", "抱摔几率不大看好后续", "减仓盈利留底仓不动"],
+    "mentioned_stocks": ["588170（科创半导体ETF）", "移远通信", "完美世界", "银行"]
+  },
+  {
+    "index": 9,
+    "summary": "询问是否有今天买在最高点的网友，寻求安慰",
+    "sentiment": "negative",
+    "key_opinions": ["有人在常山最高峰买入", "花生回落时买入仍在亏损", "追高被套寻求安慰"],
+    "mentioned_stocks": ["常山北明", "花生（某股票昵称）"]
+  },
+  {
+    "index": 10,
+    "summary": "吐槽大盘暴拉不健康，质疑慢牛行情",
+    "sentiment": "negative",
+    "key_opinions": ["暴拉暴砸都不健康", "慢牛就是快熊", "半导体资金太急拉爆没人跟"],
+    "mentioned_stocks": ["上证指数", "科创50", "588170"]
+  },
+  {
+    "index": 11,
+    "summary": "分享今日买入被套的经历，讨论追高时机",
+    "sentiment": "negative",
+    "key_opinions": ["没量追高风险大", "跌时不买涨时追高被套", "看好就多拿不轻易止损"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "赤峰黄金盘中异动拉升，讨论背后原因",
+    "sentiment": "mixed",
+    "key_opinions": ["纽约金涨2%带动开盘", "黄金由央妈坐庄不看美国", "盘中异动可能是资金博弈"],
+    "mentioned_stocks": ["赤峰黄金", "黄金"]
+  },
+  {
+    "index": 13,
+    "summary": "有人追高被挂山顶，讨论牛市是否结束",
+    "sentiment": "negative",
+    "key_opinions": ["买在最高处被套", "要横盘消化套牢盘", "都在170埋伏只有追高者被套"],
+    "mentioned_stocks": ["588170（科创半导体ETF）"]
+  },
+  {
+    "index": 14,
+    "summary": "强调止盈落袋为安的重要性",
+    "sentiment": "positive",
+    "key_opinions": ["落袋为安很关键", "上周五进今早出落袋为安", "少听鬼故事"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "发图比喻当前行情是鱼钩，暗示诱多",
+    "sentiment": "negative",
+    "key_opinions": ["行情走势像鱼钩诱人上钩", "生动比喻暗示风险"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "猜测紫金明天可能跌停，引发抄底讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["有人认为跌停是抄底机会", "从7.4元开始逐步接盘", "无明确下跌理由"],
+    "mentioned_stocks": ["紫金矿业", "海螺水泥"]
+  },
+  {
+    "index": 17,
+    "summary": "讨论热门股卖出时机是否合适",
+    "sentiment": "mixed",
+    "key_opinions": ["被吓到卖出但有利润", "卖点不适合热门股", "卖出后找其他标的补上"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "连续无量拉升不敢追高，讨论诡异盘面",
+    "sentiment": "mixed",
+    "key_opinions": ["无量拉升与以往规律不同", "资金玩基金不是个股", "低吸建仓轻仓随时跑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "期待中午利好消息解释上午拉升，否则视为诱多",
+    "sentiment": "mixed",
+    "key_opinions": ["无利好就是诱多下午踩踏", "利好就是大家合力预期", "调侃台积电被收购"],
+    "mentioned_stocks": ["台积电"]
+  },
+  {
+    "index": 20,
+    "summary": "588170上影线警示风险，讨论是否会套人",
+    "sentiment": "negative",
+    "key_opinions": ["没量阳线味道不正", "暴力拉升后必调整", "追高者已亏损8%"],
+    "mentioned_stocks": ["588170（科创半导体ETF）", "北方华创"]
+  },
+  {
+    "index": 21,
+    "summary": "追回11月亏损，期待继续上涨回本",
+    "sentiment": "positive",
+    "key_opinions": ["继续涨10天可回本", "再来10天财富自由", "需做T不然今年没希望"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "大奇迹日拉升后没到涨停，追高者被套",
+    "sentiment": "negative",
+    "key_opinions": ["暴拉不涨停骗人追高", "晚信的人等着刷碗", "可能下午继续拉升也可能跳水"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "海狗大跌背景下讨论红利股的稳健策略",
+    "sentiment": "positive",
+    "key_opinions": ["红利股股息保底承受力强", "跌多会有人冲着股息抄底", "加息周期红利股稳稳上涨"],
+    "mentioned_stocks": ["海螺水泥（海狗）"]
+  },
+  {
+    "index": 24,
+    "summary": "分享超短打板和抱团趋势实盘交易策略",
+    "sentiment": "mixed",
+    "key_opinions": ["打板分仓严格控制仓位", "抱团趋势票成市场偏好", "连板难做转向趋势"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "批评跟车者亏损后骂人的行为",
+    "sentiment": "negative",
+    "key_opinions": ["跟车就是纯赌输了撒泼", "以前叫黑嘴现在叫发车", "骂人出现反而是买点"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "消费板块启动，讨论消费股机会",
+    "sentiment": "positive",
+    "key_opinions": ["消费人终于不用弯腰", "科技高开给别人提供血包", "农业也不错"],
+    "mentioned_stocks": ["合肥百货", "会稽山", "峨眉山"]
+  },
+  {
+    "index": 27,
+    "summary": "量能不足指数僵持不动，讨论筑底洗盘",
+    "sentiment": "negative",
+    "key_opinions": ["无量拉不起来砸不动僵住了", "筑底洗盘阶段需耐心", "一周拉红一天其余阴跌"],
+    "mentioned_stocks": ["电科"]
+  },
+  {
+    "index": 28,
+    "summary": "午盘收在3673.08点，关注能否站上3674",
+    "sentiment": "mixed",
+    "key_opinions": ["关注能否站上3674点", "可能下午直冲3700", "9月冲不上4000后下跌的前车之鉴"],
+    "mentioned_stocks": ["上证指数"]
+  },
+  {
+    "index": 29,
+    "summary": "FOMO追高被套，反思追涨杀跌",
+    "sentiment": "negative",
+    "key_opinions": ["底部不信涨了追被挂树上", "底部爆拉不该信涨多追", "下午或明天才该慌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "讨论加息利空落地与周四行情走势",
+    "sentiment": "mixed",
+    "key_opinions": ["外围好转A股应修复", "今晚CPI可能引爆周五低开", "黄金涨但赤峰不动"],
+    "mentioned_stocks": ["赤峰黄金", "黄金"]
+  },
+  {
+    "index": 31,
+    "summary": "盈利后准备离场，感谢主力",
+    "sentiment": "positive",
+    "key_opinions": ["赚钱就跑总是对的", "年关将至去消费", "已卖部分股平均涨20%"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "讨论本轮行情是否在促成新一轮抱团",
+    "sentiment": "mixed",
+    "key_opinions": ["赶人去科创半导体再拥挤爆摔", "要信早信先信卖后信", "抱团是A股永恒主题"],
+    "mentioned_stocks": ["中科飞测", "588170（科创半导体ETF）", "科创半导体"]
+  },
+  {
+    "index": 33,
+    "summary": "国家队今日获利，讨论跟随策略",
+    "sentiment": "positive",
+    "key_opinions": ["紧跟gjd步伐不动就空仓", "只是浮盈货没出多少"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "赚华为钱表达感谢，讨论消费品牌选择",
+    "sentiment": "positive",
+    "key_opinions": ["赚华为钱想换华为产品", "赚钱是赚钱生活是生活", "只卖不碰的态度"],
+    "mentioned_stocks": ["华为相关"]
+  },
+  {
+    "index": 35,
+    "summary": "讨论珀莱雅美妆股票的投资价值",
+    "sentiment": "mixed",
+    "key_opinions": ["跌多年利润率高可搏", "好东西不会跌这么多年", "花知晓财报也不佳"],
+    "mentioned_stocks": ["珀莱雅", "花知晓"]
+  },
+  {
+    "index": 36,
+    "summary": "5000家上涨但子龙拓维仍绿，华为链走弱",
+    "sentiment": "negative",
+    "key_opinions": ["华为链表现弱于大盘", "外资清仓跑路回归半导体主线", "子龙拉高出货"],
+    "mentioned_stocks": ["子龙（赵子龙/某股票）", "拓维信息", "588170（科创半导体ETF）"]
+  },
+  {
+    "index": 37,
+    "summary": "588170冲高+15%有人追高被套，走势不健康",
+    "sentiment": "negative",
+    "key_opinions": ["暴涨暴跌走势不健康", "+15追高风险大", "没2万亿量能很难涨停"],
+    "mentioned_stocks": ["588170（科创半导体ETF）"]
+  },
+  {
+    "index": 38,
+    "summary": "分享今日操作乐子图，主力操作骚",
+    "sentiment": "negative",
+    "key_opinions": ["自己成了乐子", "主力操作骚技不如人", "差点赚到结果亏了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "讨论今天科技板块是否会套人",
+    "sentiment": "negative",
+    "key_opinions": ["不套人就白拉了", "追高被套明天甩卖", "看170买中韩半导体最安全"],
+    "mentioned_stocks": ["588170（科创半导体ETF）", "中韩半导体", "创业板"]
+  },
+  {
+    "index": 40,
+    "summary": "机构群讨论消费资金来源及投资逻辑",
+    "sentiment": "mixed",
+    "key_opinions": ["消费票有4%股息可当红利买", "汪汪队后续要出货", "把美的减仓去买茅台"],
+    "mentioned_stocks": ["美的", "茅台"]
+  },
+  {
+    "index": 41,
+    "summary": "半导体ETF大涨太强，几乎无回调",
+    "sentiment": "positive",
+    "key_opinions": ["半导体很少回调太猛了", "加杠杆买170和50吃到肉", "拉直线几分钟砸5个点"],
+    "mentioned_stocks": ["588170（科创半导体ETF）", "科创50"]
+  },
+  {
+    "index": 42,
+    "summary": "大盘突破3674点，讨论是否该信行情",
+    "sentiment": "positive",
+    "key_opinions": ["旱地拔葱破3674反转了", "要信早信现在买不进", "银行马上翻红"],
+    "mentioned_stocks": ["上证指数", "588170（科创半导体ETF）", "银行"]
+  },
+  {
+    "index": 43,
+    "summary": "吐槽每天反弹诱多骗散户",
+    "sentiment": "negative",
+    "key_opinions": ["每天反弹诱多骗散户", "散户不是傻子不跟了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "国家队拉升但跟风者少，港股企稳迹象",
+    "sentiment": "mixed",
+    "key_opinions": ["急拉跟不上追入担惊受怕", "狗队筹码多拉得轻松", "港股跌不下去但反弹弱"],
+    "mentioned_stocks": ["港股", "半导体材料", "创业板"]
+  },
+  {
+    "index": 45,
+    "summary": "吐槽消费板块资金炒作无规律",
+    "sentiment": "negative",
+    "key_opinions": ["无基本面纯炒作涨停跌停交替", "消费需看出生人口拐点", "小市值量化为主大市值机构"],
+    "mentioned_stocks": ["南宁百货", "百洋股份", "西安饮食", "茅台", "伊利"]
+  },
+  {
+    "index": 46,
+    "summary": "588170接近涨停，讨论操作策略",
+    "sentiment": "positive",
+    "key_opinions": ["还要看国家队脸色", "买少卖飞太难受", "横8%就是上车机会"],
+    "mentioned_stocks": ["588170（科创半导体ETF）"]
+  },
+  {
+    "index": 47,
+    "summary": "大盘拉升后被抱摔，担心历史重演",
+    "sentiment": "negative",
+    "key_opinions": ["放量拉升后被抱摔", "抱摔几率不大别乱动", "右肩有利好不会弱于左肩"],
+    "mentioned_stocks": ["上证指数"]
+  },
+  {
+    "index": 48,
+    "summary": "明知风险仍追高买入，赌一把",
+    "sentiment": "negative",
+    "key_opinions": ["明知被砸仍追高", "倔强心理明知故犯"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 49,
+    "summary": "展示588170盘口织布机走势，分时波动剧烈",
+    "sentiment": "mixed",
+    "key_opinions": ["588170盘口如织布机", "电力股票也有类似走势", "以前银行股一分钱玩一个月"],
+    "mentioned_stocks": ["588170（科创半导体ETF）", "上海建工", "中国能建", "ST易购"]
+  }
+]
+```
