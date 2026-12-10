@@ -1,0 +1,526 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论588170科创半导体ETF是否为总龙头，多次大拉升跑赢其他科技板块，有人质疑是找接盘",
+    "sentiment": "positive",
+    "key_opinions": [
+      "170三次超级大拉升是本轮总龙头",
+      "ETF不怕狙击、跑赢光盒30点",
+      "有人怀疑天天吹票是串子找接盘"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "科创50"]
+  },
+  {
+    "index": 2,
+    "summary": "庆祝大A战胜下跌魔咒，利空落地看多，但有人庆幸没买半导体避免被套",
+    "sentiment": "positive",
+    "key_opinions": [
+      "利空落地，大A未来星辰大海",
+      "没买半导体的人今天开心"
+    ],
+    "mentioned_stocks": ["半导体"]
+  },
+  {
+    "index": 3,
+    "summary": "NGA一致看多必跌定律应验，588170放量墓碑线大跌，高位接盘被套",
+    "sentiment": "negative",
+    "key_opinions": [
+      "一致看多就是出货信号",
+      "放量墓碑线形态极差",
+      "新手信了喊单被套接盘"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "创业板"]
+  },
+  {
+    "index": 4,
+    "summary": "会稽山四连板，看好继续涨停",
+    "sentiment": "positive",
+    "key_opinions": ["看好会稽山明天继续涨停"],
+    "mentioned_stocks": ["会稽山"]
+  },
+  {
+    "index": 5,
+    "summary": "询问588170现在是否合适买入，多数回复认为墓碑线风险大，建议等低开",
+    "sentiment": "negative",
+    "key_opinions": [
+      "墓碑线形态不宜买入",
+      "明天大概率低开下杀可再接",
+      "相信国家队就进、不信就别进"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "九阳"]
+  },
+  {
+    "index": 6,
+    "summary": "调侃大A上午拉升后乏力，170拉板遭大单出货，被外资做多半导体收割",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "上午拉升虎头蛇尾只怒了一下",
+      "170拉板时有十几万手绿单出货",
+      "非半导体板块也被溅一身血"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "纳指", "机器人", "金融"]
+  },
+  {
+    "index": 7,
+    "summary": "讨论谁在高位出货，有人怪国家队有人怪机构，墓碑线破坏科创突破形态",
+    "sentiment": "negative",
+    "key_opinions": [
+      "高位追涨散户被收割",
+      "出货主体可能是机构险资而非狗队",
+      "墓碑线破坏科创头肩底形态"
+    ],
+    "mentioned_stocks": ["科创半导体", "科创50"]
+  },
+  {
+    "index": 8,
+    "summary": "提醒华为系涨后需结账离场，情绪已散，四川长虹等持股者担忧被套",
+    "sentiment": "negative",
+    "key_opinions": [
+      "华为系情绪已散准备结账",
+      "后排个股面临淘汰风险",
+      "算力若不崩华为链仍有支撑"
+    ],
+    "mentioned_stocks": ["四川长虹", "华为系", "峨眉山", "会稽山"]
+  },
+  {
+    "index": 9,
+    "summary": "吐槽588170日内从15点回落到3点，追高者被挂树上，有人看好年前解套",
+    "sentiment": "negative",
+    "key_opinions": [
+      "ETF日内回落12个点波动离谱",
+      "15个点追高是接盘",
+      "乐观者认为年前能解套新高"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF"]
+  },
+  {
+    "index": 10,
+    "summary": "追高588170再次被套，分析量化过早拉升导致冲高回落",
+    "sentiment": "negative",
+    "key_opinions": [
+      "第二个买点追高被挂山顶",
+      "量化学习历史K线过早猛拉",
+      "国家队本想平稳拉升被带节奏"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "科创50"]
+  },
+  {
+    "index": 11,
+    "summary": "讨论588170天量成交是否国家队出货，融资余额大增至30亿",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "天量成交约250亿一路砸盘",
+      "融资余额从10亿增至30亿以上",
+      "疑为国家队出货"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF"]
+  },
+  {
+    "index": 12,
+    "summary": "提醒别追科技和半导体，分歧大，有人配置对冲有人认为170已在收割",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "科技股追高风险大",
+      "普涨救了算力避免大面",
+      "有人认为170已在收割出货"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "算力", "光"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论588170长上影线是试盘还是见顶，有人看好反包有人认为需消化",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "上影线可能是试盘线",
+      "明天有望反包",
+      "20cm大影线需消化多日"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "华为"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论海皇补跌，有人等低位接盘有人不敢买，科技股转向观望",
+    "sentiment": "negative",
+    "key_opinions": [
+      "补跌才刚开始跌得不够",
+      "跌不敢买涨不舍卖心态差",
+      "科技不敢进转向低位股"
+    ],
+    "mentioned_stocks": ["海皇", "药明"]
+  },
+  {
+    "index": 15,
+    "summary": "赞赏某红利股教科书式慢牛走势，提到雅戈尔、江苏金租等红利股同样稳健",
+    "sentiment": "positive",
+    "key_opinions": [
+      "慢牛走势极具美感",
+      "红利股慢就是快",
+      "金租今日有上车点"
+    ],
+    "mentioned_stocks": ["雅戈尔", "江苏金租"]
+  },
+  {
+    "index": 16,
+    "summary": "反思拉升无人跟，散户追高做T破坏国家队护盘初衷，信心比黄金贵",
+    "sentiment": "negative",
+    "key_opinions": [
+      "散户追高做T毁了护盘效果",
+      "反复抱摔摧毁市场信心",
+      "有利润就跑无人长期持有"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "讨论放巨量仍跳水原因，认为机构在出货散户接不住抛压",
+    "sentiment": "negative",
+    "key_opinions": [
+      "放量是在卖不是买",
+      "机构出货散户承接不足成套牢",
+      "量化高抛低吸做T"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "期待尾盘拉升科创50救场，尾盘确实V型反弹但抛压仍大",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "科创尾盘V型回收显示硬气",
+      "抛压大不建议买入",
+      "收盘涨幅收窄进退两难"
+    ],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 19,
+    "summary": "担忧今日抱摔终结反弹，类似加息后死猫跳，半导体短期见顶",
+    "sentiment": "negative",
+    "key_opinions": [
+      "资金太急直接A杀终结反弹",
+      "半导体和大盘短期见顶",
+      "量化被拔网线只管一天"
+    ],
+    "mentioned_stocks": ["半导体", "创业板"]
+  },
+  {
+    "index": 20,
+    "summary": "为移远通信跟车亏损争议发声，强调盈亏自负，认可Sai佬长期持股风格",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "炒股盈亏自负别像巨婴",
+      "Sai佬买点不佳但是长期持有",
+      "跟车需能承受腰斩波动"
+    ],
+    "mentioned_stocks": ["移远通信", "中际"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论国家队买入科创50后是否出货，认为可能是做T而非清仓，中长期仍稳",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "可能是国家队卖点引发量化踩踏",
+      "国家队可期货对冲",
+      "做T为主而非连续出货"
+    ],
+    "mentioned_stocks": ["科创50", "创业板", "科创板"]
+  },
+  {
+    "index": 22,
+    "summary": "调侃久留美出来说话，担心588170收大上影线引爆论坛情绪",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "担心上影线引发情绪爆炸",
+      "量能不缩不宜看空",
+      "调侃久留美见顶信号"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF"]
+  },
+  {
+    "index": 23,
+    "summary": "晒亏损认输图，自嘲冲高接A杀被套，配图射击之星形态",
+    "sentiment": "negative",
+    "key_opinions": [
+      "追高接A杀认输投降",
+      "走势是射击之星见顶信号"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "实盘分享超短打板与抱团趋势模式，反思连板行情难做转向趋势大票",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "超短打板严格控仓守模式",
+      "连板行情难做投降抱团",
+      "市场偏好大市值趋势票"
+    ],
+    "mentioned_stocks": ["哈药"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论AI智能体引发的危机感，认为AI替代范围扩大，但普通人无力改变",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "智能体可自主执行任务影响现实",
+      "AI开始替代数学家等高端工作",
+      "普通人只能随波逐流"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "追问下午跳水原因，认为上午拉升是诱多出货，半导体套人",
+    "sentiment": "negative",
+    "key_opinions": [
+      "上午拉升是诱多结账",
+      "无利好冲20cm必跳水",
+      "纳指期货下跌A股硬拉是诱多"
+    ],
+    "mentioned_stocks": ["芯片半导体"]
+  },
+  {
+    "index": 27,
+    "summary": "用鱼钩图比喻拉升诱多，生动形象",
+    "sentiment": "negative",
+    "key_opinions": ["拉升是诱多的鱼钩"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "晒大涨行情图，有人戏称全是试盘线明天反包",
+    "sentiment": "positive",
+    "key_opinions": [
+      "大盘大涨好风光",
+      "戏称都是试盘线明天反包"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "讨论DDE散户数量指标有效性，认为数据可被量化操控，参考价值有限",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "下跌中散户数降疑似做T",
+      "大单拆小单伪造散户数据",
+      "所谓倒车接人实为倒车撞人"
+    ],
+    "mentioned_stocks": ["科创板"]
+  },
+  {
+    "index": 30,
+    "summary": "惊叹588170从15点回落到3点，担心收绿单日亏20点",
+    "sentiment": "negative",
+    "key_opinions": [
+      "日内暴涨暴跌幅度惊人",
+      "承接尚可应不会收绿",
+      "国家队出手可保红盘"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF"]
+  },
+  {
+    "index": 31,
+    "summary": "老手警告588系列半导体ETF冲高回落是大跌前兆，提醒长期资金可能离场",
+    "sentiment": "negative",
+    "key_opinions": [
+      "日内冲高回落预示后面大跌",
+      "反弹结束的信号",
+      "加息日后大跌接踵而来"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "半导体"]
+  },
+  {
+    "index": 32,
+    "summary": "对比588170今日上影线与历史股民纪念碑，警告追高风险",
+    "sentiment": "negative",
+    "key_opinions": [
+      "上影线形似历史纪念碑",
+      "暴力拉升后必有调整",
+      "10个点以上追高被套"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF", "北方华创"]
+  },
+  {
+    "index": 33,
+    "summary": "用里莲华形容170暴涨暴跌，有人趁机转向低波红利",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "170大起大落太刺激",
+      "条件单自动卖出转红利",
+      "风浪越大鱼越贵"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF"]
+  },
+  {
+    "index": 34,
+    "summary": "围观移远通信评论区跟车亏损争吵，认为盈亏自负不该怪博主",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "跟车亏损该自负盈亏",
+      "Sai佬被称冥灯买点精准高位",
+      "建议在30日线接货"
+    ],
+    "mentioned_stocks": ["移远通信"]
+  },
+  {
+    "index": 35,
+    "summary": "认为情绪上头追高不如买中韩半导体，换成铁盒已在山顶被套",
+    "sentiment": "negative",
+    "key_opinions": [
+      "追高铁盒已在山顶被套",
+      "不如买中韩半导体稳妥"
+    ],
+    "mentioned_stocks": ["中韩半导体", "588170科创半导体ETF"]
+  },
+  {
+    "index": 36,
+    "summary": "晒巨亏图称不想活了，今日多杀多惨烈追高者损失巨大",
+    "sentiment": "negative",
+    "key_opinions": [
+      "今天最惨烈的多杀多",
+      "追高被套损失惨重",
+      "每个人都要经历几次"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "调侃半导体走势如火箭回收，实为国家队出货收割散户",
+    "sentiment": "negative",
+    "key_opinions": [
+      "国家队今天出货大赚",
+      "拉升后暴跌如火箭回收"
+    ],
+    "mentioned_stocks": ["半导体"]
+  },
+  {
+    "index": 38,
+    "summary": "吐槽股价精准从成本线反弹，差点清仓被洗",
+    "sentiment": "mixed",
+    "key_opinions": ["股价精准触及成本线反弹洗盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "感叹科技股日内振幅剧烈，从15%跌到8%，疑为国家队诱多出货",
+    "sentiment": "negative",
+    "key_opinions": [
+      "科技股振幅像短线妖股",
+      "国家队低位诱多",
+      "横盘震荡让你卖出"
+    ],
+    "mentioned_stocks": ["科技股"]
+  },
+  {
+    "index": 40,
+    "summary": "从盘面看资金选择消费而非科技，定调扩大内需，年底惯例炒消费",
+    "sentiment": "positive",
+    "key_opinions": [
+      "资金流向消费而非科技",
+      "年底大A必炒消费惯例",
+      "消费股内多为吃息长线资金"
+    ],
+    "mentioned_stocks": ["伊利", "白酒", "地产"]
+  },
+  {
+    "index": 41,
+    "summary": "推荐长线赌统一股份，看好三年翻倍，也有人推荐厦门钨业",
+    "sentiment": "positive",
+    "key_opinions": [
+      "统一股份赌统一大局",
+      "厦门钨业蹭AI和降息机会"
+    ],
+    "mentioned_stocks": ["统一股份", "厦门钨业"]
+  },
+  {
+    "index": 42,
+    "summary": "庆幸国家队拉升救了华为链，否则大面，趁放量拉升减仓60%",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "国家队拉升救了华为链",
+      "放量拉升时趁机减仓"
+    ],
+    "mentioned_stocks": ["华为链"]
+  },
+  {
+    "index": 43,
+    "summary": "幽默描述从看多到被套的过程，中午想赚钱下午变亏损打工",
+    "sentiment": "negative",
+    "key_opinions": ["追高被套由赚钱变亏钱", "日内反转太离谱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "上午赞叹大A强势无惧外围，但有人预警是鱼钩下午会跌",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "上午大涨无惧外围利空",
+      "怀疑是鱼钩诱多",
+      "不要半场开香槟"
+    ],
+    "mentioned_stocks": ["白酒", "科创"]
+  },
+  {
+    "index": 45,
+    "summary": "疑惑科创指数被玩成妖股般暴涨暴跌，疑为量化共振和国家队画线",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "科创资金步调一致如有人指挥",
+      "量化共振重灾区",
+      "机构被限卖国家队画线"
+    ],
+    "mentioned_stocks": ["科创50", "科创板"]
+  },
+  {
+    "index": 46,
+    "summary": "自嘲买在最高点被套，问牛市是否结束，调侃又挂山顶",
+    "sentiment": "negative",
+    "key_opinions": [
+      "买在最高点被挂山顶",
+      "需横盘消化套牢盘",
+      "追涨停买入是典型错误"
+    ],
+    "mentioned_stocks": ["588170科创半导体ETF"]
+  },
+  {
+    "index": 47,
+    "summary": "总结散户在国家队主场科技股追涨杀跌必输，建议不玩或埋伏",
+    "sentiment": "negative",
+    "key_opinions": [
+      "国家队主场散户赢不了",
+      "散户无资金数据被主力玩",
+      "追涨杀跌两头挨打"
+    ],
+    "mentioned_stocks": ["科技股", "科创50", "医药"]
+  },
+  {
+    "index": 48,
+    "summary": "疑问暴扣科创688不给国家队面子，有人质疑出货方就是国家队",
+    "sentiment": "negative",
+    "key_opinions": [
+      "科创暴跌不给国家队面子",
+      "出货方可能就是国家队",
+      "机构公募量化也可能是元凶"
+    ],
+    "mentioned_stocks": ["688", "科创50", "伊利", "白酒"]
+  },
+  {
+    "index": 49,
+    "summary": "晒亏损图自我安慰，当今天没打开过app",
+    "sentiment": "negative",
+    "key_opinions": ["被套后自我安慰当没看盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "抱怨被主力诱多戏弄，拉升后回落白坐过山车",
+    "sentiment": "negative",
+    "key_opinions": [
+      "被主力诱多拉升后抛弃",
+      "588000回落涨幅全无"
+    ],
+    "mentioned_stocks": ["588000"]
+  }
+]
+```
