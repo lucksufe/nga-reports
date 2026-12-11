@@ -1,0 +1,326 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "楼主自荐推票能力，被质疑幸存者偏差，缺乏交割单佐证",
+    "sentiment": "mixed",
+    "key_opinions": ["只展示成功案例是幸存者偏差", "有交割单才能证明实力", "推票需看对错概率而非个例"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 2,
+    "summary": "美股暴跌后A股逆势拉升，股民情绪激动表爱国，被嘲跟风",
+    "sentiment": "mixed",
+    "key_opinions": ["史诗级反弹令人激动", "几日前态度完全相反", "大涨大跌引发情绪化"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "今天大盘跌幅较小被称为小奇迹日，感谢国家队护盘",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队护盘值得感谢", "美股跌我们微跌次日可能高开低走", "不跌就是幸运"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论中粮糖业个股情况，关注成本、基本面和代糖替代",
+    "sentiment": "mixed",
+    "key_opinions": ["关注持仓成本", "需看基本面估值", "有人偏好代糖概念"],
+    "mentioned_stocks": ["中粮糖业"]
+  },
+  {
+    "index": 5,
+    "summary": "创业板放量V型反转，认为有国家队托底，短线无风险",
+    "sentiment": "positive",
+    "key_opinions": ["放量反转约五六百亿", "国家队（阿姨）托底明显", "2300以下可抄底"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 6,
+    "summary": "中芯国际逆板块下跌引发讨论，原因众说纷纭",
+    "sentiment": "negative",
+    "key_opinions": ["补跌为主因，前期涨幅过大", "MATCH法案可能有影响", "超大市值股沦为控盘工具"],
+    "mentioned_stocks": ["中芯国际", "寒武纪"]
+  },
+  {
+    "index": 7,
+    "summary": "讨论A股资金预判美股走势博弈海外链，机构收割散户",
+    "sentiment": "negative",
+    "key_opinions": ["A股短线逆周期操作明显", "机构预判美股走势做差价", "FOMO韭菜容易被收割"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "资金在科创和创业板之间轮动，国家队操作风格看不懂",
+    "sentiment": "mixed",
+    "key_opinions": ["哪边散户少拉哪边", "板块轮动明显", "国家队对半分仓操作"],
+    "mentioned_stocks": ["创业板", "科创"]
+  },
+  {
+    "index": 9,
+    "summary": "大盘危急时刻大光类股票率先企稳，但持仓被嘲",
+    "sentiment": "mixed",
+    "key_opinions": ["大光率先止跌是勇敢者奖励", "选存储而非二光是失误", "持仓被质疑亏损严重"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "讨论红利股自选组合与ETF的优劣对比",
+    "sentiment": "mixed",
+    "key_opinions": ["资金量大可自组组合获取超额收益", "红利股有衰退风险需谨慎", "ETF省心但收益稳定"],
+    "mentioned_stocks": ["长江电力", "中国海控", "工商银行", "中国移动", "美的集团", "中国神华", "高股息ETF", "515450红利低波"]
+  },
+  {
+    "index": 11,
+    "summary": "询问五洲新春走势，机器人概念强且名字好听可关注",
+    "sentiment": "positive",
+    "key_opinions": ["机器人板块近期强势", "突破压力位后可考虑买入"],
+    "mentioned_stocks": ["五洲新春"]
+  },
+  {
+    "index": 12,
+    "summary": "大盘横盘震荡引发讨论，横久必跌还是蓄势待发",
+    "sentiment": "mixed",
+    "key_opinions": ["横久必跌是祖训", "午后可能变盘", "横盘或在等人上车"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "外围暴跌A股仅小跌，股民感恩护盘但有人质疑",
+    "sentiment": "positive",
+    "key_opinions": ["A股比预期坚挺很多", "国家队护盘令人安心", "提前跌过所以跌幅有限"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "首次买入588170ETF担心被套，0.8成本已算较低",
+    "sentiment": "mixed",
+    "key_opinions": ["0.8成本低于多数人", "当前位置性价比不高", "买点还不错"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 15,
+    "summary": "看好长虹美菱家电股，蹭消费+科技概念持续持有",
+    "sentiment": "positive",
+    "key_opinions": ["高开冲板回落承接良好", "消费+科技双概念加持", "看能否扛住洗盘"],
+    "mentioned_stocks": ["长虹美菱", "九阳"]
+  },
+  {
+    "index": 16,
+    "summary": "预判半导体和光模块深V翻红，有人质疑剧本太理想",
+    "sentiment": "mixed",
+    "key_opinions": ["下杀洗盘后借外盘反转拉红", "胆大才能吃肉", "深绿翻红看国家队力度"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "移远通信昨日追高者今日被套，众调侃与止损讨论",
+    "sentiment": "negative",
+    "key_opinions": ["昨天追高今日亏损严重", "应等低位再上车", "跌了是低价筹码机会"],
+    "mentioned_stocks": ["移远通信"]
+  },
+  {
+    "index": 18,
+    "summary": "半导体ETF溢价高达10%，因QDII额度限制导致炒作",
+    "sentiment": "mixed",
+    "key_opinions": ["QDII额度限制导致无法套利", "该ETF含韩国股票且T+0", "溢价10%还算低的"],
+    "mentioned_stocks": ["半导体ETF"]
+  },
+  {
+    "index": 19,
+    "summary": "Anthropic新模型曝光引发AI前景讨论，有人质疑炒作股价",
+    "sentiment": "mixed",
+    "key_opinions": ["AI能力或超人类十万年工作量", "有人觉得是吹股价", "AI或成新时代信仰"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "推荐完美世界作为DeepSeek概念股，但持股比例极低",
+    "sentiment": "mixed",
+    "key_opinions": ["完美世界间接持股DeepSeek但比例极低", "世纪华通持股更多", "游戏行业整体低迷"],
+    "mentioned_stocks": ["完美世界", "世纪华通", "DeepSeek"]
+  },
+  {
+    "index": 21,
+    "summary": "创业板几只权重股拉升被戏称四驱兄弟，看好反弹",
+    "sentiment": "positive",
+    "key_opinions": ["创业板权重拉升明显", "可能做W底", "有人借钱加仓"],
+    "mentioned_stocks": ["中际旭创", "宁德时代", "创业板"]
+  },
+  {
+    "index": 22,
+    "summary": "山煤国际逆势大跌成最美逆行者，煤炭股表现异常",
+    "sentiment": "negative",
+    "key_opinions": ["山煤逆势大跌最意外", "与大盘走势背离"],
+    "mentioned_stocks": ["山煤国际"]
+  },
+  {
+    "index": 23,
+    "summary": "拓荆科技明显强于北方华创和中微，讨论原因",
+    "sentiment": "mixed",
+    "key_opinions": ["机构抱团导致走势偏强", "强的容易补跌", "股价偏贵难以下手"],
+    "mentioned_stocks": ["拓荆科技", "北方华创", "中微公司"]
+  },
+  {
+    "index": 24,
+    "summary": "讨论光模块和PCB龙头归属，PCB无明确龙头",
+    "sentiment": "mixed",
+    "key_opinions": ["PCB龙头竞争激烈无定论", "沪电股份今年最稳", "深南电路适合操盘"],
+    "mentioned_stocks": ["沪电股份", "深南电路"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论熊大熊二超跌反弹风险，国产链跌不动的替代选择",
+    "sentiment": "negative",
+    "key_opinions": ["超跌反弹风险大建议谨慎", "成本800套牢严重", "创业板比熊大熊二安全"],
+    "mentioned_stocks": ["熊大", "熊二", "创业板ETF"]
+  },
+  {
+    "index": 26,
+    "summary": "西安饮食5天4板成消费新龙头，缩量一字板风险大",
+    "sentiment": "mixed",
+    "key_opinions": ["消费龙头引领资金方向", "缩量一字板后期风险高", "洋字辈华字辈退潮后新题材"],
+    "mentioned_stocks": ["西安饮食"]
+  },
+  {
+    "index": 27,
+    "summary": "海外链缩量横盘无事发生，量化受限导致无人买卖",
+    "sentiment": "mixed",
+    "key_opinions": ["超跌反弹而非真强势", "量化被限制导致缩量", "PCB缩量到无人问津"],
+    "mentioned_stocks": ["中际旭创"]
+  },
+  {
+    "index": 28,
+    "summary": "市场成交大幅缩量，量化受限和外围不确定压制量能",
+    "sentiment": "negative",
+    "key_opinions": ["量化未开导致缩量", "当前价位缺乏吸引力", "上下一个点横盘死气沉沉"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "熊大走势刚猛被赞大国风范，创业板表现更优",
+    "sentiment": "positive",
+    "key_opinions": ["熊大走势强劲", "创业板比熊大更好", "推土机式拉升后或回调"],
+    "mentioned_stocks": ["熊大", "创业板"]
+  },
+  {
+    "index": 30,
+    "summary": "讨论中国海油29.49能否入场，技术面和油价支撑分析",
+    "sentiment": "mixed",
+    "key_opinions": ["油价支撑提供安全边际", "月线周线死叉偏弱", "同价位其他标的收益更高"],
+    "mentioned_stocks": ["中国海油"]
+  },
+  {
+    "index": 31,
+    "summary": "达里奥评论科技大佬限制开源以压低硬件成本",
+    "sentiment": "negative",
+    "key_opinions": ["限制开源利好自身采购算力", "做空硬件的策略动机"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "买入航空股赌油价下跌，但加息周期油价历史上多上涨",
+    "sentiment": "mixed",
+    "key_opinions": ["航空股涨跌缓慢细水长流", "历史上加息周期油价多涨", "需注意止损控制风险"],
+    "mentioned_stocks": ["航空股", "海航"]
+  },
+  {
+    "index": 33,
+    "summary": "海外链反弹是赌美股修复，提前透支涨幅风险大",
+    "sentiment": "negative",
+    "key_opinions": ["涨四五个点提前透支预期", "美股反弹后周一可能高开低走", "英伟达跌回起涨点而A股涨很多"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 34,
+    "summary": "反向推荐瑞芯微，受美国新规影响先进制程芯片项目暂停",
+    "sentiment": "negative",
+    "key_opinions": ["台积电三星暂停中国客户先进制程", "新规要求核准设计商名单", "才跌3%说明影响有限"],
+    "mentioned_stocks": ["瑞芯微", "移远通信"]
+  },
+  {
+    "index": 35,
+    "summary": "提高百度港股权重，估值极低且新业务有成长潜力",
+    "sentiment": "positive",
+    "key_opinions": ["60港币净现金接近市值极度低估", "AI云或成新主营业务", "AI时代搜索护城河变弱是风险"],
+    "mentioned_stocks": ["百度", "腾讯", "阿里巴巴"]
+  },
+  {
+    "index": 36,
+    "summary": "预计尾盘指数调仓，盘面无太大看点",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘调仓可能导致波动", "全天横盘无交易机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "认为炒妖股胜率高于做科技股，决定清仓科技重仓妖股",
+    "sentiment": "mixed",
+    "key_opinions": ["两个月妖股赚钱科技亏钱", "妖股胜率高速度快", "科技和红利均无机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "赞美苏泊尔K线斜率优美，消费电器抱团上涨行情",
+    "sentiment": "positive",
+    "key_opinions": ["消费电器股有妖股潜力", "消费板块抱团上涨", "40以下是好价格"],
+    "mentioned_stocks": ["苏泊尔"]
+  },
+  {
+    "index": 39,
+    "summary": "误操作全仓买入华胜天成，从长虹割肉转战华为概念",
+    "sentiment": "negative",
+    "key_opinions": ["全仓买入是操作失误", "华为概念未走完", "满仓风险极大"],
+    "mentioned_stocks": ["华胜天成", "四川长虹"]
+  },
+  {
+    "index": 40,
+    "summary": "讨论马斯克预言某公司暴雷后持有现金抄底的策略",
+    "sentiment": "mixed",
+    "key_opinions": ["等待暴雷后抄底吃尸体", "万一真吃上了呢"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "中餐申遗刺激调味品概念，资金或从消费龙头扩散",
+    "sentiment": "positive",
+    "key_opinions": ["中餐申遗利好调味品和餐饮", "跨年龙或出自消费餐饮", "情绪板块有上游扩散效应"],
+    "mentioned_stocks": ["安记食品", "千禾味业", "莲花控股", "安井食品", "金龙鱼", "中粮糖业"]
+  },
+  {
+    "index": 42,
+    "summary": "A50期货翻红引发下午大奇迹日预期，有护盘资金介入",
+    "sentiment": "positive",
+    "key_opinions": ["A50翻红或有新利好", "护盘小分队在行动", "日韩市场毫无生气"],
+    "mentioned_stocks": ["A50"]
+  },
+  {
+    "index": 43,
+    "summary": "超短打板转抱团趋势实盘分享，市场偏好大市值趋势票",
+    "sentiment": "mixed",
+    "key_opinions": ["连板打法已不适应当前市场", "抱团趋势成主流", "超短胜率不如以前"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "期望东升西落行情下午拉升，但多数人认为是幻想",
+    "sentiment": "negative",
+    "key_opinions": ["信东升西落的人在高位站岗", "A股假装硬一会就倒", "国家队万亿买入后续或乏力"],
+    "mentioned_stocks": ["华胜天成"]
+  },
+  {
+    "index": 45,
+    "summary": "中芯国际从-6拉升翻红，创业板或补涨",
+    "sentiment": "positive",
+    "key_opinions": ["中芯V型反转提振信心", "创业板或跟涨", "小弟不相信大哥"],
+    "mentioned_stocks": ["中芯国际", "创业板"]
+  },
+  {
+    "index": 46,
+    "summary": "当前市场科技股亏损严重，做超短反而优于持有科技",
+    "sentiment": "negative",
+    "key_opinions": ["科技股没有大涨只有大跌", "超短监管反而宽松", "量化时代大票波动如小票"],
+    "mentioned_stocks": ["四川长虹"]
+  }
+]
+```
