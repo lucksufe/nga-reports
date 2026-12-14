@@ -1,0 +1,298 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "讨论港剧《大时代》中股灾、投机与人性，类比股市风险，感慨炒股如赌需及早离去。",
+    "sentiment": "mixed",
+    "key_opinions": ["股市投机本质是赌博，见好就收", "剧中股战缺乏技术含量纯靠运气", "要小心唯利是图之人避免利益交互"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论整车板块大涨原因，猜测国补或购置税延期，分析补贴政策对汽车消费的影响。",
+    "sentiment": "mixed",
+    "key_opinions": ["有资金抢跑疑似政策利好预期", "碳酸锂铜铝降价降低成本是实在利好", "补贴刺激销量有限别上头"],
+    "mentioned_stocks": ["比亚迪", "长城汽车", "华域汽车"]
+  },
+  {
+    "index": 3,
+    "summary": "超短打板实盘交易记录，分享打板和抱团趋势模式，讨论当前连板行情转趋势行情的困境。",
+    "sentiment": "mixed",
+    "key_opinions": ["坚守交易模式原则稳定复利", "现在市场偏好大市值趋势票", "连板行情不好做只能转型抱团"],
+    "mentioned_stocks": ["哈药股份"]
+  },
+  {
+    "index": 4,
+    "summary": "朋友周五低点清仓后周一又追高入场，讨论这种反向操作的痛苦与盘面混乱。",
+    "sentiment": "negative",
+    "key_opinions": ["周五低点清仓周一追高是典型反面操作", "盘面走势看不懂年内反复多次", "科创50再跌就破周五低点"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 5,
+    "summary": "30年期中国国债收益率再次跌破2%，引发市场对低利率环境的感叹。",
+    "sentiment": "negative",
+    "key_opinions": ["30年中债收益率跌破2%反映利率持续下行"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "讨论米哈游为何不上市，分析其不缺钱、上市价格难有好时机等因素。",
+    "sentiment": "mixed",
+    "key_opinions": ["不缺钱没必要上市融资", "上市第一天会被顶到高位套人", "游戏板块缺一个大龙头"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "讨论GPT6.3性能强劲远超DeepSeek，对比各家大模型能力差距与商业化难题。",
+    "sentiment": "positive",
+    "key_opinions": ["GPT6.3又快又强省事无需返工", "AI之间能力差距远大于预期", "营收增长仍是难题需要新付费用户"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "猪肉板块周末利空消息反而大涨，分析病猪扑杀产能出清利好正规猪企的逻辑。",
+    "sentiment": "positive",
+    "key_opinions": ["病猪扑杀利好正规上市公司", "低位鬼故事反而是大企业利好", "猪周期都是资金游戏最终兑现少"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "讨论国内用户如何使用GPT6.3，涉及梯子、订阅、充值等方式和额度限制。",
+    "sentiment": "mixed",
+    "key_opinions": ["需挂梯子使用GPT6.3", "Plus额度不够用是普遍痛点", "支付宝有GPT充值卡可买"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "赞叹有人梭哈峨眉山赚大钱，讨论妖股抱团行情与杀猪盘风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["抱团旅游消费板块表现强势", "杀猪盘多需看清风险", "熊市多妖股但风险极大"],
+    "mentioned_stocks": ["峨眉山A", "东信和平"]
+  },
+  {
+    "index": 11,
+    "summary": "讨论某标的持续下跌何时企稳，油价影响下大家等待低位买入机会。",
+    "sentiment": "negative",
+    "key_opinions": ["受油价下跌拖累持续走弱", "不少人等16元或13元接盘", "下跌反而是买入良机"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "讨论中石油合理买入价格，基于股利分配率和股息测算估值区间。",
+    "sentiment": "mixed",
+    "key_opinions": ["按50%股利分配率当前适合建观察仓", "保守按30%分配率等7.28元", "天然气业务增长提升估值"],
+    "mentioned_stocks": ["中国石油", "中国海油"]
+  },
+  {
+    "index": 13,
+    "summary": "吐槽韩国股市开盘下跌影响A股，调侃量化做空与两地市场联动。",
+    "sentiment": "negative",
+    "key_opinions": ["韩国股市开盘跳水连累A股", "国内量化疑似做空中国股市", "人家T+0可做空比A股灵活"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "大盘3674点反复受阻横盘震荡，走势磨叽无聊，讨论国家队托底与压力位。",
+    "sentiment": "negative",
+    "key_opinions": ["3674压力位反复突破失败", "国家队托底不拉高结构僵持", "横盘不如跌下去更有机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "周末情绪高涨但周一开盘冲高回落，调侃没有追高被套的倒霉蛋。",
+    "sentiment": "mixed",
+    "key_opinions": ["周末FOMO情绪未兑现", "倒车接人是好事可补仓", "最多亏1-2个点不至于太惨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "消费旅游板块强势崛起，年前资金求稳弃科技投消费，连板龙头频现。",
+    "sentiment": "positive",
+    "key_opinions": ["消费旅游替代科技成主线", "年前求稳资金偏好消费", "峨眉山走势不错给了上车机会"],
+    "mentioned_stocks": ["峨眉山A"]
+  },
+  {
+    "index": 17,
+    "summary": "讨论今年厄尔尼诺是冷冬还是暖冬及其对煤价持仓的影响。",
+    "sentiment": "mixed",
+    "key_opinions": ["整体暖冬但中间反复寒潮", "极端天气更频繁波动加大", "北方降雨线北移极端暴雨增多"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "周末情绪以为周一会有924行情但结果平淡，质疑莫名其妙的乐观情绪。",
+    "sentiment": "negative",
+    "key_opinions": ["周末利好消息不明确情绪盲目", "串子和水军制造虚假乐观", "大A每次情绪高潮后都回落"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "猜测中午盘面可能出现尾盘拉升钩子，实则走势疲软向下。",
+    "sentiment": "negative",
+    "key_opinions": ["无依据猜测盘面钩子不靠谱", "恒科有小钩但向下反而更差", "芯片套牢盘短期不会释放"],
+    "mentioned_stocks": ["恒生科技指数"]
+  },
+  {
+    "index": 20,
+    "summary": "大盘缩量横盘上攻乏力无主线，严重不及预期，市场参与意愿低。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量横盘严重不及预期", "上攻乏力量能不济没有主线", "题材缺乏强度不知如何参与"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "楼主下订比亚迪车带动股价大涨，调侃买车行为成为买入信号。",
+    "sentiment": "positive",
+    "key_opinions": ["下单比亚迪车巧合伴随股价大涨", "海狮08EV性价比高", "主力净流入6亿涨幅超6%"],
+    "mentioned_stocks": ["比亚迪"]
+  },
+  {
+    "index": 22,
+    "summary": "红太阳尾盘直线拉升引发担忧，持仓从盈利转亏担心下午大跳水。",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘拉升疑似预示下午跳水", "持仓从+2%跌至-2%难以接受"],
+    "mentioned_stocks": ["红太阳"]
+  },
+  {
+    "index": 23,
+    "summary": "大盘再度缩量引发担忧，科技股疑似出货，机器人板块跳水拖累市场。",
+    "sentiment": "negative",
+    "key_opinions": ["量能持续下降趋势不妙", "科技疑似出货机器人跳水", "横盘选择方向时总向下"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "超短线实盘挑战一年100倍，记录交易计划与操作，强调纪律和管住手。",
+    "sentiment": "mixed",
+    "key_opinions": ["超短交易需严格按计划执行", "随手单是最大敌人需管住手", "选股没问题主要是买卖纪律"],
+    "mentioned_stocks": ["恒宝股份", "神州信息", "航天发展", "欧菲光", "岩山科技"]
+  },
+  {
+    "index": 25,
+    "summary": "华虹半导体大跌入土，与中芯国际对比讨论补跌空间和机构调仓行为。",
+    "sentiment": "negative",
+    "key_opinions": ["华虹大幅补跌远超中芯表现", "相比中芯华虹还有补跌空间", "机构年末调仓导致个股异动"],
+    "mentioned_stocks": ["华虹半导体", "中芯国际"]
+  },
+  {
+    "index": 26,
+    "summary": "周五低点清仓后周一走势纠结心态抑郁，讨论踏空与市场不确定性。",
+    "sentiment": "negative",
+    "key_opinions": ["清仓后市场反弹导致踏空焦虑", "非牛市何时离场都是对的", "大A永远有上车机会不必追高"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "半导体持续走弱，光模块表现分化，讨论板块轮动和投资选择。",
+    "sentiment": "negative",
+    "key_opinions": ["半导体补跌不够还不会涨", "人太多拉不动半导体反弹", "光模块同样弱势难独立走强"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "汽车板块开盘大涨原因分析，涉及智驾、指数纳入、油价下跌等多重因素。",
+    "sentiment": "positive",
+    "key_opinions": ["智驾和机器人概念带动汽车", "指数纳入引发基金建仓", "油价下跌利好卖车"],
+    "mentioned_stocks": ["比亚迪", "长城汽车", "华域汽车"]
+  },
+  {
+    "index": 29,
+    "summary": "不敢买龙头九阳买入其他羊股，讨论龙头与跟风股的收益差距。",
+    "sentiment": "mixed",
+    "key_opinions": ["买龙头比买杂毛股好得多", "龙头涨杂毛微涨龙头跌杂毛跌停", "买入者多为博弈不续杯卖出"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 30,
+    "summary": "常山北明走势妖异资金反复折腾，讨论龙头股不A杀的规律。",
+    "sentiment": "mixed",
+    "key_opinions": ["龙头股最后死不会A杀", "资金仍在常山北明中折腾", "买龙头亏的比买杂毛少"],
+    "mentioned_stocks": ["常山北明"]
+  },
+  {
+    "index": 31,
+    "summary": "GPT-6.3发布引发热议，讨论模型迭代速度、AGI可能性及实用性。",
+    "sentiment": "mixed",
+    "key_opinions": ["6.3进步快但6.2是仓促赶工版", "明年AGI诞生概率存疑", "对普通人日常用处不大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "讨论国盛证券等券商银证转账限制和倒闭风险，比较各家券商服务差异。",
+    "sentiment": "negative",
+    "key_opinions": ["非交易时间银证转账受限是常态", "券商倒闭会有合并兜底", "平安证券7*24转账是特例"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "端侧芯片标的走势颠簸，讨论移远通信、瑞芯微等投资标的的选择逻辑。",
+    "sentiment": "mixed",
+    "key_opinions": ["看好端侧不是做短线要长期持有", "移远估值低业绩好是行业龙头", "瑞芯微能力值得深入了解配置"],
+    "mentioned_stocks": ["移远通信", "瑞芯微", "乐鑫科技"]
+  },
+  {
+    "index": 34,
+    "summary": "发现券商佣金每次5元手续费过高，讨论能否协商或更换券商。",
+    "sentiment": "negative",
+    "key_opinions": ["股票交易5元起收是行业规定", "现在万一免五很难开户", "多思考少交易降低手续费成本"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "大盘走势拧巴做T频繁，银行释放情绪科技释放资金但轮动混乱。",
+    "sentiment": "negative",
+    "key_opinions": ["今年行情有限3650点过年", "银行跌科技不涨资金分散", "科技暴跌薅羊毛涨了就跑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "讨论国产算力芯片中燧原、寒武纪等成长性对比，分析业绩兑现和估值。",
+    "sentiment": "mixed",
+    "key_opinions": ["燧原预付存货高明年业绩兑现好", "寒武纪获中芯第二大份额", "用预付存货看成长性方法存疑"],
+    "mentioned_stocks": ["寒武纪", "燧原科技", "沐曦"]
+  },
+  {
+    "index": 37,
+    "summary": "银行板块周线两连阴进入下跌趋势，讨论是否可以满仓科技板块。",
+    "sentiment": "mixed",
+    "key_opinions": ["银行暴跌利好科技跷跷板效应", "降息利空银行息差承压", "银行拉回来不一定是买入机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "讨论国产算力对光模块PCB需求是否更大，分析海外链与国产链利润差异。",
+    "sentiment": "mixed",
+    "key_opinions": ["国产链利润低毛利率撑不起高股价", "国内做生意毛利率太低难盈利", "国产链是情绪流按计算器就出货"],
+    "mentioned_stocks": ["中芯国际", "华虹半导体"]
+  },
+  {
+    "index": 39,
+    "summary": "看盘无聊靠论坛情绪帖取乐，无实质股市讨论内容。",
+    "sentiment": "mixed",
+    "key_opinions": ["盘面无聊靠论坛帖子消遣"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "电力板块突然大涨，讨论厄尔尼诺天气和底部反弹逻辑，调侃卖飞遗憾。",
+    "sentiment": "positive",
+    "key_opinions": ["电力在底部盘整半年该涨一波", "厄尔尼诺天气因素利好电力", "卖飞后板块大涨十分痛苦"],
+    "mentioned_stocks": ["大唐发电", "华电辽能"]
+  },
+  {
+    "index": 41,
+    "summary": "西安饮食连续涨停妖股行情，吃独食不让散户上车，接近异动线。",
+    "sentiment": "mixed",
+    "key_opinions": ["连续涨停吃独食散户难参与", "接近异动线可能面临监管", "启动前洗盘追涨机会稍纵即逝"],
+    "mentioned_stocks": ["西安饮食"]
+  },
+  {
+    "index": 42,
+    "summary": "广发高股息ETF今年收益15%，讨论红利策略的有效性和局限性。",
+    "sentiment": "positive",
+    "key_opinions": ["高股息ETF今年收益超15%表现强势", "策略硬吃股息简单有效需分散", "成立时间短牛市中参考价值有限"],
+    "mentioned_stocks": ["广发高股息ETF", "红利低波50"]
+  }
+]
+```
