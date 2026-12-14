@@ -1,0 +1,312 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "消费旅游板块持续强势，资金从科技流向消费旅游，年前求稳情绪浓厚，个股连板行情火热。",
+    "sentiment": "positive",
+    "key_opinions": ["年前求稳资金涌入消费旅游", "科技被套资金割肉换仓消费", "消费板块性价比高且临近春节"],
+    "mentioned_stocks": ["肉夹馍", "桂林", "峨眉山"]
+  },
+  {
+    "index": 2,
+    "summary": "讨论米哈游为何不上市，认为其不缺资金无需融资，上市恐被炒高后套人，游戏板块缺龙头。",
+    "sentiment": "mixed",
+    "key_opinions": ["不缺钱无需上市融资", "上市后可能被机构炒高后阴跌", "游戏板块急需大龙头公司"],
+    "mentioned_stocks": ["米哈游"]
+  },
+  {
+    "index": 3,
+    "summary": "港股通整车ETF大涨引发猜测，疑有未公开消息或智驾利好推动汽车板块异动。",
+    "sentiment": "positive",
+    "key_opinions": ["港股整车ETF大涨非普通反弹", "疑似智驾相关消息刺激"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "移远通信启动上涨，散户加仓浮盈，但有人担忧公开喊单会被反向收割。",
+    "sentiment": "mixed",
+    "key_opinions": ["抄底成功开始浮盈加仓", "公开喊单担心被主力反杀", "论坛奶票风气令人担忧"],
+    "mentioned_stocks": ["移远通信"]
+  },
+  {
+    "index": 5,
+    "summary": "对比Anthropic亏损与阿里外卖亏损，引发AI与消费行业价值之争，讨论科技股估值逻辑。",
+    "sentiment": "mixed",
+    "key_opinions": ["Anthropic实际经营亏损约129亿美元", "AI行业估值靠公允价值重估虚高", "外卖刚需vs AI未来星辰大海之争"],
+    "mentioned_stocks": ["Anthropic", "阿里"]
+  },
+  {
+    "index": 6,
+    "summary": "科创50出现巨量成交，疑似国家队入场护盘，空头弹药不足，市场有见底迹象。",
+    "sentiment": "positive",
+    "key_opinions": ["国家队大举买入维稳市场", "空头弹药耗尽见底信号", "担心国家队反手砸盘形成死亡螺旋"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 7,
+    "summary": "市场月内跌下去就被拉回，国家队持续托底，但缺乏向上动力，等待外围利空出尽。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队持续买买买托底", "不追高就比较抗跌", "等待英伟达杀跌结束再做多"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 8,
+    "summary": "讨论GPT6.3使用方式，涉及梯子、代充、订阅等渠道，反映国内用户使用门槛问题。",
+    "sentiment": "mixed",
+    "key_opinions": ["国内使用需挂梯子或代充", "Plus会员额度不够用", "支付宝有卖GPT充值卡"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "散户抱怨市场赚钱困难，九月以来亏损20%，讨论不同投资策略的难易程度。",
+    "sentiment": "negative",
+    "key_opinions": ["九月至今亏损20%行情极难", "建议买红利长持年化5-10%", "科技股高风险不碰为宜"],
+    "mentioned_stocks": ["冰山冷热", "九阳"]
+  },
+  {
+    "index": 10,
+    "summary": "火电板块金针探底确认支撑，煤价下跌+长协上涨利好明年业绩，困境反转逻辑增强。",
+    "sentiment": "positive",
+    "key_opinions": ["华能华电双针回踩确认支撑", "煤价下跌长协涨利好火电业绩", "地方电价上涨推动估值修复"],
+    "mentioned_stocks": ["华能国际", "华电国际", "陕西能源", "廊坊"]
+  },
+  {
+    "index": 11,
+    "summary": "发现券商佣金5元起步过高，讨论能否协商或换券商，反映行业费率问题。",
+    "sentiment": "negative",
+    "key_opinions": ["5元最低佣金对小散不友好", "现在很难开到万一免五", "建议多思考少交易降低成本"],
+    "mentioned_stocks": ["中信建投"]
+  },
+  {
+    "index": 12,
+    "summary": "恒生科技指数止跌企稳，资金小幅加仓，但此前反弹后又创新低的历史让人谨慎。",
+    "sentiment": "mixed",
+    "key_opinions": ["恒科止跌准备冲锋", "上次反弹后又砸到新低", "恒科适合中长线持有"],
+    "mentioned_stocks": ["恒生科技", "B站", "质谱"]
+  },
+  {
+    "index": 13,
+    "summary": "短线打板选手总结超短与抱团趋势打法，反思连板行情衰落，市场偏好大市值趋势票。",
+    "sentiment": "mixed",
+    "key_opinions": ["超短打板难度加大胜率下降", "市场偏好大市值趋势票", "连板虽爽但如今没招"],
+    "mentioned_stocks": ["哈药"]
+  },
+  {
+    "index": 14,
+    "summary": "4.6元大幅减仓大唐发电后股价上涨，割肉换仓创业板也失败，感叹反人性操作。",
+    "sentiment": "negative",
+    "key_opinions": ["4.6减仓后大唐股价上涨踏空", "调仓创业板反而被套", "股市确实反人性"],
+    "mentioned_stocks": ["大唐发电", "辽能", "创业板"]
+  },
+  {
+    "index": 15,
+    "summary": "讨论国盛证券等券商非交易时间无法银证转账的问题，担忧券商资金安全性。",
+    "sentiment": "negative",
+    "key_opinions": ["非交易时间无法银证转账", "大部分券商都不支持7*24", "券商倒闭有银行兜底合并"],
+    "mentioned_stocks": ["国盛证券", "平安", "国信", "招商证券"]
+  },
+  {
+    "index": 16,
+    "summary": "整车板块大涨引发国补延期或购置税优惠猜测，资金抢跑布局汽车政策预期。",
+    "sentiment": "positive",
+    "key_opinions": ["有资金抢跑赌汽车补贴延期", "碳酸锂铜铝降价降低汽车成本", "汽车是消费中急需扶持的领域"],
+    "mentioned_stocks": ["碳酸锂"]
+  },
+  {
+    "index": 17,
+    "summary": "担忧下午2点半大盘跳水，市场缩量情绪低迷，消费银行相对抗跌。",
+    "sentiment": "negative",
+    "key_opinions": ["大盘缩量疑似要跳水", "消费银行板块相对抗跌", "建议年底清仓休息"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "国晟科技被ST，散户高位接盘惨遭收割，警示远离亏损股风险。",
+    "sentiment": "negative",
+    "key_opinions": ["国晟科技ST一地鸡毛", "高位接盘4元涨到30元后归零", "远离亏损股会不幸"],
+    "mentioned_stocks": ["国晟科技"]
+  },
+  {
+    "index": 19,
+    "summary": "感叹AI技术进步但算力股票已腰斩三折，科技发展与股市表现严重脱节。",
+    "sentiment": "negative",
+    "key_opinions": ["AI利好不等于股票上涨", "算力票三折继续阴跌", "周末AI利好周一必跌"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 20,
+    "summary": "GPT6.3性能大幅领先国内大模型，但大模型公司盈利困难，付费用户增长乏力。",
+    "sentiment": "mixed",
+    "key_opinions": ["GPT6.3与国内模型差距明显", "大模型公司营收难增长", "免费模型已满足基础需求"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "调侃散户年度炒股口头禅，\"明天很关键\"217次，\"回本就销户\"143次，自我讽刺投资习惯。",
+    "sentiment": "negative",
+    "key_opinions": ["明天很关键出现217次", "回本就销户兑现率0%", "散户典型心理画像"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "创业板冲高跳水概率极高，科技权重拖累大盘，市场对创业板信心不足。",
+    "sentiment": "negative",
+    "key_opinions": ["创业板涨1%后跳水概率90%+", "科技板块拖累大盘表现", "创业板权重股不争气"],
+    "mentioned_stocks": ["创业板", "东方财富"]
+  },
+  {
+    "index": 23,
+    "summary": "华夏创业板成长ETF疑似调仓换股，宁德时代权重下降引发投资者不满和老鼠仓质疑。",
+    "sentiment": "negative",
+    "key_opinions": ["宁德时代权重从高降为20%", "质疑基金公司老鼠仓操作", "指数ETF不应主动调仓"],
+    "mentioned_stocks": ["华夏创业板成长ETF", "宁德时代", "长川科技", "三环集团", "易方达"]
+  },
+  {
+    "index": 24,
+    "summary": "雅戈尔逆势上涨打脸技术指标，讨论高股息红利股趋势稳定性及复联联名刺激。",
+    "sentiment": "positive",
+    "key_opinions": ["雅戈尔打脸技术分析走势强劲", "服装纺织高分红被重新定价", "红利股走势稳健适合长持"],
+    "mentioned_stocks": ["雅戈尔", "赤峰黄金", "比音勒芬", "苏泊尔", "伊利", "海澜之家", "青岛啤酒"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论储能电池板块前景，分时电价改革利好储能但产能过剩隐忧并存。",
+    "sentiment": "mixed",
+    "key_opinions": ["分时电价峰谷价差拉大利好储能", "储能电芯扩产过度产能过剩", "业绩最强但股价已腰斩预判"],
+    "mentioned_stocks": ["宁德时代", "中信证券"]
+  },
+  {
+    "index": 26,
+    "summary": "整车板块资金异动，长城比亚迪等个股启动，但已有资金提前布局追高需谨慎。",
+    "sentiment": "mixed",
+    "key_opinions": ["长城比亚迪出现异动", "上周已有资金提前布局", "明牌追高风险大"],
+    "mentioned_stocks": ["长城汽车", "比亚迪"]
+  },
+  {
+    "index": 27,
+    "summary": "调侃韩国股民抱怨A股影响，A股开盘韩国市场跳水，内资量化做空引发不满。",
+    "sentiment": "negative",
+    "key_opinions": ["A股开盘韩国股市跳水", "韩国可T0做空规避风险", "量化做空A股令人不满"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "上海半导体行业负面新闻引发关注，但消息已消化多日，对板块影响有限。",
+    "sentiment": "negative",
+    "key_opinions": ["上海半导体存在风险需避雷", "消息早已被市场消化", "抓人不影响产业基本面"],
+    "mentioned_stocks": ["中芯国际"]
+  },
+  {
+    "index": 29,
+    "summary": "周末利好但半导体不涨反跳水，市场缩量拉银行红利，利好难以兑现引发困惑。",
+    "sentiment": "negative",
+    "key_opinions": ["周末利好未兑现反而跳水", "缩量拉银行纯属垃圾时间", "利好预期与实际走势背离"],
+    "mentioned_stocks": ["半导体"]
+  },
+  {
+    "index": 30,
+    "summary": "银行板块周线两连大阴进入下跌趋势，有人认为可以满仓科技，也有人建议逢低补仓银行。",
+    "sentiment": "mixed",
+    "key_opinions": ["银行周线两连阴进入下跌", "降息利空银行息差收窄", "有人主张转仓科技板块"],
+    "mentioned_stocks": ["银行", "科创50"]
+  },
+  {
+    "index": 31,
+    "summary": "170个股长上影线后持续阴跌难解套，庄股波动大散户难判断走势。",
+    "sentiment": "negative",
+    "key_opinions": ["170长上影线短期无解套希望", "一个月两次20cm波动剧烈", "纯庄股天意难测"],
+    "mentioned_stocks": ["170"]
+  },
+  {
+    "index": 32,
+    "summary": "工业富联跌至股息率与农业银行持平，质疑科技股分红可持续性不如银行稳健。",
+    "sentiment": "mixed",
+    "key_opinions": ["富联股息率追平农业银行", "银行能分红三十年科技股难说", "富联三十年后可能退市"],
+    "mentioned_stocks": ["工业富联", "农业银行"]
+  },
+  {
+    "index": 33,
+    "summary": "30年期国债收益率跌破2%，反映市场对长期经济增长和利率下行的预期。",
+    "sentiment": "negative",
+    "key_opinions": ["30年中债收益率跌破2%", "长期利率下行趋势明显"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "ST人福利好密集公告，招商局增持摘帽定增推进，走势稳健受到关注。",
+    "sentiment": "positive",
+    "key_opinions": ["招商局增持摘帽定增推进", "走势稳波动小适合躺平", "有壁垒基本面较硬"],
+    "mentioned_stocks": ["ST人福", "江苏金租", "伊利", "牧原"]
+  },
+  {
+    "index": 35,
+    "summary": "江苏金租持续稳健上涨，融资租赁业务绑定算力机房新增长点，走势令人满意。",
+    "sentiment": "positive",
+    "key_opinions": ["江苏金租走势极稳不做T了", "融资租赁绑定算力机房增长", "业务纯净是其核心优势"],
+    "mentioned_stocks": ["江苏金租", "苏泊尔", "越秀资本"]
+  },
+  {
+    "index": 36,
+    "summary": "华为链龙头跌停仍追入换手龙被套，反思退潮期不应追高，龙头跌停全链应回避。",
+    "sentiment": "negative",
+    "key_opinions": ["华为链龙头跌停应全链回避", "退潮期猛干等于接盘", "看A做B追跌停股错误"],
+    "mentioned_stocks": ["拓维信息", "华胜天成", "四川长虹"]
+  },
+  {
+    "index": 37,
+    "summary": "用GPT6.3 Astra Ultra一句话prompt自动选股，展示AI选股能力的娱乐性尝试。",
+    "sentiment": "mixed",
+    "key_opinions": ["AI一句话prompt自动选股", "Astra Ultra跑10分钟出结果"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "GPT6.3发布性能震撼引发AGI讨论，但部分用户认为进步被夸大，实用价值有限。",
+    "sentiment": "mixed",
+    "key_opinions": ["6.3发布速度快但进步被夸大", "6.2仓促发布本质是炼炸了", "AGI尚无理论基础属炒作"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "猪肉板块周末利空反而上涨，病猪扑杀利好正规猪企产能出清，猪周期逻辑被强化。",
+    "sentiment": "positive",
+    "key_opinions": ["病猪出清利好正规猪企", "产能出清推动猪价回暖", "低位利空反而利于大企业"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "市场低开疑似在还周五的债，跌幅不足补跌，盘面磨人情绪低迷。",
+    "sentiment": "negative",
+    "key_opinions": ["周五跌少今天补跌", "市场走势磨磨唧唧"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "朋友周五最低点清仓今天高位追入被套，科创50走势弱势，盘面难以判断。",
+    "sentiment": "negative",
+    "key_opinions": ["最低点清仓最高点追入", "科创50随时破前低", "看不懂今天为何要冲"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 42,
+    "summary": "广发高股息ETF今年收益15%表现优异，策略大分散硬吃股息，但成立时间短参考有限。",
+    "sentiment": "positive",
+    "key_opinions": ["广发高股息ETF今年15%收益", "红利策略需大分散降低风险", "成立时间短牛牛市参考有限"],
+    "mentioned_stocks": ["广发高股息ETF", "红利低波50"]
+  },
+  {
+    "index": 43,
+    "summary": "电力板块启动异动，储能电池也跟随受益，电力行业短期走强。",
+    "sentiment": "positive",
+    "key_opinions": ["电力板块近日表现较强", "储能电池同属电力概念"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "讨论今年厄尔尼诺冷冬暖冬之争，极端天气频发影响煤价和相关持仓决策。",
+    "sentiment": "mixed",
+    "key_opinions": ["整体暖冬但中间有寒潮反复", "极端天气频率加大波动", "天气影响煤价走势判断"],
+    "mentioned_stocks": []
+  }
+]
+```
