@@ -1,0 +1,538 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "吐槽主力机构（汪汪队）收割散户，卖出即拉升的"精准收割"现象。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "卖出后股价直线拉升，疑似被针对",
+      "能做T绝不放过，散户被迫短线操作",
+      "看似强势实则又砸下来，并非真涨"
+    ],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 2,
+    "summary": "多只ETF放量异常，市场猜测变盘将至，有人押注周末降息满仓跟入。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "多只ETF成交量异常放大，预示变盘",
+      "赌周末降息，降准后有政策空间",
+      "尾盘满仓跟入，押注方向向上"
+    ],
+    "mentioned_stocks": ["科创50", "中证2000", "中证1000", "通信ETF", "563300"]
+  },
+  {
+    "index": 3,
+    "summary": "讨论机器人板块逆势强势上涨，是否属于科技范畴，以及投资标的选择。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "机器人板块不管大盘好坏持续上涨",
+      "具身智能和春晚概念推动行情",
+      "想买但标的太多不敢下手"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "散户绝望割肉退市，情绪极度悲观，被视为底部信号之一。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "遍地黄金时割肉退市，前跌白受",
+      "情绪极致悲观，帖子缩量，或见分晓",
+      "还有人想抄底说明还没到底"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "求荐低位庄股博过年行情，网友推荐多只妖股小仓位投机。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "小仓位博过年龙，风险自担",
+      "推荐东方海洋、二六三等庄股",
+      "建议安稳过年别碰庄股"
+    ],
+    "mentioned_stocks": ["东方海洋", "二六三", "浙大网新", "华东重机", "神州信息", "天地在线", "豫能控股", "仁东控股"]
+  },
+  {
+    "index": 6,
+    "summary": "12月入市新股民9天连亏，看不懂行情，老股民也表示看不懂。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "新股民追涨杀跌频繁操作，9天挨打",
+      "老股民也看不懂当前行情",
+      "建议定投宽基ETF，勿打短线"
+    ],
+    "mentioned_stocks": ["建行", "海澜之家", "红利低波"]
+  },
+  {
+    "index": 7,
+    "summary": "趁情绪好摸高位妖股三相电和神州信息，博下午开板。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "情绪好敢摸高位股博开板",
+      "有人建议买常山更稳",
+      "赌神州信息或二六三地天板"
+    ],
+    "mentioned_stocks": ["三相电", "神州信息", "常山", "二六三"]
+  },
+  {
+    "index": 8,
+    "summary": "中证2000ETF尾盘成交异常密集，讨论是否为国家队入场或机构互倒。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "成交量异常密集看不懂意图",
+      "中证2000放量可能是阶段底部",
+      "疑似国家队买小盘保流动性"
+    ],
+    "mentioned_stocks": ["中证2000"]
+  },
+  {
+    "index": 9,
+    "summary": "A股近期独立于外围行情，不跟美股下跌，引发热议。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "近期A股不跟跌，疑似阶段底部",
+      "外围集体翻红被忽视",
+      "或为资金行为而非真正独立"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 10,
+    "summary": "传降准和平准基金不考核盈利，网友质疑其真实性和可行性。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "不考核盈利的小作文一眼假",
+      "不考核谁负责，资金从哪来",
+      "可能是短期不考核而非永久"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "抱怨国家队大量买入但不把大盘拉红，执行力不足。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "打了这么多子弹大盘还是没红",
+      "汪汪队0.1都不肯努力一下"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "韩国股市站上5000点，亚洲股市或进入变盘共振阶段。",
+    "sentiment": "positive",
+    "key_opinions": [
+      "亚洲股市不跟美股，进入横盘",
+      "可能迎来亚洲股市共振变盘",
+      "希望能提前过好年"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "年底市场缩量，增量资金不足，散户被套无力参与行情。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "年底抽水离场，无增量资金",
+      "散户全仓被套无力参与",
+      "性价比一般，低估值多懒得冒险"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "讨论九阳股份妖股行情，从跌停拉到涨停，散户又爱又怕。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "九阳从地板拉到+3，地天板",
+      "被奶毒死又复活，妖股本色",
+      "豆浆机要走双头，龙头地位稳固"
+    ],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 15,
+    "summary": "讨论科技股投资与赌博无异，争议是否应跟着国家战略买科技。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "国家明确科技但科技已腰斩",
+      "科技牛由外围驱动非政策",
+      "成本不对齐，散户跟风必亏"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "讨论当前黄金是否适合买入，观点分歧于位置判断。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "当前接近底部，可分批定投",
+      "黄金配置可以但不适合投机",
+      "只看美联储脸色决定买点"
+    ],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 17,
+    "summary": "猜测下午大盘是否继续突破，多数人担心冲高回落抱摔。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "按惯例下午会摔，圣诞树现象",
+      "需2万亿有效突破3674才行",
+      "追高容易被挂树上"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "嘲笑FOMO追高被套的散户，揭示追涨杀跌的典型心态。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "跌了不敢买，涨了才追高",
+      "被套后反而安心，心态扭曲",
+      "有人被群友诱导追高后被收割"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "观察到中证2000ETF成交量异常，猜测是国家队或机构互倒。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "疑似汪汪队入场买小盘",
+      "流动性差时2000不如500",
+      "密集买入卖出疑似机构互倒"
+    ],
+    "mentioned_stocks": ["中证2000"]
+  },
+  {
+    "index": 20,
+    "summary": "二六三近期暴涨引发关注，被识别为游资庄股/席位概念。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "二六三是彩田路席位概念",
+      "建议散户别碰庄股",
+      "散户注意到时就是出货时机"
+    ],
+    "mentioned_stocks": ["二六三", "电科"]
+  },
+  {
+    "index": 21,
+    "summary": "地铁设计持续上涨，被识别为庄股加速阶段，警示风险。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "典型庄股，加速阶段接近尾声",
+      "要信早信，跌停时必须跑",
+      "广州庄股不给跑路机会"
+    ],
+    "mentioned_stocks": ["地铁设计"]
+  },
+  {
+    "index": 22,
+    "summary": "在高位买入科技ETF 588170，引发追高与回调买入的讨论。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "0.827追高买入偏贵",
+      "等周四法定砸盘日低点再进",
+      "担心像圣诞树一样被挂山顶"
+    ],
+    "mentioned_stocks": ["588170", "159516"]
+  },
+  {
+    "index": 23,
+    "summary": "抱怨中证1000表现弱，但被指出从5500拉升其实不弱。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "中证1000其实已大幅反弹",
+      "嫌弱可以做空期货/期权",
+      "大部分持仓是中证1000成分股"
+    ],
+    "mentioned_stocks": ["中证1000"]
+  },
+  {
+    "index": 24,
+    "summary": "红枣期货大跌至4700，新手感慨幸亏只是学习未实际操作。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "红枣期货空头趋势明显",
+      "新手不建议碰期货",
+      "红枣逻辑简单但风险大"
+    ],
+    "mentioned_stocks": ["红枣期货"]
+  },
+  {
+    "index": 25,
+    "summary": "大霄称2026最悲观时期已过，网友讽刺2027更悲观。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "2026即将结束，说风凉话",
+      "2027更悲观时刻未到",
+      "2026是未来十年最好的一年"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "市场再次冲高回落画"圣诞树"，指数全红但个股大面积下跌。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "指数全红但3600只下跌",
+      "资金不跟风，冲高必回落",
+      "量化主导市场形成圣诞树形态"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "赵子龙（某妖股）翘板博弈，大资金钓鱼出货还是解放流动性。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "20多亿翘板疑为钓鱼接盘",
+      "高标连跌停后开板出逃",
+      "芯片利空致战狼链全跳水"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "中美同意芯片合作被视为国产替代利空，网友不信任美方表态。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "特朗普承诺可信度极低",
+      "利好兑现反而砸盘国产芯片",
+      "换届后政策可能再次翻转"
+    ],
+    "mentioned_stocks": ["中芯国际"]
+  },
+  {
+    "index": 29,
+    "summary": "散户梭哈恒力液压等机器人股冲击A8，情绪冰点期逆势做多。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "情绪冰点期梭哈机器人板块",
+      "恒立液压死多头坚持持有",
+      "T丝杠一供是投资逻辑"
+    ],
+    "mentioned_stocks": ["恒力液压"]
+  },
+  {
+    "index": 30,
+    "summary": "调侃市场频繁冲高回落画"圣诞树"，节日气氛浓厚。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "圣诞树频繁出现像批发",
+      "汪汪队改成麋鹿队",
+      "资金跑得太快在交易利空"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "字节回应视频生成耗算力仅占1.4%，被质疑产品质量与定价问题。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "视频模型确实比文字模型小",
+      "占比低但豆包质量差更显无能",
+      "有人带节奏说国内不缺算力"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "江丰电子从+3.9%砸到-3.9%，受中美芯片合作消息和解禁影响。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "中美芯片合作消息砸崩半导体",
+      "下周1000万股解禁资金先跑",
+      "战狼链集体跳水短期回避"
+    ],
+    "mentioned_stocks": ["江丰电子"]
+  },
+  {
+    "index": 33,
+    "summary": "忘记设置条件单导致一分钟亏损8个点的惨痛经历。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "忘记设置条件单一分钟亏8点",
+      "操作失误的悲伤故事"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "散户一手买入直接砸崩股票的搞笑经历，调侃市场脆弱。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "一手买入直接买崩，市场脆弱",
+      "假反弹经不起考验",
+      "不如做机器人股"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "讨论公务员疗休养可能取消对旅游业的影响，引发行业利空担忧。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "公务员福利削减或影响旅游业",
+      "换个名目发旅游券可替代",
+      "公务员降薪砍待遇已成趋势"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "分享地铁设计庄股经历，已加速上涨20个点，警示见顶风险。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "庄股加速阶段，跌停风险大",
+      "有人爽吃20个点后建议止盈",
+      "名字像庄股，K线起伏异常"
+    ],
+    "mentioned_stocks": ["地铁设计"]
+  },
+  {
+    "index": 37,
+    "summary": "急切询问下午能否追高FOMO买入，焦虑犹豫。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "急切想追高又怕被套",
+      "情绪化FOMO操作"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "华胜天成被套散户回本后又遭遇波动，询问是否还有希望。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "被套后回本又套住",
+      "对自己持仓感到绝望"
+    ],
+    "mentioned_stocks": ["华胜天成"]
+  },
+  {
+    "index": 39,
+    "summary": "抄底利通电子博反弹，但基本面存疑（董事长被抓、走私卡问题）。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "利通基本面有重大利空",
+      "博超跌反弹，但没人翘板会很惨",
+      "挂跌停成交几万块，后悔"
+    ],
+    "mentioned_stocks": ["利通电子", "地铁设计", "豫能控股"]
+  },
+  {
+    "index": 40,
+    "summary": "招商银行持续被大额出货，机构和股东减持压力大。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "11月起每天出货2-3亿",
+      "7月涨幅大获利盘多",
+      "跌回38再说，出货持续"
+    ],
+    "mentioned_stocks": ["招商银行"]
+  },
+  {
+    "index": 41,
+    "summary": "担心国家队拉高后下午抱摔，散户焦虑被挂山顶。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "拉高后下午抱摔是常态",
+      "没先手别追高，明天周四砸盘",
+      "大家都觉得跳水反而可能不跳"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "创业板也出现冲高回落"圣诞树"形态，量化主导全市场。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "全市场都是量化圣诞树形态",
+      "创业板天天圣诞树已成常态",
+      "科创比创业板跌得更陡"
+    ],
+    "mentioned_stocks": ["创业板", "科创50"]
+  },
+  {
+    "index": 43,
+    "summary": "警示小心A杀行情，不埋伏就追高必被收割。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "不是埋伏的都被挂墙头",
+      "小心A杀风险"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "讨论能赚钱的行业越来越少，市场资产荒找不到好标的。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "各行各业都难，低估票难找",
+      "资产荒，超额收益机会少",
+      "企业不愿投资更愿意分红"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "散户被套30%后放弃交易，只求回本的心态。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "被套30%后不想交易了",
+      "回本多一点就出货",
+      "盈利让人不安，套牢反而淡定"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "科技板块轮动加速，PCB、半导体、光模块快速切换。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "大风车行情轮动太快",
+      "科技涨不过3天",
+      "缩量轮动，激情互割"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "分析国家队持有大量科技筹码后，科技股暴涨难以再现。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "龙队持有大量筹码会压制涨幅",
+      "谁拉就砸，控盘意图明显",
+      "之前没筹码才暴涨"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "买入医药股作为防御配置，讨论资金流向阻力最小方向。",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "资金往阻力最小方向流动",
+      "机器人拥挤度高不如医药",
+      "港股创新药ETF短做一把"
+    ],
+    "mentioned_stocks": ["港股创新药ETF", "药明康德"]
+  },
+  {
+    "index": 49,
+    "summary": "讨论AI辅助炒股的效果差，AI本质是概率模型无法预测未来。",
+    "sentiment": "negative",
+    "key_opinions": [
+      "AI止损止盈都做反，卖飞被套",
+      "AI本质概率模型，预测不了未来",
+      "通用大模型不如垂直领域工具"
+    ],
+    "mentioned_stocks": []
+  }
+]
+```
