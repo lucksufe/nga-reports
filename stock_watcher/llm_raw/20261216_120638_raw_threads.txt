@@ -1,0 +1,340 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "图形分析做T，讨论大盘变盘方向，多数人倾向向下突破。",
+    "sentiment": "mixed",
+    "key_opinions": ["箱体震荡上沿做T博弈突破", "A股变盘大概率向下", "明天是关键变盘日"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "12月新股民9个交易日持续亏损，分享操作教训，老股民安慰看不懂正常。",
+    "sentiment": "negative",
+    "key_opinions": ["看不准拿不住是新股民通病", "没逻辑建议定投宽基ETF", "银行创新高如当初科技股感觉"],
+    "mentioned_stocks": ["标普纳指ETF", "算力ETF", "建行", "海澜之家", "红利低波"]
+  },
+  {
+    "index": 3,
+    "summary": "踏空科技反弹情绪崩溃，被群友唱空割肉后错失行情，众人劝慰。",
+    "sentiment": "negative",
+    "key_opinions": ["被群友唱空割肉后反弹踏空", "投资要有自己主见设止损点", "前期拉升多为假反弹"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "九阳股份强势地天板被调侃为'九阳大帝'，论坛奶股文化盛行。",
+    "sentiment": "positive",
+    "key_opinions": ["九阳地天板从跌停拉到+3%", "论坛奶股反向指标有毒", "豆浆机走双头"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论公务员疗休养取消传闻对旅游业的影响，涉及政策面分析。",
+    "sentiment": "mixed",
+    "key_opinions": ["公务员福利缩减影响旅游消费", "可能换个名目发放旅游券", "公务员降薪砍待遇已是常态"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "抱怨市场缩量，散户和大资金都不参与，仅剩国家队在操作。",
+    "sentiment": "negative",
+    "key_opinions": ["市场严重缩量缺乏参与者", "只剩国家队在倒腾", "散户资金观望情绪浓"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "讨论李大霄判断底部能力，对其喊底准不准争论激烈。",
+    "sentiment": "mixed",
+    "key_opinions": ["李大霄喊底胆子大但未必精准", "跟买后长期能赚但持股体验差", "这次不喊底改让大家自己悟"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "分析国家队操盘手法变化，拉科创稳盘营造脱敏效果，受外围影响大。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队拉科创营造与外围脱敏", "年底KPI绩效稳盘为主", "缩量拉盘信心不足"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "猜测下午能否反包'圣诞树'K线形态，乐观与谨慎交织。",
+    "sentiment": "mixed",
+    "key_opinions": ["反包圣诞树可能性大", "卖出后怕拍大腿", "FOMO情绪高涨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "李大霄表态看多被讨论，其底部判断历来有争议但长期跟买能赚。",
+    "sentiment": "mixed",
+    "key_opinions": ["大霄说底接近底但非最底", "跟买需长期持股", "讨论其看多信号可信度"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "旱地拔葱式拉升令人不安，国家队托市被吐槽托也不是不托也不是。",
+    "sentiment": "mixed",
+    "key_opinions": ["缩量拉科技有套人嫌疑", "国家队托市左右为难", "外围好转才有拉升动力"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "犹豫下午是否FOMO追涨，情绪激动但缺乏明确判断。",
+    "sentiment": "mixed",
+    "key_opinions": ["纠结是否追涨", "情绪驱动交易冲动", "等待下午方向确认"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "卖东山精密买中粮糖业，被质疑追高，讨论东山精密技术位。",
+    "sentiment": "negative",
+    "key_opinions": ["东山精密未突破100是下跌中继", "超跌股要等站稳再买", "换股操作值得商榷"],
+    "mentioned_stocks": ["东山精密", "中粮糖业"]
+  },
+  {
+    "index": 14,
+    "summary": "红利股集体下跌，讨论红利板块是否见顶，风格切换讨论。",
+    "sentiment": "negative",
+    "key_opinions": ["红利板块已顶部趋势", "昨天美的伊利是背离顶", "风格可能轮到创业板"],
+    "mentioned_stocks": ["美的", "伊利", "格力", "云南白药"]
+  },
+  {
+    "index": 15,
+    "summary": "猜测是否反向鱼钩K线形态，下午走势取决于外围表现。",
+    "sentiment": "mixed",
+    "key_opinions": ["反向鱼钩暗示下午可能爆拉", "外围抱摔则确认反包", "圣诞氛围调侃市场"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "讨论下午能否继续突破，担心传统'抱摔'和圣诞树走势重演。",
+    "sentiment": "mixed",
+    "key_opinions": ["按惯例下午会抱摔", "需2万亿成交突破3674", "做T资金接不住会崩"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "分享用Gemini做交易agent体验，AI提供情绪价值但也可能干扰判断。",
+    "sentiment": "positive",
+    "key_opinions": ["Gemini情绪价值高但交易需冷静", "可搭建行情查询+自动交易系统", "AI交易辅助工具兴起"],
+    "mentioned_stocks": ["天孚通信"]
+  },
+  {
+    "index": 18,
+    "summary": "祈祷国家队下午不要'抱摔'，对拉升缺乏信心，追高被套焦虑。",
+    "sentiment": "negative",
+    "key_opinions": ["担心下午抱摔被挂山顶", "没先手就管住手不追", "集体觉得跳水反而可能不跳"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "科技板块放量上涨引发关注，但有人怀疑是日内抢跑画圣诞树。",
+    "sentiment": "mixed",
+    "key_opinions": ["拉科技才能放量", "可能是日内抢跑兑现画圣诞树", "祖训提醒反向操作"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 20,
+    "summary": "纳指夜盘大涨原因不明，分析认为是内外共振但日间持续跳水。",
+    "sentiment": "mixed",
+    "key_opinions": ["纳指夜盘拉盘前无参考价值", "高开跳水尾盘断魂刀是常态", "只适合低吸不能追高科技"],
+    "mentioned_stocks": ["纳斯达克"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论先跌先涨先修复逻辑，质疑这次是否全球空头格局。",
+    "sentiment": "mixed",
+    "key_opinions": ["先跌先涨先调整先修复", "全球大空头帽子谁来戴", "这次是否不一样存疑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "每次快回本就被大盘杀下去，消费股持仓焦虑，建议回本卖一半。",
+    "sentiment": "negative",
+    "key_opinions": ["回本总被大盘杀下来", "消费股等待轮动", "回本卖一半是理性策略"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "红枣期货暴跌至4700，讨论期货抄底风险，建议普通人别碰期货。",
+    "sentiment": "negative",
+    "key_opinions": ["红枣期货跌至4700抄底危险", "期货主流策略是趋势跟踪", "普通人别碰期货"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "调侃一手买入即崩盘的'致敬多头'，讨论T+0博弈和热门股选择。",
+    "sentiment": "mixed",
+    "key_opinions": ["一手买崩成为笑柄", "可博弈T+0但风险大", "热门股不如机器人概念"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "情绪好时摸高风险股三相电和神州信息，赌下午开板。",
+    "sentiment": "mixed",
+    "key_opinions": ["情绪驱动摸高风险股", "赌下午能开板", "常山比这些更稳"],
+    "mentioned_stocks": ["三相电", "神州信息", "常山"]
+  },
+  {
+    "index": 26,
+    "summary": "金银油日韩美元国债都在涨唯独A股跌，讨论逆向板块。",
+    "sentiment": "negative",
+    "key_opinions": ["全球普涨A股逆势下跌", "中远海控是大盘逆子", "证券保险银行在跌"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 27,
+    "summary": "中国长城被套引发身心焦虑，真爱楼文化下讨论止损与坚守。",
+    "sentiment": "negative",
+    "key_opinions": ["长城被套引发严重心理焦虑", "破位图走坏应止损", "套牢后真爱楼是自我安慰"],
+    "mentioned_stocks": ["中国长城"]
+  },
+  {
+    "index": 28,
+    "summary": "宇树科技拟用35亿理财引争议，研发投入仅1.45亿被嘲讽。",
+    "sentiment": "negative",
+    "key_opinions": ["35亿理财vs研发投入仅1.45亿", "上市圈钱后不务正业", "具身智能技术可能被LLM淘汰"],
+    "mentioned_stocks": ["宇树科技"]
+  },
+  {
+    "index": 29,
+    "summary": "20万短线亏到2.3万含1万充值，认亏退出，妖股炒作惨烈。",
+    "sentiment": "negative",
+    "key_opinions": ["短线操作20万亏剩2.3万", "妖股炒作惨烈建议放弃", "追九阳妖股亏损严重"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 30,
+    "summary": "做T两难困境：不做就跌做就T飞，讨论正T反T策略选择。",
+    "sentiment": "negative",
+    "key_opinions": ["快速拉升后一地鸡毛反复", "底部做正T顶部做反T", "技术不好就先买后卖或不做"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "移远通信浮盈加仓满仓，单开帖兴奋晒收益但被警告别奶。",
+    "sentiment": "positive",
+    "key_opinions": ["移远通信抄底浮盈加仓满仓", "论坛奶股反向指标文化", "浮盈加仓需警惕回撤"],
+    "mentioned_stocks": ["移远通信"]
+  },
+  {
+    "index": 32,
+    "summary": "协鑫集成被立案暴雷，光伏行业出清加速多家公司退市或停产。",
+    "sentiment": "negative",
+    "key_opinions": ["协鑫集成被立案是行业出清信号", "亿晶退市国晟ST光伏寒冬", "出清利好头部企业"],
+    "mentioned_stocks": ["协鑫集成", "亿晶光电", "国晟科技"]
+  },
+  {
+    "index": 33,
+    "summary": "常山北明跌停被20亿资金撬板，讨论是否跟随博弈短线机会。",
+    "sentiment": "mixed",
+    "key_opinions": ["20亿撬板自救非真启动", "散户别去赌大小", "短线情绪需观察再操作"],
+    "mentioned_stocks": ["常山北明"]
+  },
+  {
+    "index": 34,
+    "summary": "嘉立创受AI 6.3红利大涨，PCB打板龙头，遗憾未及时上车。",
+    "sentiment": "positive",
+    "key_opinions": ["嘉立创是小批量打板龙头", "信早信才能赚钱", "昨天已涨停今天追涨有风险"],
+    "mentioned_stocks": ["嘉立创"]
+  },
+  {
+    "index": 35,
+    "summary": "缩量拉升引发疑虑，担心又是一次'钩子'诱多陷阱。",
+    "sentiment": "negative",
+    "key_opinions": ["成交量不足担心假突破", "午盘前拉升令人不安", "干拉上去可能又画圣诞树"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "普涨大奇迹日，但涨幅微小且海狗平安未涨，半场开香槟担忧。",
+    "sentiment": "mixed",
+    "key_opinions": ["上证仅涨0.1%的'大奇迹日'", "半场开香槟风险大", "海狗和平安还在水下"],
+    "mentioned_stocks": ["中远海控", "中国平安"]
+  },
+  {
+    "index": 37,
+    "summary": "提醒小心A杀行情，非埋伏仓位容易被挂墙头高位站岗。",
+    "sentiment": "negative",
+    "key_opinions": ["A杀风险需警惕", "非埋伏者容易被套", "祖训提醒反向操作"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "计划卖海外链转投国产'战狼链'，讨论英伟达风险与国产替代逻辑。",
+    "sentiment": "mixed",
+    "key_opinions": ["海外链风险大考虑转战狼链", "英伟达离职风波影响信心", "国家队硬买可托住短期"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 39,
+    "summary": "欢呼牛市回归，简短乐观情绪表达。",
+    "sentiment": "positive",
+    "key_opinions": ["牛归速回激动心情", "乐观情绪短暂释放", "缺乏实质分析"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "调侃'阿姨'与'久留美'博弈，以二次元梗讨论多空对决。",
+    "sentiment": "mixed",
+    "key_opinions": ["用动漫梗讨论多空博弈", "久留美近期弱势", "明天可能是关键日"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "猜测国家队是否开始行动，分析买科创还是中证500稳盘。",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队买科创稳盘点火", "纳指期货夜盘拉红带动A股", "横盘一周后选方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "中国平安跌向52元讨论买入时机，多数人等50以下重仓。",
+    "sentiment": "negative",
+    "key_opinions": ["平安跌向52大家等50以下", "50以下才值得重仓", "可能有未知风险"],
+    "mentioned_stocks": ["中国平安"]
+  },
+  {
+    "index": 43,
+    "summary": "提出'大睡理论'：等AI模型升级后再行动的躺平策略。",
+    "sentiment": "positive",
+    "key_opinions": ["等模型升级再决策", "睡好身体最重要", "躺平策略也是一种选择"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "前贝莱德经理称AI泡沫已破勿抄底，引发AI估值与投资价值争论。",
+    "sentiment": "negative",
+    "key_opinions": ["AI泡沫已破不存在双顶", "英伟达腰斩是泡沫标志", "AI不可替代则跌了不怕"],
+    "mentioned_stocks": ["英伟达", "纳斯达克"]
+  },
+  {
+    "index": 45,
+    "summary": "跌停板买入常山北明博反弹，风险极大11亿封单难出。",
+    "sentiment": "negative",
+    "key_opinions": ["跌停买入风险极高无买点", "11亿封单明天恐出不来", "应等翘板信号再介入"],
+    "mentioned_stocks": ["常山北明", "华东科技"]
+  },
+  {
+    "index": 46,
+    "summary": "海外链无抢筹迹象说明散户被杀怕了，但轮动预期仍在。",
+    "sentiment": "mixed",
+    "key_opinions": ["散户被前波下跌折磨怕了", "等大阳线后散户才敢进场", "板块轮动创业板CPO是黄金坑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "低开翻红带来希望，市场每天等待翻红的煎熬心态。",
+    "sentiment": "positive",
+    "key_opinions": ["低开翻红有说法", "每天等待翻红有盼头", "乐观情绪小幅回升"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "讨论科创50是否替代银行成为拉指数工具，风险收益差异明显。",
+    "sentiment": "mixed",
+    "key_opinions": ["科创50可能成拉指数工具", "银行有分红科创大股东会减持", "沪深300调入科技股利好"],
+    "mentioned_stocks": ["科创50"]
+  }
+]
+```
