@@ -1,0 +1,549 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "宇树科技拟用不超35亿募集资金做现金管理，引发网友对其资金使用效率和研发实力的调侃",
+    "sentiment": "negative",
+    "key_opinions": [
+      "资金充裕但研发仅1.45亿，疑为圈钱理财",
+      "具身智能大脑技术被大模型碾压",
+      "只会做外壳，像电子厂"
+    ],
+    "mentioned_stocks": ["宇树科技"]
+  },
+  {
+    "index": 2,
+    "summary": "外围市场暴跌引发A股开盘担忧，讨论今日走势及操作策略",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "狗队高度控盘，涨跌不由市场决定",
+      "缩量严重，疑似为下跌拿先手",
+      "部分人建议冲进去抄底"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "OpenAI自研AI芯片推理性能远超英伟达，引发芯片设计行业被AI颠覆的讨论",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "芯片设计领域可能被AI取代",
+      "推理芯片强但无法训练",
+      "AI时代技术迭代速度残酷"
+    ],
+    "mentioned_stocks": ["OpenAI", "英伟达", "寒武纪"]
+  },
+  {
+    "index": 4,
+    "summary": "单位有人炒股亏钱后转期货继续亏损最终自杀，引发对杠杆和赌博心态的讨论",
+    "sentiment": "negative",
+    "key_opinions": [
+      "股票亏损转期货是赌性太大",
+      "国企中层后路多却走上绝路",
+      "杠杆交易风险极大"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "调侃李大霄直播卖书成交量缩量到极限即将选择方向，以股市分析语调嘲讽",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "地量缩量见底逻辑被质疑",
+      "外围与A股走势脱钩存疑",
+      "人为缩量不能作为信号"
+    ],
+    "mentioned_stocks": ["纳斯达克指数", "科创半导体"]
+  },
+  {
+    "index": 6,
+    "summary": "利通科技董事长及高管辞职，传闻董事长被美国起诉，涉及英伟达高端卡灰色渠道",
+    "sentiment": "negative",
+    "key_opinions": [
+      "董事长被美方起诉，高管跑路",
+      "此前传闻拿到英伟达高端卡属实",
+      "预计多个跌停"
+    ],
+    "mentioned_stocks": ["利通科技", "英伟达"]
+  },
+  {
+    "index": 7,
+    "summary": "发帖人宣布放弃回本退市，引发情绪极度悲观但有人抄底的反向讨论",
+    "sentiment": "negative",
+    "key_opinions": [
+      "散户情绪极致悲观，可能见底",
+      "还有人想抄底说明没到底",
+      "缩量看帖数据同样极致缩量"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "讨论英伟达股价腰斩，AI硬件股集体大跌，分析下跌原因及未来走势",
+    "sentiment": "negative",
+    "key_opinions": [
+      "英伟达下跌主要是政治原因",
+      "A股硬件股接近二次腰斩",
+      "月线断头铡，趋势极弱"
+    ],
+    "mentioned_stocks": ["英伟达", "SOXL", "SOXS"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论苍井空疑似复出传闻，与AI和投资话题混杂，偏娱乐八卦",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "苍井空可能只是拍写真",
+      "扎克伯格相关传闻",
+      "日本投资风气讨论"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "分享几个冷门股票机会：jd科技和xn开发",
+    "sentiment": "positive",
+    "key_opinions": [
+      "看好jd科技和xn开发",
+      "属于比较冷门的标的"
+    ],
+    "mentioned_stocks": ["JD科技", "XN开发"]
+  },
+  {
+    "index": 11,
+    "summary": "建立AI股票真爱楼祈愿AI软件硬件国产链罕见链股票回暖，纯情绪帖",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "祈祷AI产业链全线回暖",
+      "国产链和罕见链两边操作",
+      "纯玄学信仰支撑"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "50倍杠杆做空英伟达接近爆仓，引发高杠杆赌博行为的讨论",
+    "sentiment": "negative",
+    "key_opinions": [
+      "50倍杠杆风险极大",
+      "爆仓线142随时可能触发",
+      "建议用期权代替高杠杆"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 13,
+    "summary": "英伟达CEO黄仁勋国会听证承认私生活问题，面临安全审查风险",
+    "sentiment": "negative",
+    "key_opinions": [
+      "黄仁勋私生活引发安全审查",
+      "外国情报渗透风险被关注"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 14,
+    "summary": "美股走势疑似重演A股九月后剧本，以为做双底结果深不见底",
+    "sentiment": "negative",
+    "key_opinions": [
+      "美股疑似复制A股下跌走势",
+      "双底预期落空"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "计划卖出罕见链转投战狼链，讨论中美科技股分化操作策略",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "罕见链风险大想转国产链",
+      "狗队硬买维持A股行情",
+      "有人反向操作买罕见链"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "讨论AI消费市场是否饱和，订阅用户增量有限，AI对普通人影响不大",
+    "sentiment": "negative",
+    "key_opinions": [
+      "AI订阅用户增量已接近饱和",
+      "程序员群体已基本覆盖",
+      "AI大模型目前无实际影响"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "美股再度跳水引发A股明日走势担忧，讨论东升西落和资金流向",
+    "sentiment": "negative",
+    "key_opinions": [
+      "美股高开低走走势疲弱",
+      "资金或被赶往A股",
+      "A股硬拉难以持续"
+    ],
+    "mentioned_stocks": ["纳斯达克指数"]
+  },
+  {
+    "index": 18,
+    "summary": "讨论AI未来将成类似水电的公用事业，高增长不可能，各模型差距小",
+    "sentiment": "negative",
+    "key_opinions": [
+      "AI模型差距微乎其微，只起管道作用",
+      "AI对普通人生活无实际影响",
+      "AI高增长不可持续"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "九阳小家电在京东销量好，产品口碑不错，但股价与产品表现无关",
+    "sentiment": "positive",
+    "key_opinions": [
+      "九阳小家电销量口碑都不错",
+      "股价与基本面关系不大",
+      "海外铺货速度快"
+    ],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 20,
+    "summary": "海光信息董事长称中国算力将极度紧张，引发算力芯片供需和政策讨论",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "算力紧张利好国产芯片",
+      "晶圆厂产能受限难解决",
+      "紧张的主要是英伟达卡"
+    ],
+    "mentioned_stocks": ["海光信息", "英伟达", "黄河旋风", "科创50"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论机器人ETF选择和具身智能技术路线，关注机器人大脑与硬件投资",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "机器人ETF里多是小家电，纯度低",
+      "大脑比外壳更重要但国内缺大脑公司",
+      "端到端本地跑是大规模部署前提"
+    ],
+    "mentioned_stocks": ["易方达机器人ETF"]
+  },
+  {
+    "index": 22,
+    "summary": "讨论A公司股价新高背后的逻辑，稀缺性和政策支持驱动，类比元宇宙泡沫",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "稀缺性和政策支持是核心驱动",
+      "炒作模式类似元宇宙",
+      "有两代储备模型支撑信心"
+    ],
+    "mentioned_stocks": ["A公司"]
+  },
+  {
+    "index": 23,
+    "summary": "传Anthropic在生物学取得突破性进展，引发生物科技与AI结合的炒作预期",
+    "sentiment": "positive",
+    "key_opinions": [
+      "Anthropic可能有生物科技突破",
+      "生物科技2027年可能大爆发",
+      "美药企拒绝采用AI模型自研"
+    ],
+    "mentioned_stocks": ["Anthropic", "九安医疗"]
+  },
+  {
+    "index": 24,
+    "summary": "中国长城真爱楼建帖，被套股民焦虑情绪宣泄，股价持续下跌",
+    "sentiment": "negative",
+    "key_opinions": [
+      "买长城后焦虑严重影响健康",
+      "月内最大回撤来自长城",
+      "技术形态已破位"
+    ],
+    "mentioned_stocks": ["中国长城"]
+  },
+  {
+    "index": 25,
+    "summary": "预测国产链今日大涨，被质疑为发帖任务，此前预测曾套人",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "狗队昨日已偷偷买入国产链",
+      "发帖者历史预测不可靠",
+      "可能拉高后再套人"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "猪肉板块遭遇小作坊病死猪黑天鹅后反而上涨，被解读为利好正规龙头",
+    "sentiment": "positive",
+    "key_opinions": [
+      "小作坊去产能利好上市正规企业",
+      "供给降低需求不变是超利好",
+      "龙头集中度提升"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "道琼斯指数年内收益转负，美股整体走熊，加息预期影响深远",
+    "sentiment": "negative",
+    "key_opinions": [
+      "美股老登股杀跌严重",
+      "加息已计价甚至超预期",
+      "纳斯达克磨平一年涨幅"
+    ],
+    "mentioned_stocks": ["道琼斯指数", "纳斯达克指数"]
+  },
+  {
+    "index": 28,
+    "summary": "港股持续下跌引发是否还有救的讨论，估值低但加息周期和外资撤离压力大",
+    "sentiment": "negative",
+    "key_opinions": [
+      "估值已低于23年熊市水平",
+      "加息周期下港股难有起色",
+      "港股互联网公司竞争劣势"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "讨论老黄回归英伟达CEO的选择，认为身陷多重雷区骑虎难下",
+    "sentiment": "negative",
+    "key_opinions": [
+      "老黄回归反而面临更多审查",
+      "循环贷问题是老黄自身造成",
+      "等待比回归更稳妥"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 30,
+    "summary": "英伟达市值蒸发2.5万亿美元腰斩，可能脚踝斩，沦为政治博弈牺牲品",
+    "sentiment": "negative",
+    "key_opinions": [
+      "两个月蒸发2.5万亿美元创历史",
+      "预估明年1月见两位数股价",
+      "英伟达成两党博弈牺牲品"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 31,
+    "summary": "分析汇丰控股港股投资价值，考虑股息率、回购和人民币汇率因素",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "汇丰股息率扣税后仍可考虑",
+      "持续稳定回购注销是优势",
+      "一手40股约4万门槛较高"
+    ],
+    "mentioned_stocks": ["汇丰控股", "渣打集团"]
+  },
+  {
+    "index": 32,
+    "summary": "摩根大通更新2027年中国十大选股引发讨论，被质疑是喊人接盘",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "投行选股名单被疑为喊接盘",
+      "高盛此前推荐更不靠谱",
+      "该组合可能还不错"
+    ],
+    "mentioned_stocks": ["宁德时代", "紫金矿业", "潍柴动力", "中际旭创", "胜宏科技", "恒力石化", "宏发股份"]
+  },
+  {
+    "index": 33,
+    "summary": "推荐3D金属打印龙头铂力特，看好iPhone中框采用带来民用放量，目标价150",
+    "sentiment": "positive",
+    "key_opinions": [
+      "iPhone采用3D金属打印是行业风向标",
+      "民用场景成本优势明显放量可期",
+      "核心业务是商业航天打印"
+    ],
+    "mentioned_stocks": ["铂力特", "宜安科技"]
+  },
+  {
+    "index": 34,
+    "summary": "纳斯达克高开低走跳水，美股科技股走势疲弱引发吐槽",
+    "sentiment": "negative",
+    "key_opinions": [
+      "纳指毫无抵抗跳水",
+      "美股科技成全球总熊头",
+      "只有大低开拉回才能止跌"
+    ],
+    "mentioned_stocks": ["纳斯达克指数"]
+  },
+  {
+    "index": 35,
+    "summary": "DeepSeek目标IPO估值约2500亿美元在上海上市，引发对估值泡沫的讨论",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "2500亿美元估值翻三倍，割韭菜太狠",
+      "科创板需要暖场拉升信心",
+      "一级市场投资人要从二级市场回本"
+    ],
+    "mentioned_stocks": ["DeepSeek", "阿里巴巴"]
+  },
+  {
+    "index": 36,
+    "summary": "英伟达正式进入熊市，股价腰斩，空头主导市场",
+    "sentiment": "negative",
+    "key_opinions": [
+      "英伟达正式腰斩进熊市",
+      "破新低不要留恋",
+      "空头力量极强"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 37,
+    "summary": "讽刺声称用AI一天赚50万美元的吹牛帖，嘲讽科技股炒作和暴富神话",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "AI暴富故事是吹牛串帖",
+      "网上敲键盘吹牛不用钱",
+      "科技股炒作严重"
+    ],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "市场横盘6个交易日即将选择方向，讨论明天涨跌和PPI数据影响",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "横盘后即将选择方向",
+      "纳指与A股已脱钩，狗队控盘",
+      "PPI数据是重要变量"
+    ],
+    "mentioned_stocks": ["纳斯达克指数"]
+  },
+  {
+    "index": 39,
+    "summary": "美光走势不错，老馒头还可以，英伟达等芯片股表现低迷",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "美光近期走势较好",
+      "英伟达英特尔AMD台积电低迷"
+    ],
+    "mentioned_stocks": ["美光", "英伟达", "英特尔", "康宁", "AMD", "台积电"]
+  },
+  {
+    "index": 40,
+    "summary": "超短线实盘记录挑战一年100倍，分享选股和买卖纪律，督促自己管住手",
+    "sentiment": "positive",
+    "key_opinions": [
+      "选股没问题关键是管住手",
+      "每一次买卖要有纪律和逻辑",
+      "随手单是最大敌人"
+    ],
+    "mentioned_stocks": ["恒宝股份", "欧菲光", "航天发展", "神州信息", "岩山科技", "兰石重装", "盛视科技", "荣联科技", "华东重机"]
+  },
+  {
+    "index": 41,
+    "summary": "吐槽美股不救市，讨论做空机制、美联储扩表和中美市场差异",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "做空是市场机制利好健康发展",
+      "美联储扩表就是间接救市",
+      "做空英伟达的人赚了不少"
+    ],
+    "mentioned_stocks": ["英伟达", "纳斯达克指数"]
+  },
+  {
+    "index": 42,
+    "summary": "吐槽英伟达腰斩时全是鬼故事，翻倍时全是利好，股价先于消息面",
+    "sentiment": "negative",
+    "key_opinions": [
+      "英伟达从稀缺产品变电子租赁",
+      "损失1/3客户估值重估",
+      "越涨越便宜越跌越贵"
+    ],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 43,
+    "summary": "讨论新疆燃气近期拉升逻辑，主业燃气叠加机器人丝杠概念，即将历史新高",
+    "sentiment": "positive",
+    "key_opinions": [
+      "燃气主业加机器人丝杠概念",
+      "五日线流畅走2+n循环模式",
+      "市值小无明显游资痕迹"
+    ],
+    "mentioned_stocks": ["新疆燃气"]
+  },
+  {
+    "index": 44,
+    "summary": "安贞门席位7-8亿砸华为系股票跌停，被怀疑是量化或老鼠仓",
+    "sentiment": "negative",
+    "key_opinions": [
+      "安贞门席位大量砸华为系股票",
+      "被怀疑是量化或特定资金",
+      "常山东方华胜等被集中砸盘"
+    ],
+    "mentioned_stocks": ["常山北明", "东方通", "华胜天成", "浙大网新", "荣联科技", "华东重机", "江南化工"]
+  },
+  {
+    "index": 45,
+    "summary": "英伟达从最高242.982跌至120腰斩，AI龙头陨落引发感慨",
+    "sentiment": "negative",
+    "key_opinions": [
+      "AI发展越好越为英伟达感慨",
+      "腰斩后可能还有腰斩",
+      "不给中国买业绩恐不保"
+    ],
+    "mentioned_stocks": ["英伟达", "A公司", "苹果"]
+  },
+  {
+    "index": 46,
+    "summary": "英伟达放宽GPU账期给亚马逊364天付款，反映客户资金紧张和竞争压力",
+    "sentiment": "negative",
+    "key_opinions": [
+      "364天账期说明客户没钱",
+      "特斯拉式融资维持AI泡沫",
+      "应收账款跳增早有预兆"
+    ],
+    "mentioned_stocks": ["英伟达", "亚马逊", "Meta"]
+  },
+  {
+    "index": 47,
+    "summary": "分析橡胶商品走势看涨至26000，单边上涨行情未现反转信号",
+    "sentiment": "positive",
+    "key_opinions": [
+      "橡胶处于单边上涨趋势",
+      "厄尔尼诺预期支撑上涨",
+      "需求低迷是短期制约因素"
+    ],
+    "mentioned_stocks": ["海南橡胶"]
+  },
+  {
+    "index": 48,
+    "summary": "A公司走势与英伟达高度相关，两者成为对手盘，算力卡价格影响互为利空利好",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "A公司与英伟达走势趋同",
+      "算力卡贵利好英伟达利空A公司",
+      "资金抛弃英伟达抱团A公司"
+    ],
+    "mentioned_stocks": ["英伟达", "A公司", "百度"]
+  },
+  {
+    "index": 49,
+    "summary": "海马汽车龙虎榜卖方前5有两个深股通专用席位且金额不同，含义不明",
+    "sentiment": "mixed",
+    "key_opinions": [
+      "深股通专用席位金额异常",
+      "龙虎榜数据需要进一步分析"
+    ],
+    "mentioned_stocks": ["海马汽车"]
+  },
+  {
+    "index": 50,
+    "summary": "债基近期暴力修复，7-10年证金债收益明显，降息降准预期推动基民涌入",
+    "sentiment": "positive",
+    "key_opinions": [
+      "降息降准预期推动债基上涨",
+      "一个月3个多点收益引发担忧",
+      "大量基民涌入存在拥挤风险"
+    ],
+    "mentioned_stocks": ["7-10年证金债基金"]
+  }
+]
+```
