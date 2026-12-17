@@ -1,0 +1,347 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "机器人板块持续强势成为趋势主线，用户讨论龙头股及是否过热",
+    "sentiment": "positive",
+    "key_opinions": ["机器人是趋势票，一路向上", "今天高潮，明天可能要跑", "三花、五洲、宇树等是龙头"],
+    "mentioned_stocks": ["宇树", "五洲", "锋龙", "三花", "拓扑", "凡拓", "首开", "宁波东力", "量子科技"]
+  },
+  {
+    "index": 2,
+    "summary": "吐槽大盘每天高开后慢慢阴跌，疑似软着陆式出货",
+    "sentiment": "negative",
+    "key_opinions": ["每天高开低走阴跌", "急跌不如缓跌软着陆", "偶尔拉升骗人接盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "调侃明天是否关键，用户以幽默方式回应",
+    "sentiment": "mixed",
+    "key_opinions": ["每天都在说明天关键", "答案是模糊的", "其实天天都关键"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "东瑞股价走势异常妖股化，天量跌停后快速反包，脱离猪周期",
+    "sentiment": "mixed",
+    "key_opinions": ["东瑞走慢妖路线，周线无回调", "盘子小好操控", "猪板块无增量资金"],
+    "mentioned_stocks": ["东瑞", "金健"]
+  },
+  {
+    "index": 5,
+    "summary": "外围大涨A股不跟，质疑独立行情，讨论大盘与外围脱钩",
+    "sentiment": "negative",
+    "key_opinions": ["涨不跟跌才跟已运行十年", "高度控盘走独立行情", "外围大涨A股不涨很拉"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "恒瑞医药放量大跌，用户猜测造影剂集采或资金抢跑等利空",
+    "sentiment": "negative",
+    "key_opinions": ["疑似造影剂集采利空", "资金抢跑提前反应", "跑了20多亿看不懂"],
+    "mentioned_stocks": ["恒瑞", "太保"]
+  },
+  {
+    "index": 7,
+    "summary": "美国芯片法案未通过，杂糅多项争议法案导致，内资反应反向",
+    "sentiment": "mixed",
+    "key_opinions": ["法案掺杂争议条款未过", "机构早已知情不信", "内资丧事喜办"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 8,
+    "summary": "尾盘拉上证50但遭狙击，红利股走低，买300支撑",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘拉上证50被砸", "红利股全天30度下行", "国家队买300托底"],
+    "mentioned_stocks": ["上证50", "沪深300"]
+  },
+  {
+    "index": 9,
+    "summary": "逆回购利率直线拉升，调侃资金面紧张信号",
+    "sentiment": "mixed",
+    "key_opinions": ["逆回购直线拉升", "调侃牛来", "资金面或紧张"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "调侃大盘尾盘拉升如圣诞树，笑称国家队难做",
+    "sentiment": "mixed",
+    "key_opinions": ["拉尾盘被说偷鸡", "圣诞树走势讽刺", "托底被套牢"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "信用债市场恐慌抛售，华发事件引发踩踏担忧，可能传导银行",
+    "sentiment": "negative",
+    "key_opinions": ["华发事件引发信用债抛售", "怕流动性踩踏", "高等级信用债或是抄底机会"],
+    "mentioned_stocks": ["华发"]
+  },
+  {
+    "index": 12,
+    "summary": "逆回购启动，附图片说明资金面动向",
+    "sentiment": "mixed",
+    "key_opinions": ["逆回购启动", "资金面信号", "图示行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "华东重机跌停反复翘板，主力资金花费巨大但难改弱势",
+    "sentiment": "negative",
+    "key_opinions": ["翘板六次才开板", "翘板不拉到0轴不用看", "自救资金次日还得跑"],
+    "mentioned_stocks": ["华东重机", "浙大"]
+  },
+  {
+    "index": 14,
+    "summary": "朋友在厕所听闻要拉升建议加仓，众人调侃厕所概念",
+    "sentiment": "mixed",
+    "key_opinions": ["厕所听来的消息不可信", "朋友说要发力已满仓ETF", "全网调侃厕所概念"],
+    "mentioned_stocks": ["ETF"]
+  },
+  {
+    "index": 15,
+    "summary": "中证170再度90度直线拉升，实为跟随科创50，疑似出货",
+    "sentiment": "mixed",
+    "key_opinions": ["明牌在买科创50", "干拉或为出货", "今天跑了几百亿"],
+    "mentioned_stocks": ["中证170", "科创50", "科创50ETF"]
+  },
+  {
+    "index": 16,
+    "summary": "成交额或创年内新低，讨论缩量横盘后方向选择及制度问题",
+    "sentiment": "negative",
+    "key_opinions": ["成交额创年内新低", "横久必跌选向下", "制度不成熟不回报投资人"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "大盘微红0.1也是红，自嘲式看多",
+    "sentiment": "positive",
+    "key_opinions": ["红0.1也算红", "其他指数都是红的", "上证差一点"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "调侃永远可以相信科创50（kc50），实为反讽",
+    "sentiment": "mixed",
+    "key_opinions": ["只相信kfc50", "国家队托科创50", "调侃圣诞快乐"],
+    "mentioned_stocks": ["588940", "科创50"]
+  },
+  {
+    "index": 19,
+    "summary": "恒瑞放量大跌，怀疑集采利空或杀白马，拖累医药板块",
+    "sentiment": "negative",
+    "key_opinions": ["拳头产品被集采是大利空", "找不到确切利空", "杀白马别找基本面原因"],
+    "mentioned_stocks": ["恒瑞", "美的", "药明"]
+  },
+  {
+    "index": 20,
+    "summary": "大盘横久面临方向选择：托底窄幅震荡或横久必跌",
+    "sentiment": "mixed",
+    "key_opinions": ["要么托底窄幅震荡等反弹", "要么海外崩跌走横久必跌", "看外围定方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "外围涨跌A股均不跟，讨论独立行情或暴风雨前平静",
+    "sentiment": "mixed",
+    "key_opinions": ["大跌有人救大涨有人跑", "稳定对空仓者也挺好", "元旦前可能来一波大的"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "调侃恒瑞为皮包公司爆雷，实则医药白马大跌的反讽",
+    "sentiment": "mixed",
+    "key_opinions": ["反讽恒瑞是卖专利小公司", "恒瑞长期40-50横盘", "与药明差距大"],
+    "mentioned_stocks": ["恒瑞", "药明"]
+  },
+  {
+    "index": 23,
+    "summary": "对比高股息ETF159207与515450的波动和回撤修复",
+    "sentiment": "mixed",
+    "key_opinions": ["159207波动比515450大", "515450回撤修复更好", "高股息配置选择"],
+    "mentioned_stocks": ["159207", "515450"]
+  },
+  {
+    "index": 24,
+    "summary": "东方海洋盘中波动大有人直播炒股，调侃股民群体",
+    "sentiment": "mixed",
+    "key_opinions": ["深水买入已赚6个点", "像聚众赌博", "股民有钱有时间有心脏"],
+    "mentioned_stocks": ["东方海洋"]
+  },
+  {
+    "index": 25,
+    "summary": "询问恒力重工是否可以接盘，被告知破60日线先观望",
+    "sentiment": "negative",
+    "key_opinions": ["60日线破了不宜接", "等下一个底再看", "已跑路"],
+    "mentioned_stocks": ["恒力重工"]
+  },
+  {
+    "index": 26,
+    "summary": "黄金反复多空双杀，紫金矿业走势诡异，建议按月看",
+    "sentiment": "negative",
+    "key_opinions": ["黄金被反复多空双杀", "紫金老庄预判你的预判", "贵金属无信念会被抽打"],
+    "mentioned_stocks": ["紫金矿业"]
+  },
+  {
+    "index": 27,
+    "summary": "消费板块回调三天盼反弹，但分化明显后排掉队",
+    "sentiment": "negative",
+    "key_opinions": ["消费分化前排强后排掉队", "回调就反弹是妄想", "涨了几个月跌三天不算啥"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "大盘横盘多日不合理，猜测年终奖发放前后变盘",
+    "sentiment": "mixed",
+    "key_opinions": ["横盘为等人上车", "年终奖发放制造虚假繁荣后砸盘", "横盘天数尚不算多"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "可灵4.5和SD2.6发布或带动AI视频概念发酵",
+    "sentiment": "positive",
+    "key_opinions": ["AI视频又进一步", "直播带货热度高", "或发酵一波"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "东山精密异常强势，受益光芯片订单利好，但上方套牢盘多",
+    "sentiment": "positive",
+    "key_opinions": ["光芯片订单带动东山走强", "80-100区间套牢盘多难涨停", "比新易盛都硬"],
+    "mentioned_stocks": ["东山", "新易盛", "源杰", "剑桥科技", "光大", "意法半导体"]
+  },
+  {
+    "index": 31,
+    "summary": "科创50直线拉升如妖股，国家队明牌托底但抛压巨大",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队明牌托底科创50", "托底被质疑是做局杀猪", "跌不下去涨没合力"],
+    "mentioned_stocks": ["科创50", "170"]
+  },
+  {
+    "index": 32,
+    "summary": "外围良好大盘仍不红，讨论A股独立行情与机构砸盘",
+    "sentiment": "negative",
+    "key_opinions": ["加息周期无风险收益更香", "机构砸战狼链难红", "A股独立行情反讽"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "吐槽国产替代信仰套人，短线频繁换股亏损",
+    "sentiment": "negative",
+    "key_opinions": ["国产替代是最美的故事套最信仰的人", "短线赌狗没信仰", "新股靠信仰支撑估值虚高"],
+    "mentioned_stocks": ["茅台", "拓荆科技", "华宏"]
+  },
+  {
+    "index": 34,
+    "summary": "讨论科创50新高前解禁问题，认为国家队控盘规避减持",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队既是运动员又是裁判", "科创当妖股看", "拉高位靠高抛低吸出货"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 35,
+    "summary": "建议另开一桌做独立板块，不必看外围脸色",
+    "sentiment": "mixed",
+    "key_opinions": ["买九阳不看科技", "传媒机器人华为另开一桌", "科创本身就被托着"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 36,
+    "summary": "认为大盘K线漂亮随时爆拉，有人质疑是反话",
+    "sentiment": "positive",
+    "key_opinions": ["K线漂亮随时爆拉", "要打满仓位", "有人怀疑是说反话"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "上证50持续下跌，认为国家队铁了心拉科创板",
+    "sentiment": "negative",
+    "key_opinions": ["上证50像路边一条", "科创或可跌3个点", "大盘方向看科创发力"],
+    "mentioned_stocks": ["上证50", "科创50"]
+  },
+  {
+    "index": 38,
+    "summary": "竞猜今日能否收阳，认为科创50和银行齐拉即可",
+    "sentiment": "mixed",
+    "key_opinions": ["今天能阳吗", "科创50银行一起拉", "看想不想拉"],
+    "mentioned_stocks": ["科创50", "银行"]
+  },
+  {
+    "index": 39,
+    "summary": "明天股指期货交割日被说关键，用户反驳交割日影响有限",
+    "sentiment": "mixed",
+    "key_opinions": ["股指期货现金结算影响不大", "天天都有人说关键", "阿姨不让亏气氛轻松"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "罗列各种利空均未使盘面下杀，认为国家队死保科创50",
+    "sentiment": "positive",
+    "key_opinions": ["各种利空都砸不动盘面", "阿姨死保科创50", "缩量上涨需警惕"],
+    "mentioned_stocks": ["创业板", "科创50"]
+  },
+  {
+    "index": 41,
+    "summary": "调侃久留美动画片梗结束，实为周四下跌规律的戏称",
+    "sentiment": "mixed",
+    "key_opinions": ["久留美烂梗看吐了", "有第二季", "周四本来就跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "剑桥科技昨日最强今日最弱，光模块轮动明显",
+    "sentiment": "mixed",
+    "key_opinions": ["剑桥昨日最强今日最区", "光里跌幅最小", "等回函落地"],
+    "mentioned_stocks": ["剑桥科技", "东山"]
+  },
+  {
+    "index": 43,
+    "summary": "华东重机主力花费巨资撬板，感叹吓人",
+    "sentiment": "negative",
+    "key_opinions": ["主力花大钱翘板", "走势吓人", "开板不易"],
+    "mentioned_stocks": ["华东重机"]
+  },
+  {
+    "index": 44,
+    "summary": "讨论跌时满仓硬扛涨时急跑的散户心态与纪律问题",
+    "sentiment": "mixed",
+    "key_opinions": ["知道容易做到难", "本质是无法判断涨跌", "良好纪律少亏钱"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 45,
+    "summary": "盘面诡谲，猜测下午或有拉升，实则已拉后跑路",
+    "sentiment": "mixed",
+    "key_opinions": ["下午到明天是变盘窗口大概率向上", "已拉过了我跑了", "开T随意"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "猜测横盘是等久留美完结再变盘向上，或复刻黑天鹅",
+    "sentiment": "mixed",
+    "key_opinions": ["真金白银横盘等变盘", "或复刻瑞郎黑天鹅前剧情", "阿姨亏得更多"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "20万短线账户亏损至2.3万，建议回归生活",
+    "sentiment": "negative",
+    "key_opinions": ["20万亏到2万3", "还在拿九阳亏很正常", "看妖股惨烈不如吃科技面"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 48,
+    "summary": "认为无国家队托底12月将连冰，横盘是政策要求拖住",
+    "sentiment": "negative",
+    "key_opinions": ["性质同上月7连跌", "要求必须拖住成横盘", "躺平12月整体亏15个点"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 49,
+    "summary": "认为熊市或已结束，量化时代牛熊转换快已处熊末牛初",
+    "sentiment": "positive",
+    "key_opinions": ["量化时代牛熊转换极快", "调整空间已不亚于大熊市", "目前处于熊末牛初"],
+    "mentioned_stocks": []
+  }
+]
+```
