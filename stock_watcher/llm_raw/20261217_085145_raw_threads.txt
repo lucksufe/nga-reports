@@ -1,0 +1,326 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "询问成都龙泉驿某投资项目是否靠谱，网友普遍警示为骗局",
+    "sentiment": "negative",
+    "key_opinions": ["疑似骗局，不要转账", "高息项目不可信", "本金不想要可以投"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 2,
+    "summary": "讨论动漫角色久留美靠杠杆资产增长5766%，引发炒股投机与杠杆风险讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["梭哈战法不可取，多数人亏钱", "模拟炒股仅5%能盈利50%以上", "不用杠杆难翻倍但杠杆风险极大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "认为量化时代牛熊转换快，当前已处熊末牛初阶段",
+    "sentiment": "positive",
+    "key_opinions": ["量化时代牛熊转化极快", "调整空间已不亚于大熊市", "目前处于熊末牛初阶段"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "发帖认为熊市刚来，被网友群嘲反应迟钝，创业板早已腰斩",
+    "sentiment": "negative",
+    "key_opinions": ["创业板早已腰斩才发现熊市", "大家都已身处熊市很久", "反应太慢令人无语"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 5,
+    "summary": "美股大涨讨论大A能否跟涨，网友对外围利好传导持悲观态度",
+    "sentiment": "mixed",
+    "key_opinions": ["美股涨大A未必跟", "涨一天各种利好就来", "跌时没跟涨时也别指望"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 6,
+    "summary": "询问美元指数走势预判，仅有配图无实质讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["讨论美元指数后市走势"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "讨论动漫FX战士久留美结局，调侃投机与梭哈风险",
+    "sentiment": "mixed",
+    "key_opinions": ["11集后开始走下坡路", "梭哈加杠杆风险极大", "动画最后一集明天播出"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "华发海外债骚操作引发争议，担忧信用风险连锁反应",
+    "sentiment": "negative",
+    "key_opinions": ["海外债违规操作连累地方", "内债可消化外债风险大", "连锁信贷风险可能扩散"],
+    "mentioned_stocks": ["华发股份", "格力地产", "横琴"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论宁波东力作为机器人概念股涨幅惊人但操作难度大",
+    "sentiment": "mixed",
+    "key_opinions": ["底部上来涨了150个点", "可能是庄票，洗盘难拿住", "两次买入都遇到回调亏损"],
+    "mentioned_stocks": ["宁波东力"]
+  },
+  {
+    "index": 10,
+    "summary": "回顾七月对科技见顶预测，讨论水皮刘纪鹏等财经大佬观点水平",
+    "sentiment": "mixed",
+    "key_opinions": ["七月预测科技见顶基本准确", "指数回4000预测错了", "科创50才是亲儿子"],
+    "mentioned_stocks": ["寒武纪", "科创50", "华虹"]
+  },
+  {
+    "index": 11,
+    "summary": "分析横盘原因无主线，猜测老鼠药等被遗忘板块可能成新主线",
+    "sentiment": "mixed",
+    "key_opinions": ["场外资金不进场只能互掏", "医药股药明康德横盘或起飞前兆", "A股熊市拉高需考虑接盘"],
+    "mentioned_stocks": ["药明康德", "美诺华", "津药", "哈药", "百花医药"]
+  },
+  {
+    "index": 12,
+    "summary": "讨论新股曦禾科技打新，关注光模块芯片赛道前景",
+    "sentiment": "mixed",
+    "key_opinions": ["做光模块芯片，可能热炒", "担忧易中天自研芯片", "上市首日可能大涨"],
+    "mentioned_stocks": ["曦禾", "源杰科技"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论可灵4.5和SD2.6更新能否催化AI视频概念股",
+    "sentiment": "positive",
+    "key_opinions": ["AI视频技术进步可期", "热度可能发酵一波"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "讨论A股高开是否遵循祖训规律，网友对高开走势看法不一",
+    "sentiment": "mixed",
+    "key_opinions": ["祖训不一定有用", "高开卖胜率很高", "高开走最好少亏少赚"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "讨论跌时硬扛涨时想跑的心理问题，强调纪律性和仓位管理",
+    "sentiment": "mixed",
+    "key_opinions": ["缺乏判断涨跌能力凭感觉买卖", "买入时机和预期管理很重要", "良好纪律性可少亏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "发帖称美股大奇迹日，30倍杠杆做多美光等，网友赞叹其大胆",
+    "sentiment": "positive",
+    "key_opinions": ["30倍杠杆做多美光等", "FOMO情绪浓厚", "高风险高收益赌徒行为"],
+    "mentioned_stocks": ["美光", "迈威尔科技", "英伟达"]
+  },
+  {
+    "index": 17,
+    "summary": "讨论美股大涨日A股170ETF能否跟随海外链反弹解套",
+    "sentiment": "negative",
+    "key_opinions": ["A股不跟外围涨", "狗队托而不举", "解套理由不充分"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "讨论股票挂单7元买入2000股不成交的原因，涉及排队机制",
+    "sentiment": "mixed",
+    "key_opinions": ["排队优先买不到正常", "可提高一分钱或挂卖价", "买点难掌握需分批买入"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "讨论英伟达涨3%，A股海外链走势及套牢盘压力",
+    "sentiment": "mixed",
+    "key_opinions": ["英伟达涨但A股横盘", "国产链海外链套牢盘压力大", "小时代极度缩量或见底"],
+    "mentioned_stocks": ["英伟达", "科创50"]
+  },
+  {
+    "index": 20,
+    "summary": "日本乒乓球选手水谷隼奥运奖金8000万日元炒股亏光，引发杠杆风险讨论",
+    "sentiment": "negative",
+    "key_opinions": ["上杠杆炒股亏光", "人赚不到认知外的钱", "亏损因杠杆放大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "警惕巨轮智能欠薪断社保等经营问题，讨论基本面与炒作关系",
+    "sentiment": "negative",
+    "key_opinions": ["欠半年工资断交社保", "小公司鬼故事多是常态", "上升趋势利空可变利好"],
+    "mentioned_stocks": ["巨轮智能"]
+  },
+  {
+    "index": 22,
+    "summary": "华虹连跌5天被套10%，讨论国产半导体估值调整与长期价值",
+    "sentiment": "negative",
+    "key_opinions": ["国产链高估值需调整", "华虹是国之重器长期看好", "H股比A股抗跌"],
+    "mentioned_stocks": ["华虹", "拓荆科技", "中芯国际"]
+  },
+  {
+    "index": 23,
+    "summary": "讨论黄仁勋回归英伟达CEO决策，面临循环贷等多重风险",
+    "sentiment": "negative",
+    "key_opinions": ["回去当CEO处境尴尬", "循环贷是老黄玩起来的", "静默等待或更好"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 24,
+    "summary": "纳指高开低走成常态，网友吐槽美股学了A股精髓",
+    "sentiment": "negative",
+    "key_opinions": ["纳指天天高开低走", "学到A股精髓", "纳指年化或负收益"],
+    "mentioned_stocks": ["纳指100", "英伟达", "苹果", "特斯拉"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论美联储持续加息不顾美股，压通胀是首要任务",
+    "sentiment": "negative",
+    "key_opinions": ["美联储不爱美股", "美债和信誉优先于股市", "明年可能加息2次"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "分析海外链走势，英伟达估值体系或颠覆，筹码已出清",
+    "sentiment": "positive",
+    "key_opinions": ["英伟达轻转重资产估值颠覆", "海外链筹码已出清", "龙队明牌买入300"],
+    "mentioned_stocks": ["英伟达", "科创50"]
+  },
+  {
+    "index": 27,
+    "summary": "讨论冬季燃气股是否每年固定炒作，庄股规律明显",
+    "sentiment": "mixed",
+    "key_opinions": ["燃气股是固定季节炒作", "都是庄股拔地而起", "暖冬利空燃气"],
+    "mentioned_stocks": ["长春燃气", "新疆火炬", "贵州燃气"]
+  },
+  {
+    "index": 28,
+    "summary": "分析立高食品月线底部区域20元支撑，讨论食品板块投资机会",
+    "sentiment": "mixed",
+    "key_opinions": ["20元大概率是底部", "反转概率还不够高", "食品股基本都在底部"],
+    "mentioned_stocks": ["立高食品", "安井食品", "力勤资源"]
+  },
+  {
+    "index": 29,
+    "summary": "大盘连红七天但指数实际下跌，网友吐槽假阳线和指数失真",
+    "sentiment": "negative",
+    "key_opinions": ["K线红的不代表涨", "连阳七天指数反降", "4000多家下跌的红盘"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "黄金零售端闭店潮，金价暴涨反利空金饰品牌，讨论供需矛盾",
+    "sentiment": "negative",
+    "key_opinions": ["金价涨进货成本高利空金饰", "金价涨利好矿企不利零售", "增值税致行业受损"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "讨论美股连续坠机走势，对今晚是否继续下跌看法不一",
+    "sentiment": "negative",
+    "key_opinions": ["连续盘前拉红盘中瀑布", "美股像之前的大A", "这次不一样但不乐观"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "讨论美股天天高开跳水现象，亚盘流动性推高后华尔街套利",
+    "sentiment": "negative",
+    "key_opinions": ["天天高开跳水", "亚盘推高华尔街套利", "23小时交易影响流动性"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "美股AI股开盘一片红但很快跳水，网友对高开低走习以为常",
+    "sentiment": "negative",
+    "key_opinions": ["高开后很快跳水", "剧本见太多次无关心", "泥潭奶一次死一次"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "调侃某人运气好如朱元璋被老天追着喂饭",
+    "sentiment": "positive",
+    "key_opinions": ["运气好老天喂饭", "调侃式娱乐内容"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "用AI筛选超跌小票做短线策略，回测能选到妖股但胜率不高",
+    "sentiment": "mixed",
+    "key_opinions": ["跌多小票装死等庄拉", "需耐心常坐牢数月", "流动性枯竭后跌不动的票"],
+    "mentioned_stocks": ["龙头股份", "捷荣科技", "盟固利", "科蓝软件", "润达医疗"]
+  },
+  {
+    "index": 36,
+    "summary": "三花智控突破平台引发机器人板块讨论，多只机器人票放量",
+    "sentiment": "positive",
+    "key_opinions": ["三花或突破箱体", "机器人板块是最强题材", "安贞门平铺需谨慎"],
+    "mentioned_stocks": ["三花智控", "恒立液压", "双环传动"]
+  },
+  {
+    "index": 37,
+    "summary": "吐槽电影市场冷清，国产和大片都不行，院线前景堪忧",
+    "sentiment": "negative",
+    "key_opinions": ["没人看电影了", "国产片不如红果", "中国电影图形跌烂"],
+    "mentioned_stocks": ["中国电影"]
+  },
+  {
+    "index": 38,
+    "summary": "讨论债基近期报复性修复，7-10年证金债收益可观但基民涌入令人担忧",
+    "sentiment": "positive",
+    "key_opinions": ["7-10年证金债暴力修复", "降息降准预期支撑", "基民涌入需警惕"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "传闻Anthropic在生物科技有重大突破，引发医药AI概念炒作讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["生物科技或有突破性成果", "可能催化医药板块", "AI炒概念需谨慎"],
+    "mentioned_stocks": ["九安医疗"]
+  },
+  {
+    "index": 40,
+    "summary": "大盘横盘多日方向不明，讨论横久必涨还是必跌",
+    "sentiment": "mixed",
+    "key_opinions": ["横有多长竖有多高", "像7月底或9月走势", "方向不确定但有人看涨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "生益科技连ETF都跑不过被吐槽，PCB大票抛压重成交低",
+    "sentiment": "negative",
+    "key_opinions": ["盘子大抛压重跑输板块", "成交量低拉不动", "PCB小票比大票活跃"],
+    "mentioned_stocks": ["生益科技", "东山精密", "沪电股份"]
+  },
+  {
+    "index": 42,
+    "summary": "牧原股份买入后一直未回本，讨论猪周期是否存在",
+    "sentiment": "negative",
+    "key_opinions": ["买入后一直没回本", "猪价回升遥遥无期", "猪周期看一年起步"],
+    "mentioned_stocks": ["牧原股份", "东瑞股份"]
+  },
+  {
+    "index": 43,
+    "summary": "吐槽科创半导体反复圣诞树走势，空仓做T者难获收益",
+    "sentiment": "negative",
+    "key_opinions": ["一周两棵圣诞树很折磨", "没空做T吃不到收益", "需要耐心持有"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 44,
+    "summary": "讨论光模块和国产链科技含量，科创50估值争议大",
+    "sentiment": "mixed",
+    "key_opinions": ["科创50反弹位置太高", "国产链反弹多因基数低", "海外链有大雷未拆"],
+    "mentioned_stocks": ["中际旭创", "宁德时代", "科创50"]
+  },
+  {
+    "index": 45,
+    "summary": "寒武纪受小作文影响跳水，讨论半导体拥挤度过高",
+    "sentiment": "negative",
+    "key_opinions": ["小作文导致跳水", "半导体拥挤度异常高", "创业板历史分位极低更值得看"],
+    "mentioned_stocks": ["寒武纪", "科创50", "北方华创", "创业板"]
+  },
+  {
+    "index": 46,
+    "summary": "讨论588170 ETF在0.827价位买入是否追高，多数人认为位置偏高",
+    "sentiment": "mixed",
+    "key_opinions": ["0.827进价偏高", "等回调低点再买更好", "ETF仓位不宜追高"],
+    "mentioned_stocks": ["588170", "159516"]
+  }
+]
+```
