@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "韩国股市横盘，缺乏成交量，等财报驱动方向选择，A股同为半死不活行情。",
+    "sentiment": "negative",
+    "key_opinions": ["没成交量，本月预计横盘", "等财报才有动力拉或砸", "等有成交量再追也不迟"],
+    "mentioned_stocks": ["美光", "韩指", "日指"]
+  },
+  {
+    "index": 2,
+    "summary": "Anthropic发布分子生物学领域数百个猜想，含疑似非三碱基密码子等重大发现，引发AI科研变革讨论。",
+    "sentiment": "positive",
+    "key_opinions": ["AI产生分子猜想加速科研验证", "疑似非三碱基密码子是教科书级发现", "AI只是加速，不是许愿"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "高杠杆投机者20倍做多博通，此前30倍做多美光和迈威尔，炒作圣诞行情，风险极高。",
+    "sentiment": "positive",
+    "key_opinions": ["美光财报估计不会差不赌了", "看好英伟达挺住会有反弹", "博通只能开20倍杠杆"],
+    "mentioned_stocks": ["美光", "迈威尔", "博通", "英伟达"]
+  },
+  {
+    "index": 4,
+    "summary": "讨论AI能否研发长生药，多数人认为即使实现普通人也受益有限，或引发社会问题。",
+    "sentiment": "mixed",
+    "key_opinions": ["AI只是加速研发，长生药本不存在", "长生药普通人拿不到", "永生可能因基因进化被舍弃反而易实现"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "讨论低买央国企吃分红的价值投资策略，多数认可但指出收益低、考验心态和纪律。",
+    "sentiment": "mixed",
+    "key_opinions": ["对非专业人士最安全的投资方式", "投资考验技术更考验心态", "红利高位接盘可能被科技跷跷板打脸"],
+    "mentioned_stocks": ["银行股", "招商银行", "四大行"]
+  },
+  {
+    "index": 6,
+    "summary": "讨论英伟达无明确利好却上涨，传闻空头转多、美国政府入股等消息，信息真伪难辨。",
+    "sentiment": "mixed",
+    "key_opinions": ["空头转多头了", "美国政府要入股英伟达", "没利好都能涨才是利好"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 7,
+    "summary": "吐槽韩国股市涨幅不够，存储权重过高拖累，日经存储回调，光导仍强势。",
+    "sentiment": "negative",
+    "key_opinions": ["韩国存储权重太高", "日经存储把涨的跌回去了", "光导还剩好多"],
+    "mentioned_stocks": ["日经", "韩股"]
+  },
+  {
+    "index": 8,
+    "summary": "美光财报毛利率维持88%未上修，盘后大跌，市场对增速见顶和周期顶部业绩的担忧。",
+    "sentiment": "negative",
+    "key_opinions": ["毛利率没上修低于预期", "增速到顶了", "周期股周期顶部的业绩"],
+    "mentioned_stocks": ["美光"]
+  },
+  {
+    "index": 9,
+    "summary": "李大霄暗示今天有行情，社区调侃圣诞树走势，对反弹持怀疑和观望态度。",
+    "sentiment": "mixed",
+    "key_opinions": ["低开这么多可能有机会", "等爆冲后高位跑路", "3600点有托举"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 10,
+    "summary": "美股大涨后提醒理性，成交量不足支撑大涨，盘后回吐涨幅，恐高开低走。",
+    "sentiment": "negative",
+    "key_opinions": ["成交量支撑不了科技大票大涨", "盘后跌去一大半涨幅", "追高随时可能被套"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "实盘分享端侧AI标的操作，看好移远通信、瑞芯微、乐鑫科技，非短线思维，短期波动大。",
+    "sentiment": "mixed",
+    "key_opinions": ["看好端侧不是做短线", "移远业绩估值相对低", "瑞芯微不错待学习后配仓"],
+    "mentioned_stocks": ["移远通信", "瑞芯微", "乐鑫科技"]
+  },
+  {
+    "index": 12,
+    "summary": "尾盘卖出后后悔FOMO，盘后又回落，反映追涨杀跌的心态纠结。",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘跑了很后悔", "熊市FOMO要谨慎", "高开砸的可能性大"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 13,
+    "summary": "英伟达大涨引发讨论，猜测中美芯片谈判放宽B200出口换取波音订单，多数认为不现实。",
+    "sentiment": "mixed",
+    "key_opinions": ["猜测中美芯片谈判放宽B200", "现在是这边不让用英伟达", "涨7个点不代表赢了"],
+    "mentioned_stocks": ["英伟达", "波音"]
+  },
+  {
+    "index": 14,
+    "summary": "分析机器人产业链估值，龙头合计4700亿市值对应2028年出货预期，质疑估值过高缺乏订单支撑。",
+    "sentiment": "mixed",
+    "key_opinions": ["机器人龙头市值已超远期预期", "没有实质订单炒作没底数", "产业链市值不能简单相加算PS"],
+    "mentioned_stocks": ["宇树科技", "奥比中光", "绿的谐波", "瑞芯微", "柯力传感"]
+  },
+  {
+    "index": 15,
+    "summary": "简短帖暗示太阳升起行情来了，但回复者不敢跟，预判美股今晚下跌。",
+    "sentiment": "negative",
+    "key_opinions": ["今天会不一样吗", "昨天没跟今天更不敢跟", "预判晚上美股跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "预判今晚有大利空，关注油轮被袭事件和霍尔木兹海峡风险，原油期货大涨。",
+    "sentiment": "negative",
+    "key_opinions": ["油轮被击中满载200万桶原油", "国内原油期货快涨停", "被加息干服了"],
+    "mentioned_stocks": ["海油"]
+  },
+  {
+    "index": 17,
+    "summary": "整理重要部门对资本市场表态清单，评论喇叭说了不少但实际效果有限。",
+    "sentiment": "mixed",
+    "key_opinions": ["喇叭已经说了这么多了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "Moderna大涨引发创新药讨论，mRNA路线攻克癌症前景被看好，但创新药公司成败如抽奖。",
+    "sentiment": "positive",
+    "key_opinions": ["mRNA路线可能攻克癌症变慢性病", "创新药成功如挖金山失败打水漂", "今年已涨740%"],
+    "mentioned_stocks": ["Moderna"]
+  },
+  {
+    "index": 19,
+    "summary": "华为概念龙头接连跌停，追高被套者痛苦，吐槽该板块基本面差退潮极快。",
+    "sentiment": "negative",
+    "key_opinions": ["下跌趋势追高亏麻了", "华为板块退潮极快基本面差", "短线不看基本面只看情绪筹码"],
+    "mentioned_stocks": ["华胜", "常山", "拓维", "四川", "中芯国际"]
+  },
+  {
+    "index": 20,
+    "summary": "讨论美股暴涨不再令人激动，A股跟跌不跟涨，美联储继续放鹰加息预期压制情绪。",
+    "sentiment": "negative",
+    "key_opinions": ["A股和美股关系不大", "超跌反弹基本面没好转", "明年还有两次加息预期"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "讨论红利策略是否失效，近半月红利下跌资金转向科技，红利低波ETF实际回撤有限。",
+    "sentiment": "mixed",
+    "key_opinions": ["资金卖出红利买入科技", "警惕半场开香槟", "红利低波ETF距最高点仅跌3%"],
+    "mentioned_stocks": ["红利低波ETF"]
+  },
+  {
+    "index": 22,
+    "summary": "美光财报超预期但盘后大跌，存储板块涨了又跌回去，市场高开预期落空。",
+    "sentiment": "negative",
+    "key_opinions": ["美光财报高于预期盘后却大跌", "存储跌回去了", "高开没了"],
+    "mentioned_stocks": ["美光"]
+  },
+  {
+    "index": 23,
+    "summary": "百万实盘开贴分享，持仓过于分散买几十只个股，被批评不如买ETF且无对冲。",
+    "sentiment": "mixed",
+    "key_opinions": ["持仓几十只个股看不过来", "不如买ETF", "无红利对冲"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "硅谷AI从业者囤物资建避难所应对AI末日，被批炒作，认为缺乏实际预防意义。",
+    "sentiment": "negative",
+    "key_opinions": ["硅谷从业者是全球最大炒作狗", "怕AI末日就禁止AI发展", "一直是末日生存爱好者的常态"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "100万单吊光模块三巨头选一个，社区推荐天孚通信、中际旭创、新易盛各有优劣。",
+    "sentiment": "mixed",
+    "key_opinions": ["选中际旭创涨得少可能少亏", "推荐天孚通信", "可以三个一起买"],
+    "mentioned_stocks": ["易中天", "天孚通信", "移远通信", "源杰科技"]
+  },
+  {
+    "index": 26,
+    "summary": "简短帖暗示这次行情不一样，回复认为压根不会高开。",
+    "sentiment": "negative",
+    "key_opinions": ["或许压根不会高开"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "讨论高开后是否要跑路，多数人认为高开低走概率大，参考历史多次教训。",
+    "sentiment": "negative",
+    "key_opinions": ["高开低走概率大", "高开一个点就跑", "1127以来高开没高走过"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "分析明天若高开类似1124必砸盘，资金量不支持全线高开，量化开盘拉高后兑现。",
+    "sentiment": "negative",
+    "key_opinions": ["高开容易被兑现砸盘", "资金量不支持全线高开", "退潮行情低开反而好"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "吐槽A股大资金说了算，国家队托底但不拉升，机构信心难重建，英伟达暴涨国内难跟。",
+    "sentiment": "negative",
+    "key_opinions": ["国内钱不够涨上去有人抢跑", "国家队托底但进攻欲望不强", "机构信心被打没难重建"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 30,
+    "summary": "吐槽股票上链后量化程序博弈导致海外市场变成猴市，散户被边缘化。",
+    "sentiment": "negative",
+    "key_opinions": ["高杠杆量化程序博弈", "没有碳基生物的位置了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "个人持仓走趋势，想买机器人但没仓位，讨论机器人ETF和做T策略。",
+    "sentiment": "mixed",
+    "key_opinions": ["机器人才是答案", "买龙头得了", "国内股票只能做海外发散题材"],
+    "mentioned_stocks": ["159952", "159278"]
+  },
+  {
+    "index": 32,
+    "summary": "机器人板块一路向上成为趋势王朝，回调日内完成，列举龙头标的，短期或有高潮风险。",
+    "sentiment": "positive",
+    "key_opinions": ["机器人回调日内完成太强", "今天有点高潮明天跑路", "短线是量子科技赢了"],
+    "mentioned_stocks": ["宇树", "五洲", "三花", "拓扑", "凡拓", "首开", "宁波东力"]
+  },
+  {
+    "index": 33,
+    "summary": "即使纳指上涨，场内QD基金溢价依然过高，投资者苦于买不到平价份额。",
+    "sentiment": "negative",
+    "key_opinions": ["场内溢价不堪入目", "摩根纳指标普都1元"],
+    "mentioned_stocks": ["摩根纳指", "摩根标普"]
+  },
+  {
+    "index": 34,
+    "summary": "华为线连续跌停后希望反转，但多数认为题材退潮一浪比一浪低，风险极大。",
+    "sentiment": "negative",
+    "key_opinions": ["华为题材近来最烂吹得最猛A得最狠", "题材一浪比一浪低", "863倍PE太离谱"],
+    "mentioned_stocks": ["华胜", "常山", "华东重机"]
+  },
+  {
+    "index": 35,
+    "summary": "华东重机主力资金终于打开跌停，操作令人恐惧。",
+    "sentiment": "negative",
+    "key_opinions": ["主力花了大钱终于弄开了"],
+    "mentioned_stocks": ["华东重机"]
+  },
+  {
+    "index": 36,
+    "summary": "讨论美股频繁暴涨暴跌是否正常，近年波动加剧，AI估值与营收差距大是隐患。",
+    "sentiment": "mixed",
+    "key_opinions": ["美股一直有暴涨暴跌", "AI估值和实际营收差距太大", "波动堪比空气币"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 37,
+    "summary": "长飞光纤走势纠结，分析港飞可能主升浪20-30%空间，A飞受创业板拖累。",
+    "sentiment": "mixed",
+    "key_opinions": ["港飞判断主升浪20-30%空间", "恒科指数底部叠加双重利好", "A飞摆脱不了创业板走势"],
+    "mentioned_stocks": ["长飞光纤", "比亚迪"]
+  },
+  {
+    "index": 38,
+    "summary": "A股横盘已久，面临托底震荡等全球共振见底，或海外崩杀横久必跌两条路。",
+    "sentiment": "mixed",
+    "key_opinions": ["GJD托底窄幅震荡等全球见底", "海外崩杀则横久必跌", "两条路都可能"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "英伟达2亿美元芯片被盗事件，庆幸被查到，此前东山精密类似事件成梗。",
+    "sentiment": "mixed",
+    "key_opinions": ["幸亏被查到不然又血崩", "东山精密熟悉剧情", "不是第一次被盗"],
+    "mentioned_stocks": ["英伟达", "东山精密"]
+  },
+  {
+    "index": 40,
+    "summary": "提醒不能再进机器人板块，短期涨幅大放量收天线，回调风险加大，多数认可。",
+    "sentiment": "negative",
+    "key_opinions": ["机器人短期涨幅大放量收天线", "有货不急出没货等大跌", "无业绩纯炒概念风险大"],
+    "mentioned_stocks": ["九阳"]
+  },
+  {
+    "index": 41,
+    "summary": "不信大盘继续跳水，认为该跌不跌，美股企稳可能触发史诗巨阳，但量能不足制约反弹。",
+    "sentiment": "mixed",
+    "key_opinions": ["该跌不跌该涨不涨", "美股连续两日企稳可能触发巨阳", "放不出量机构不愿搏"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "海外链随美股反弹起飞，纳指和英伟达大涨，但警惕高开低走和圣诞树行情。",
+    "sentiment": "positive",
+    "key_opinions": ["纳斯达克稳住了", "英伟达涨了9%", "注意防复刻科创圣诞树"],
+    "mentioned_stocks": ["英伟达", "纳斯达克"]
+  },
+  {
+    "index": 43,
+    "summary": "美股和美债形成跷跷板，流动性不足导致资金互相挪动。",
+    "sentiment": "mixed",
+    "key_opinions": ["流动性不够钱互相挪", "美股和美债跷跷板"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "呼吁别走今天是大奇迹日，卖了又买回，认为下午是买点。",
+    "sentiment": "positive",
+    "key_opinions": ["今天是大奇迹日", "下午买比上午买好", "卖了又买回来了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "讨论英伟达当前是否算抄底，加息和拆分传闻压制，需等美联储降息再看。",
+    "sentiment": "mixed",
+    "key_opinions": ["等美联储降息再看底", "加息和拆分传闻压制", "新低收回是抄底机会"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 46,
+    "summary": "调侃A股跟跌不跟涨的久留美梗，被骂玩烂梗，下行周期找理由没用。",
+    "sentiment": "negative",
+    "key_opinions": ["下行周期找理由没用", "高开低走是常态", "烂梗速度滚"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "券商同学透露海外链可能跟美股反弹对齐半导体40%幅度，被质疑可信度。",
+    "sentiment": "mixed",
+    "key_opinions": ["海外链或跟美股反弹对齐半导体40%", "风险挺大不知何时涨", "美股不反弹大A只会半死不活"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "特朗普政府考虑入股英伟达9.9%，股价应声涨8%，质疑政府不注资只拿股份。",
+    "sentiment": "positive",
+    "key_opinions": ["英伟达英特尔都要变国企", "消息一出应声涨8个点", "政府可能想白嫖股份不注资"],
+    "mentioned_stocks": ["英伟达", "英特尔"]
+  },
+  {
+    "index": 49,
+    "summary": "QD基金限购关门潮，标普基金几乎买不到，纳指额度稍好但场内溢价高。",
+    "sentiment": "negative",
+    "key_opinions": ["标普基本没了", "场内溢价太高越跌越高", "每天定投额度有限"],
+    "mentioned_stocks": ["标普基金", "纳指基金"]
+  },
+  {
+    "index": 50,
+    "summary": "讨论红利ETF配置选择，比较159207和515450优劣，多数认为当前入场偏高需谨慎。",
+    "sentiment": "mixed",
+    "key_opinions": ["515450涨太多", "159207策略像拿了分红就跑", "等熊市C杀再进红利更稳妥"],
+    "mentioned_stocks": ["159207", "515450", "510880", "宇通客车"]
+  }
+]
+```
