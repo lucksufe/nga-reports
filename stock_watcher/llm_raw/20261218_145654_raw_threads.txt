@@ -1,0 +1,354 @@
+```json
+[
+  {
+    "index": 1,
+    "summary": "大盘尾盘集合竞价勉强收红，讨论国家队拉银行护盘，3600点支撑较强但上涨乏力",
+    "sentiment": "mixed",
+    "key_opinions": ["尾盘集合竞价拉红0.01%", "3600点短期难破但也难涨", "国家队拉银行护盘"],
+    "mentioned_stocks": ["银行股"]
+  },
+  {
+    "index": 2,
+    "summary": "吐槽A股市场被操控，外围大涨不跟，尾盘强行拉红上证",
+    "sentiment": "negative",
+    "key_opinions": ["外围大涨A股不跟", "尾盘强行拉红上证", "市场被操控"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "号召阻击上证指数，不让国家队完成政治任务拉红",
+    "sentiment": "negative",
+    "key_opinions": ["硬拉红上证完成政治任务", "号召阻击上指"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "沪深300被资金狙击，讨论量化策略和大资金专门针对国家队套利",
+    "sentiment": "negative",
+    "key_opinions": ["大资金找到规律专门狙击国家队", "量化策略快速验证规律执行操作", "空头力量强大锤爆多个指数"],
+    "mentioned_stocks": ["沪深300", "KC50"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论某大V是否在7月1日清仓科技股，网友回忆其实际6月已清仓并转新能源被套",
+    "sentiment": "negative",
+    "key_opinions": ["大V实际6月清仓科技非7月", "转新能源后被套惨烈", "大V有岁月史书嫌疑"],
+    "mentioned_stocks": ["宁波华翔"]
+  },
+  {
+    "index": 6,
+    "summary": "海南板块今日发酵，龙头海南发展涨停，但多数人认为是炒作不宜当真",
+    "sentiment": "mixed",
+    "key_opinions": ["海南板块今日发酵龙头归位", "炒作股不宜当真", "量化扎堆短线套利板块"],
+    "mentioned_stocks": ["海南发展"]
+  },
+  {
+    "index": 7,
+    "summary": "赌跌的网友抱怨上证被拉红，认为上证50优势周政治任务必拉红",
+    "sentiment": "negative",
+    "key_opinions": ["上证百分百要拉红是政治任务", "本周上证50优势周"],
+    "mentioned_stocks": ["上证50"]
+  },
+  {
+    "index": 8,
+    "summary": "讨论高开低走祖训，多数人认为明天高开低走概率大",
+    "sentiment": "negative",
+    "key_opinions": ["高开低走是常态", "机构年底结算不宜追高", "都在幻想高开反而不会高开"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "大盘从涨5000+到跌4000+，个股普跌，讨论是否跟美股走势",
+    "sentiment": "negative",
+    "key_opinions": ["个股普跌绿油油", "国家队拒绝跟外围反弹", "美股夜盘实际在跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "吐槽市场持续下跌，呼吁抓做空者，认为主力已无招可用",
+    "sentiment": "negative",
+    "key_opinions": ["主力已无招可用", "狗队托底仍有人大量卖出", "呼吁抓做空者"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "国家队拉沪深300越来越难，被狙击资金针对，但有人认为只是没想拉",
+    "sentiment": "negative",
+    "key_opinions": ["狙击资金专吃国家队", "国家队在吸筹压着不让涨", "想拉还是随便拉的"],
+    "mentioned_stocks": ["沪深300", "上证50"]
+  },
+  {
+    "index": 12,
+    "summary": "国家队持仓超万亿，讨论其横盘原因可能是等利好政策落地",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队持仓一手遮天", "可能在等利好政策落地", "散户被薅秃量能枯竭"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "但斌最新持仓转向AI应用，硬件仅留英伟达和英特尔",
+    "sentiment": "positive",
+    "key_opinions": ["但斌重仓转向AI应用", "硬件仅留英伟达和英特尔"],
+    "mentioned_stocks": ["英伟达", "英特尔", "谷歌"]
+  },
+  {
+    "index": 14,
+    "summary": "技术派分析美股主跌段未展开，费半M头颈线三重压力大，纳指或到19000",
+    "sentiment": "negative",
+    "key_opinions": ["美股主跌段还没展开", "费半M头颈线三重压力", "纳指或到19000点"],
+    "mentioned_stocks": ["纳斯达克", "费城半导体"]
+  },
+  {
+    "index": 15,
+    "summary": "ETF资金上午流出30多亿下午流入50多亿，国家队做T获利",
+    "sentiment": "negative",
+    "key_opinions": ["ETF资金大幅波动", "国家队做T赚差价"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 16,
+    "summary": "讨论集合竞价挂单卖出的机制，25分后挂单已错过竞价",
+    "sentiment": "neutral",
+    "key_opinions": ["25分后挂单竞价已结束", "同价先到先得", "竞价交易需挂跌停/涨停价"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 17,
+    "summary": "讨论历史经济危机持续时间，多数悲观认为参考日本失去三十年",
+    "sentiment": "negative",
+    "key_opinions": ["参考日本失去三十年", "起码牺牲一两代人", "唯一共赢是技术革命"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "信用债再次下跌，昨天尾盘收跌今天继续走弱",
+    "sentiment": "negative",
+    "key_opinions": ["信用债持续走弱", "上午还好好的又跌了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "机器人板块持续走强，讨论龙头股和短线操作策略",
+    "sentiment": "positive",
+    "key_opinions": ["机器人板块趋势向上回调日内完成", "三花、五洲等为龙头", "今天有高潮迹象明天跑路"],
+    "mentioned_stocks": ["三花智控", "五洲新春", "宁波东力", "首开股份", "锋龙股份"]
+  },
+  {
+    "index": 20,
+    "summary": "吐槽A股变态控盘，不上不下卡近一个月，多空两难",
+    "sentiment": "negative",
+    "key_opinions": ["控盘不上不下卡近一个月", "做多无催化做空怕被爆头", "处于变盘期方向不明"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "尾盘持续砸盘，上证仅跌0.1%但个股惨烈，吐槽控盘失真",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘持续创新低", "上证跌0.1%但个股惨烈", "今天没想救市"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "对比圣诞节行情与11月27日发动条件，认为条件相似可能发动行情",
+    "sentiment": "positive",
+    "key_opinions": ["圣诞节美股休市条件类似1127", "大喇叭喊话配合", "唯一区别是融资保证金"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "调侃每天都是关键一天，横盘已久天天关键",
+    "sentiment": "negative",
+    "key_opinions": ["横盘已久天天关键", "明天又是交割日", "半年了明天永远最关键"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 24,
+    "summary": "讨论美股和A股哪个适合长期躺平投资，多数倾向美股或红利低波",
+    "sentiment": "mixed",
+    "key_opinions": ["能买美股谁还在大A", "红利低波年化12.6%约等于巴菲特", "不知道何时卖去哪都是被割"],
+    "mentioned_stocks": ["纳斯达克", "创业板指", "红利低波"]
+  },
+  {
+    "index": 25,
+    "summary": "预期收盘后各种开会和利多消息铺天盖地，但上周利好后反而砸盘",
+    "sentiment": "negative",
+    "key_opinions": ["预期收盘后利多消息铺天盖地", "上周利好后第二天砸麻了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "债券市场暴雷，华发、格力等信用债出问题，城投债风险蔓延",
+    "sentiment": "negative",
+    "key_opinions": ["信用债全在大逃杀", "华发暴雷城投债风险蔓延", "债市暴雷新闻不敢播"],
+    "mentioned_stocks": ["华发", "格力", "绿地"]
+  },
+  {
+    "index": 27,
+    "summary": "调侃明天不关键后天也不关键，周末利好周一回调的循环",
+    "sentiment": "negative",
+    "key_opinions": ["周末利好周一回调", "天天关键天天不关键"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "感觉市场逐渐变冷要向下，买逆回购观望，有人认为3月前无行情",
+    "sentiment": "negative",
+    "key_opinions": ["市场逐渐变冷要向下", "过年前都没啥行情", "3月前无行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "操作失误本想全卖结果半仓买入，意外赚麻了",
+    "sentiment": "positive",
+    "key_opinions": ["操作失误反赚", "买错概念意外启动"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "新手炒股三个月亏500退出，计划定投纳斯达克，网友鼓励继续",
+    "sentiment": "mixed",
+    "key_opinions": ["性格不适合炒股决定退出", "计划定投纳斯达克100", "网友认为亏500已是天才"],
+    "mentioned_stocks": ["纳斯达克100基金"]
+  },
+  {
+    "index": 31,
+    "summary": "讨论黑五类股票冲高回落较少，被逼玩黑五类",
+    "sentiment": "negative",
+    "key_opinions": ["黑五类冲高回落少", "被逼玩黑五类"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "国家队在买但被砸，抛压极大，量能萎缩不支持上涨",
+    "sentiment": "negative",
+    "key_opinions": ["国家队买了就被砸抛压大", "量能萎缩不支持上涨", "国家队明牌守3600保KC50"],
+    "mentioned_stocks": ["KC50"]
+  },
+  {
+    "index": 33,
+    "summary": "吐槽国家队操作导致房股债三杀，认为应趁美股跌时顶上去",
+    "sentiment": "negative",
+    "key_opinions": ["房股债三杀资金外流", "应趁美股跌时顶上去", "横盘14个交易日交给国家队表演"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "吐槽天天冲高回落走势令人反胃，控盘成一条直线",
+    "sentiment": "negative",
+    "key_opinions": ["控盘连控八天一条直线", "天天冲高回落令人恶心"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 35,
+    "summary": "提醒牢记祖训，老祖宗不会骗人",
+    "sentiment": "negative",
+    "key_opinions": ["牢记祖训"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "消费板块回调3天期待反弹，但分化严重前排强后排弱",
+    "sentiment": "mixed",
+    "key_opinions": ["消费回调3天期待反弹", "消费分化严重前排强后排弱", "涨了几个月跌三天算啥"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "20倍做多博通30倍做空闪迪，网友调侃赌怪",
+    "sentiment": "mixed",
+    "key_opinions": ["高杠杆做多博通做空闪迪", "说不准情况不对就跑"],
+    "mentioned_stocks": ["博通", "闪迪"]
+  },
+  {
+    "index": 38,
+    "summary": "调侃羊吃草概念股，网友推荐七匹狼、西安饮食等谐音梗",
+    "sentiment": "positive",
+    "key_opinions": ["谐音梗炒作", "买入七匹狼等概念股"],
+    "mentioned_stocks": ["七匹狼", "西安饮食", "九牧王"]
+  },
+  {
+    "index": 39,
+    "summary": "全仓梭哈170，网友担忧下周大跌",
+    "sentiment": "mixed",
+    "key_opinions": ["全仓单调一只股票", "网友担忧下周大跌"],
+    "mentioned_stocks": ["安迪苏", "山煤"]
+  },
+  {
+    "index": 40,
+    "summary": "隔夜挂单买入千里被套，一字板也敢接，网友建议不要追一字",
+    "sentiment": "negative",
+    "key_opinions": ["一字板追入被套", "能买到的都是别人不要的"],
+    "mentioned_stocks": ["千里"]
+  },
+  {
+    "index": 41,
+    "summary": "讨论某大V被快速封号，网友调侃股票跌时没这么效率",
+    "sentiment": "negative",
+    "key_opinions": ["大V被快速封号", "股票跌时没这么效率"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "讨论为何没人骂了，多数人麻木或已有心理准备",
+    "sentiment": "negative",
+    "key_opinions": ["都麻木了骂不动了", "高开低走已有心理准备", "A股常规走法不意外"],
+    "mentioned_stocks": ["创业板ETF"]
+  },
+  {
+    "index": 43,
+    "summary": "讨论某德公司对比劲酒公司待遇，劲酒用AI解放生产力获好评",
+    "sentiment": "mixed",
+    "key_opinions": ["劲酒公司待遇好", "AI解放生产力值得推广", "对中国内需乐观"],
+    "mentioned_stocks": ["劲酒"]
+  },
+  {
+    "index": 44,
+    "summary": "纳斯达克涨4%对比A股惨淡，吐槽差距",
+    "sentiment": "negative",
+    "key_opinions": ["纳斯达克涨4%A股惨淡", "今天纳斯达克可能还回去"],
+    "mentioned_stocks": ["纳斯达克"]
+  },
+  {
+    "index": 45,
+    "summary": "亏27万剩7万退市，告别A股",
+    "sentiment": "negative",
+    "key_opinions": ["亏27万剩7万退市", "A股不适合普通人"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "吐槽交易时间漫长，希望早点收盘少亏",
+    "sentiment": "negative",
+    "key_opinions": ["四小时交易时间漫长", "半小时短痛就够了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 47,
+    "summary": "成交量萎缩至1.2万亿以下，排除量化实际不足万亿",
+    "sentiment": "negative",
+    "key_opinions": ["成交量极度萎缩", "排除量化不足万亿", "不支持任何反弹"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 48,
+    "summary": "协鑫集成差4个跌停触发面值退市",
+    "sentiment": "negative",
+    "key_opinions": ["协鑫集成面临面值退市风险"],
+    "mentioned_stocks": ["协鑫集成"]
+  },
+  {
+    "index": 49,
+    "summary": "讨论李大霄看多是否准确，多数人认为其言论模糊不可靠",
+    "sentiment": "mixed",
+    "key_opinions": ["李大霄明牌看多观察过年", "言论模糊正反解读都通", "做好人买好股值得思考"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "港股恒生科技持续下跌无人救，做空赚钱，决定撤退躺平",
+    "sentiment": "negative",
+    "key_opinions": ["港股恒生科技持续下跌无人救", "做空赚钱外资看不下去了", "12月时间节点不对不宜发动行情"],
+    "mentioned_stocks": ["恒生科技", "小米"]
+  }
+]
+```
