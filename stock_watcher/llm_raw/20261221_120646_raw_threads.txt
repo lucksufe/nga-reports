@@ -1,0 +1,324 @@
+[
+  {
+    "index": 1,
+    "summary": "赌徒满仓做空全球股市，做空半导体和黄金，做多ANT",
+    "sentiment": "negative",
+    "key_opinions": ["加杠杆做空全球市场，极端赌博心态", "做空半导体黄金，做多ANT", "反映市场情绪偏空，担忧美股泡沫"],
+    "mentioned_stocks": ["闪迪", "美光", "美国半导体", "科创半导体", "黄金", "ANT"]
+  },
+  {
+    "index": 2,
+    "summary": "李大霄连续唱多，讨论3600是否为铁底",
+    "sentiment": "mixed",
+    "key_opinions": ["大霄连续多日唱多被视为底部信号", "微盘股指数涨2.5%，结构分化", "AI硬件外其他AI概念在涨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "遵循高开卖祖训两次卖飞，讨论止盈策略得失",
+    "sentiment": "mixed",
+    "key_opinions": ["高开卖策略两次卖飞但不亏钱", "卖飞比亏钱好，落袋为安", "两头都想赚不现实"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "今天市场走稳，港股吃肉，美元微跌波动不大",
+    "sentiment": "positive",
+    "key_opinions": ["阿港吃饱，枯木逢春", "美元微跌，布油微涨，加息和中东未完不太可能大跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "移远通信进入上升区间引发争议，多数人不看好",
+    "sentiment": "mixed",
+    "key_opinions": ["有人认为进入上升区间", "老庄反复做T，走势断断续续", "多数人认为不如瑞芯微，靠板块出货风险大"],
+    "mentioned_stocks": ["移远通信", "瑞芯微"]
+  },
+  {
+    "index": 6,
+    "summary": "红利下跌科技未涨，机器人和软件板块领涨",
+    "sentiment": "positive",
+    "key_opinions": ["机器人ETF爆发式上涨", "应用、机器人、端测、药全面上涨", "4500+股票上涨，市场面偏暖"],
+    "mentioned_stocks": ["江苏金租", "机器人ETF"]
+  },
+  {
+    "index": 7,
+    "summary": "紫金矿业跌到一年前水平，讨论是否能买入",
+    "sentiment": "mixed",
+    "key_opinions": ["紫金跌至一年前水平有吸引力", "部分人看好长期持有", "赤峰带崩板块，部分人建议20以下再看"],
+    "mentioned_stocks": ["紫金矿业", "赤峰黄金"]
+  },
+  {
+    "index": 8,
+    "summary": "江淮汽车拉升，多数人认为是资金自救不宜参与",
+    "sentiment": "negative",
+    "key_opinions": ["资金拉升是自救行为，基本面已坏", "散户不宜参与纯赌博性质的票", "历史上利空后的反弹往往是逃命机会"],
+    "mentioned_stocks": ["江淮汽车", "牧原股份", "中际旭创"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论今天成交量是否算放量推土机行情",
+    "sentiment": "positive",
+    "key_opinions": ["成交量有所放大，创业板走势较强", "从-200到+600，量能接近千亿"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "科创板走势疲弱拉不上去，讨论反弹是否结束",
+    "sentiment": "negative",
+    "key_opinions": ["科创反弹无力，圣诞树走势压制信心", "从底部已拉20个点，有人不愿追高", "有资金反弹结束判断"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "移远通信讨论度降低，问还有没有人在车上",
+    "sentiment": "negative",
+    "key_opinions": ["移远通信讨论热度下降"],
+    "mentioned_stocks": ["移远通信"]
+  },
+  {
+    "index": 12,
+    "summary": "期待下午出现大奇迹日，满仓赌指数大涨",
+    "sentiment": "positive",
+    "key_opinions": ["满仓押注下午大涨，预期放量2万亿", "对下午行情充满乐观情绪"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "建议重指数轻个股，看好中证1000/500",
+    "sentiment": "positive",
+    "key_opinions": ["看好中证1000和中证500指数", "大霄唱多可吃一波反弹就走"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "预测下周可能炒商业航天板块，多数人觉得半日游",
+    "sentiment": "mixed",
+    "key_opinions": ["机器人退潮时资金常拉商业航天", "多数认为商行是半日游行情", "顺灏涨停被视为信号"],
+    "mentioned_stocks": ["顺灏股份", "西材", "铖昌"]
+  },
+  {
+    "index": 15,
+    "summary": "讨论如何克制梭哈欲望，有人已梭哈科创50",
+    "sentiment": "mixed",
+    "key_opinions": ["梭哈科创50到1340附近有支撑", "有人满仓套住反而不敢梭哈", "梭哈是超短交易者日常"],
+    "mentioned_stocks": ["科创50", "招商轮船"]
+  },
+  {
+    "index": 16,
+    "summary": "3690位置做空黄金50X获盈利，引发跟帖讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["做空黄金50X获得收益", "30X做多ANT也在进行中"],
+    "mentioned_stocks": ["黄金", "ANT"]
+  },
+  {
+    "index": 17,
+    "summary": "苏宁易购闪崩，昔日巨头股价回到原点",
+    "sentiment": "negative",
+    "key_opinions": ["苏宁易购闪崩，二十年轮回", "二代接班瞎折腾导致衰败"],
+    "mentioned_stocks": ["苏宁易购"]
+  },
+  {
+    "index": 18,
+    "summary": "猜测今天是否复现某次大涨剧情，多数人偏乐观",
+    "sentiment": "positive",
+    "key_opinions": ["美元指数回调，全球股市有望探底回升", "软件板块涨停", "多数人期待午后行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 19,
+    "summary": "海能达一字涨停板追不进，讨论追板策略",
+    "sentiment": "negative",
+    "key_opinions": ["海能达封板无法买入", "建议去平铺其他标的如神州、中国长城"],
+    "mentioned_stocks": ["海能达", "神州", "二六三", "东信和平", "中国长城"]
+  },
+  {
+    "index": 20,
+    "summary": "港股大模型股从最低点接近翻倍，讨论估值和护城河",
+    "sentiment": "mixed",
+    "key_opinions": ["港股大模型跌幅超90%后翻倍", "有人认为无护城河不参与", "算力国产化推进利好大模型"],
+    "mentioned_stocks": ["智谱", "minimax", "九安医疗"]
+  },
+  {
+    "index": 21,
+    "summary": "华为三傻（常山/电科网安等）缩量横盘不动，散户多",
+    "sentiment": "negative",
+    "key_opinions": ["华为三傻缩量横盘，无消息刺激", "量子板块吸走资金", "上方套牢盘需要消化"],
+    "mentioned_stocks": ["常山北明", "电科网安"]
+  },
+  {
+    "index": 22,
+    "summary": "市场成交量低迷，红利科技跷跷板效应明显",
+    "sentiment": "negative",
+    "key_opinions": ["成交量不足", "红利太贵需要下跌释放"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "赤峰黄金开盘梭哈亏8%，讨论有色股跟随期货的误区",
+    "sentiment": "negative",
+    "key_opinions": ["赤峰平开梭哈后跌8%", "赤峰股价已反映黄金4100价格偏高", "玩有色看期货用处不大"],
+    "mentioned_stocks": ["赤峰黄金"]
+  },
+  {
+    "index": 24,
+    "summary": "调侃国家队买入如钓鱼打窝，博弈继续",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队买入被比作钓鱼打窝", "互金券商走强，硬件走弱"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 25,
+    "summary": "期待圣诞行情开始，170（华为链）走势纠结",
+    "sentiment": "mixed",
+    "key_opinions": ["170上不去下不来无参与欲望", "小散多时主力不拉"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "机器人概念ETF大幅上涨，市场关注度高",
+    "sentiment": "positive",
+    "key_opinions": ["机器人ETF爆发", "量子板块也很强势", "板块抱团行情明显"],
+    "mentioned_stocks": ["机器人ETF"]
+  },
+  {
+    "index": 27,
+    "summary": "国家队持仓超万亿，市场猜测其意图和后市走向",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队持仓量巨大可一手遮天", "可能在等利好政策落地", "也有人认为无重大利好缺乏爆发理由"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "中签新股羲禾，竞猜首日价格，预期分歧较大",
+    "sentiment": "positive",
+    "key_opinions": ["发行价88.7，预期最高400左右", "新股策略开盘即卖为主", "近期新股行情一般开盘最好"],
+    "mentioned_stocks": ["羲禾"]
+  },
+  {
+    "index": 29,
+    "summary": "3600铁底呼声，有人满仓期待年前行情",
+    "sentiment": "mixed",
+    "key_opinions": ["有人满仓押注3600铁底", "也有人个股反而跳水", "市场对3600能否守住分歧大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "讨论低价股投资策略，认为低价格本身就是利好",
+    "sentiment": "mixed",
+    "key_opinions": ["历史低价附近买入下跌空间有限", "需结合基本面避免地雷股", "也有人认为趋势比价格更重要"],
+    "mentioned_stocks": ["国晟", "金科", "吉祥航空"]
+  },
+  {
+    "index": 31,
+    "summary": "恒生科技涨幅超越A股，引发讨论",
+    "sentiment": "negative",
+    "key_opinions": ["恒科表现优于A股", "恒科跌了一年多，基数低"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 32,
+    "summary": "今天小奇迹日，红利跌科技涨，跟随韩股走势",
+    "sentiment": "positive",
+    "key_opinions": ["红利跌科技涨，结构合理", "量子科技大涨", "跟随韩股上涨"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "发帖预测明天走势，多数人不太看好持续上涨",
+    "sentiment": "negative",
+    "key_opinions": ["最多涨10点就下来", "年底做双底更好"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "飞亚达因外部事件走强，工作证发现投资机会",
+    "sentiment": "positive",
+    "key_opinions": ["飞亚达涨7个点", "领导人戴同款表的联想"],
+    "mentioned_stocks": ["飞亚达"]
+  },
+  {
+    "index": 35,
+    "summary": "买入东山精密后赚钱，CPO板块热股",
+    "sentiment": "positive",
+    "key_opinions": ["东山精密是CPO板块热门标的", "买入后赚钱"],
+    "mentioned_stocks": ["东山精密", "剑桥科技"]
+  },
+  {
+    "index": 36,
+    "summary": "胜宏科技不跟PCB板块反而跟新易盛，量化驱动",
+    "sentiment": "negative",
+    "key_opinions": ["量化策略导致胜宏跟随新易盛而非PCB板块", "市场量化主导，个股逻辑失真"],
+    "mentioned_stocks": ["胜宏科技", "新易盛"]
+  },
+  {
+    "index": 37,
+    "summary": "机器人板块趋势走强，后悔没买",
+    "sentiment": "positive",
+    "key_opinions": ["机器人可能是本轮主线", "国内股票只能做海外发散题材"],
+    "mentioned_stocks": ["机器人ETF"]
+  },
+  {
+    "index": 38,
+    "summary": "创业板走势弱于大哥（上证），呼吁别吸血",
+    "sentiment": "negative",
+    "key_opinions": ["创业板被抽血"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "恒生科技大涨，发帖者情绪激动称恒科是冠军",
+    "sentiment": "positive",
+    "key_opinions": ["恒科大幅反弹反转", "3600位置守住支撑"],
+    "mentioned_stocks": ["恒生科技"]
+  },
+  {
+    "index": 40,
+    "summary": "魅族前高管称烧几万美元能写鸿蒙系统，引发讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["做系统容易，建生态难", "部分人认为高管认知不足", "有观点认为鸿蒙本质是套皮安卓"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "赤峰黄金开盘暴跌6%，带崩整个黄金板块",
+    "sentiment": "negative",
+    "key_opinions": ["赤峰与金价偏离过大，补跌", "赤峰被视为黄金板块风向标", "开盘暴跌引发恐慌"],
+    "mentioned_stocks": ["赤峰黄金"]
+  },
+  {
+    "index": 42,
+    "summary": "清仓的股票都涨了，唯有华为链170无力",
+    "sentiment": "negative",
+    "key_opinions": ["清仓后股票普涨但170不动", "散户过多导致主力不愿拉升"],
+    "mentioned_stocks": ["紫光国微"]
+  },
+  {
+    "index": 43,
+    "summary": "市场平淡无明确买点卖点，方向不明",
+    "sentiment": "negative",
+    "key_opinions": ["华为昇腾爆发但后排没跟", "消费农业或量子安全是替代方向"],
+    "mentioned_stocks": ["智慧农业"]
+  },
+  {
+    "index": 44,
+    "summary": "担忧当天涨幅收回翻绿，历史已重复30次",
+    "sentiment": "negative",
+    "key_opinions": ["创业板经常冲高回落", "今年已30次类似走势"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "考虑梭哈南大光电，看好国产替代叙事",
+    "sentiment": "positive",
+    "key_opinions": ["看好国产替代逻辑", "已先买入半仓试探"],
+    "mentioned_stocks": ["南大光电"]
+  },
+  {
+    "index": 46,
+    "summary": "消费高标股肉夹馍（消费龙头）看不懂走势",
+    "sentiment": "mixed",
+    "key_opinions": ["消费板块情绪抱团标的", "跨年龙预定，庄控盘高", "国产替代退潮，消费网安轮动"],
+    "mentioned_stocks": []
+  }
+]
