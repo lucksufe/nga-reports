@@ -1,0 +1,296 @@
+[
+  {
+    "index": 1,
+    "summary": "讨论李大霄连续多日提示市场风险，投资者对市场方向产生分歧",
+    "sentiment": "mixed",
+    "key_opinions": ["微盘股和AI相关在涨，权重未动", "李大霄信号被认为较可靠", "自选一半绿色，市场分化严重"],
+    "mentioned_stocks": ["微盘股指数"]
+  },
+  {
+    "index": 2,
+    "summary": "讨论横盘后技术分析是否失效，多空观点交织",
+    "sentiment": "mixed",
+    "key_opinions": ["突破3640或跌破3580将变盘", "部分博主看好下周大阳线", "加息周期内不跌已不错"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "通信ETF走势强势引发关注，部分投资者想进场",
+    "sentiment": "positive",
+    "key_opinions": ["通信ETF表现很硬，正向溢价", "有人想追高但被劝阻", "对持续强势存疑"],
+    "mentioned_stocks": ["通信ETF"]
+  },
+  {
+    "index": 4,
+    "summary": "讨论某股票价格维持在170附近，疑似国家队托底",
+    "sentiment": "mixed",
+    "key_opinions": ["170位置有国家队明牌托底", "波动极小不到一个点", "走势直线等待大行情"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "讨论A股高度控盘现象，4600家红盘但指数微涨",
+    "sentiment": "negative",
+    "key_opinions": ["权重股被压制，指数意义不大", "高度控盘如大型庄股", "全球最稳定也最无聊的市场"],
+    "mentioned_stocks": ["上证50ETF", "沪深300ETF"]
+  },
+  {
+    "index": 6,
+    "summary": "讨论11.27和11.30大反弹的意义，认为只是短期拉高出货",
+    "sentiment": "negative",
+    "key_opinions": ["反弹后横盘，多数指数未回到反弹高点", "拉升目的为脱离成本区让散户接盘", "拉两天出20天货"],
+    "mentioned_stocks": ["科创50"]
+  },
+  {
+    "index": 7,
+    "summary": "建议美股投资者圣诞节行情后清仓，警告下跌风险",
+    "sentiment": "negative",
+    "key_opinions": ["美股真正下跌还没开始", "泡沫破裂时下跌斜率会很大", "被质疑为何不全仓做空"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "讨论盘面科技与微盘分离迹象，是否好事有争议",
+    "sentiment": "mixed",
+    "key_opinions": ["4000+涨但上证不动，不是真正分离", "量化年底冲业绩买入小票", "需等科技大区下跌才能验证"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "上海禁止不合规网约车政策利好大众交通出租车牌照",
+    "sentiment": "positive",
+    "key_opinions": ["出租车牌照升值，大众交通涨停", "实为禁止不合规网约车", "出租车公司成为受益方"],
+    "mentioned_stocks": ["大众交通"]
+  },
+  {
+    "index": 10,
+    "summary": "讨论市场横盘不动，既不上攻也不下跌的尴尬局面",
+    "sentiment": "negative",
+    "key_opinions": ["3600横盘或持续到春节", "横盘沉淀筹码等待时机", "等待美股大跌再下水"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "投资者分析后建仓江淮汽车，认为该跌不跌为强势信号",
+    "sentiment": "positive",
+    "key_opinions": ["该跌不跌判断为强势，放量反攻", "明年初新品SUV有利好刺激", "底部建仓博弈盈亏比合适"],
+    "mentioned_stocks": ["江淮汽车"]
+  },
+  {
+    "index": 12,
+    "summary": "讨论指数能否涨1.5%，成交量不足制约涨幅",
+    "sentiment": "negative",
+    "key_opinions": ["量能不足大票无法暴涨", "只能上1.4就不错了", "近期拉的是小票和非核心"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 13,
+    "summary": "讨论抄底兆易创新的风险，存储板块前景不明",
+    "sentiment": "negative",
+    "key_opinions": ["存储可能面临周期顶部", "抄底风险较大需要谨慎", "美光闪迪靠回购维持股价"],
+    "mentioned_stocks": ["兆易创新", "赤峰黄金", "美光", "闪迪"]
+  },
+  {
+    "index": 14,
+    "summary": "提醒投资者不要盲目乐观以为牛市来了",
+    "sentiment": "negative",
+    "key_opinions": ["不要真以为牛市来了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "预测江淮汽车两连板后的走势，讨论轻仓博弈策略",
+    "sentiment": "mixed",
+    "key_opinions": ["前低16.58抄底", "两连地板第二个必冲", "不建议短线操作"],
+    "mentioned_stocks": ["江淮汽车"]
+  },
+  {
+    "index": 16,
+    "summary": "九阳股份涨停后炸板，多空分歧严重",
+    "sentiment": "negative",
+    "key_opinions": ["短线资金想做但分歧大", "典型诱多走势", "羊年临近是最大利好梗"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 17,
+    "summary": "认为当前A股与外围反向走势是正常现象",
+    "sentiment": "neutral",
+    "key_opinions": ["A股常和外围反着来", "外围大涨后主力挂住追涨散户"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "投资者高杠杆做空全球半导体和黄金，做多比特币相关",
+    "sentiment": "negative",
+    "key_opinions": ["20-50倍杠杆做空多品种", "做空闪迪黄金美光半导体", "满仓保证金赌一把"],
+    "mentioned_stocks": ["闪迪", "美光", "黄金"]
+  },
+  {
+    "index": 19,
+    "summary": "天孚通信拉升，量化资金一致性强",
+    "sentiment": "mixed",
+    "key_opinions": ["天孚通信短期拉升后转瞬即逝", "量化资金太一致", "太辰光从领涨变为领跌"],
+    "mentioned_stocks": ["天孚通信", "太辰光"]
+  },
+  {
+    "index": 20,
+    "summary": "讨论外围上涨A股跟不动，担心外围调整时A股大跌",
+    "sentiment": "negative",
+    "key_opinions": ["外围涨A股不跟，担心外围跌时大跌", "逆周期调节导致成交量萎缩", "短线操作难度极高"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "全天在负半个点附近震荡，尾盘翻红，投资者焦虑",
+    "sentiment": "negative",
+    "key_opinions": ["整天小幅震荡让人煎熬", "投资者希望给出明确方向"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "讨论K线形态如圣诞树，振幅仅1%争议是否值得关注",
+    "sentiment": "negative",
+    "key_opinions": ["振幅仅1%的圣诞树形态", "小步慢套散户", "波动太小不值得过度解读"],
+    "mentioned_stocks": ["建行", "九阳股份"]
+  },
+  {
+    "index": 23,
+    "summary": "讨论A/H股价格倒挂现象，寻找真正低估标的",
+    "sentiment": "neutral",
+    "key_opinions": ["A股低于港股可能是真便宜", "宁德时代招行等H股溢价", "招行常年溢价不代表买入机会"],
+    "mentioned_stocks": ["宁德时代", "招商银行", "药明康德", "中际旭创"]
+  },
+  {
+    "index": 24,
+    "summary": "分享地铁设计疑似庄股，已处于加速阶段",
+    "sentiment": "mixed",
+    "key_opinions": ["已处于加速阶段疑似庄股", "难以判断加速还是见顶", "有人已盈利20%"],
+    "mentioned_stocks": ["地铁设计"]
+  },
+  {
+    "index": 25,
+    "summary": "A股不跟涨外围市场，韩美涨A股依然不动",
+    "sentiment": "negative",
+    "key_opinions": ["A股完全不跟韩美市场", "涨跌都跟外围反着来"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 26,
+    "summary": "3690位置50倍杠杆做空黄金，不看A股",
+    "sentiment": "mixed",
+    "key_opinions": ["高杠杆做空黄金", "被佩服和追捧", "建议做空科创板"],
+    "mentioned_stocks": ["黄金"]
+  },
+  {
+    "index": 27,
+    "summary": "科创板走势疲弱，圣诞树形态杀伤力大，反弹或已结束",
+    "sentiment": "negative",
+    "key_opinions": ["圣诞树形态后资金不敢进", "反弹可能已结束只托不举", "底部已反弹近20%"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "投资者开盘梭哈赤峰黄金亏损，反思与金价背离",
+    "sentiment": "negative",
+    "key_opinions": ["赤峰金价对应黄金4100但实际未到", "有色看期货用处不大", "亏损8%反思操作"],
+    "mentioned_stocks": ["赤峰黄金"]
+  },
+  {
+    "index": 29,
+    "summary": "绿地跌停退市引发地产行业是否出清见底的讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["地产小公司死完后幸存者或有机会", "库存消化需10年以上", "不确定标的建议不进场"],
+    "mentioned_stocks": ["绿地", "招商蛇口"]
+  },
+  {
+    "index": 30,
+    "summary": "江淮汽车拉起来了，分析为资金自救非基本面改善",
+    "sentiment": "mixed",
+    "key_opinions": ["短期拉升是资金自救", "基本面坏了该跌还是跌", "散户建议不参与"],
+    "mentioned_stocks": ["江淮汽车", "牧原", "中际旭创"]
+  },
+  {
+    "index": 31,
+    "summary": "询问南大光电国产替代逻辑下是否值得买入",
+    "sentiment": "positive",
+    "key_opinions": ["看好国产替代叙事", "已半仓买入"],
+    "mentioned_stocks": ["南大光电"]
+  },
+  {
+    "index": 32,
+    "summary": "看多长飞光纤港股，判断主升浪开启有20-30%空间",
+    "sentiment": "positive",
+    "key_opinions": ["港飞走势强势量能增加", "判断主升浪至少20-30%空间", "恒科底部叠加个股优势"],
+    "mentioned_stocks": ["长飞光纤"]
+  },
+  {
+    "index": 33,
+    "summary": "英伟达夜盘大涨，讨论AI芯片出口管制影响",
+    "sentiment": "mixed",
+    "key_opinions": ["英伟达大涨或为诱多", "美国参议院通过AI芯片管制法案", "英伟达与A股AI标的对冲"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 34,
+    "summary": "投资者记录操作策略，关注量能和板块资金流向",
+    "sentiment": "neutral",
+    "key_opinions": ["关注量能和板块情绪", "不潜伏只看资金流入", "买入逻辑即卖出逻辑"],
+    "mentioned_stocks": ["普冉股份"]
+  },
+  {
+    "index": 35,
+    "summary": "A股完全不跟外围涨，投资者感到失望",
+    "sentiment": "negative",
+    "key_opinions": ["韩爹拉升但A股不跟", "科技股横盘不动", "红利持续下跌"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "建议重指数轻个股，看好中证1000和中证500",
+    "sentiment": "positive",
+    "key_opinions": ["李大霄连续明牌唱多", "看好创业板", "中证1000中证500走势漂亮"],
+    "mentioned_stocks": ["中证1000", "中证500"]
+  },
+  {
+    "index": 37,
+    "summary": "红利下跌科技不涨，资金涌向机器人和量子板块",
+    "sentiment": "mixed",
+    "key_opinions": ["红利股持续下跌", "机器人ETF暴涨资金涌入", "软件应用端测药等板块普涨"],
+    "mentioned_stocks": ["江苏金租", "机器人ETF"]
+  },
+  {
+    "index": 38,
+    "summary": "机器人ETF大涨冒烟，与量子板块竞争资金",
+    "sentiment": "positive",
+    "key_opinions": ["机器人板块资金抱团", "量子板块表现也不错", "板块轮动抱团特征明显"],
+    "mentioned_stocks": ["机器人ETF", "量子板块"]
+  },
+  {
+    "index": 39,
+    "summary": "讨论紫金矿业是否值得买入，意见分歧",
+    "sentiment": "mixed",
+    "key_opinions": ["部分投资者坚定看好长期持有", "有观点建议等黄金右侧再买", "20以下价格再考虑"],
+    "mentioned_stocks": ["紫金矿业", "赤峰黄金"]
+  },
+  {
+    "index": 40,
+    "summary": "无新闻利好，投资者戏称下午清仓回家过年",
+    "sentiment": "negative",
+    "key_opinions": ["没有新消息就是跑路信号", "下午清仓过年"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 41,
+    "summary": "投资者冲动买入东山精密后悔，随后有小幅盈利",
+    "sentiment": "mixed",
+    "key_opinions": ["冲动买入后就亏钱", "东山精密让人又爱又恨", "CPO概念仍在扩招"],
+    "mentioned_stocks": ["东山精密", "剑桥科技"]
+  },
+  {
+    "index": 42,
+    "summary": "认为3600是铁底满仓买入，部分投资者跟随加仓",
+    "sentiment": "positive",
+    "key_opinions": ["3600铁底满仓", "期待年前吃一波", "部分个股仍在下跌"],
+    "mentioned_stocks": []
+  }
+]
