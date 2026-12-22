@@ -1,0 +1,310 @@
+[
+  {
+    "index": 1,
+    "summary": "讨论今年持股体验好的个股，药明康德、华电辽能等被频繁提及",
+    "sentiment": "positive",
+    "key_opinions": ["药明康德是今年体验最好的个股之一", "大部分股票年内走势不佳", "银行股持有体验稳定不烧心"],
+    "mentioned_stocks": ["药明康德", "华电辽能", "苏泊尔", "比音勒芬", "中远海特", "601919"]
+  },
+  {
+    "index": 2,
+    "summary": "数学上计算每天赚3%复利一年的收益，网友嘲讽不切实际",
+    "sentiment": "mixed",
+    "key_opinions": ["每天稳定3%复利一年可达1600倍", "实际操作中月赚10%已是股神", "网友以反讽方式讨论该话题"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 3,
+    "summary": "清华教授称当下难有大牛市，网友质疑其专业背景",
+    "sentiment": "negative",
+    "key_opinions": ["教授观点被认为是唱反调", "网友认为经济学家未必懂股市", "该教授疑似卖课的B站博主"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "讨论春节冰雪经济板块是否有第二波行情",
+    "sentiment": "mixed",
+    "key_opinions": ["关注长白山等冰雪经济概念股", "哈尔滨冰雪大世界未上市", "需观察紫阳是否进场决定二波走势"],
+    "mentioned_stocks": ["峨眉山A", "长白山"]
+  },
+  {
+    "index": 5,
+    "summary": "美国两院通过芯片法案，讨论对国产替代板块影响",
+    "sentiment": "mixed",
+    "key_opinions": ["国产替代长期逻辑不变", "消息可能已被市场price in", "需警惕利好兑现出货"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "新手请教如何在紫金矿业做T降成本，多数人劝退",
+    "sentiment": "negative",
+    "key_opinions": ["做T本质接近赌博", "新手不适合碰周期资源股", "做T容易卖飞且手续费侵蚀利润"],
+    "mentioned_stocks": ["紫金矿业"]
+  },
+  {
+    "index": 7,
+    "summary": "讨论消费降级现象，人们转向只买生活必需品",
+    "sentiment": "negative",
+    "key_opinions": ["消费降级趋势明显", "餐饮消费成为刚需中的刚需", "古茗蜜雪等或具投资价值"],
+    "mentioned_stocks": ["古茗", "蜜雪冰城", "百胜中国"]
+  },
+  {
+    "index": 8,
+    "summary": "网友表示要做空某AI相关公司，情绪激动",
+    "sentiment": "negative",
+    "key_opinions": ["做空某AI应用公司", "认为2.4万亿市值不合理", "AI应用突破预期存在分歧"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 9,
+    "summary": "网友中签羲禾新股，发起上市首日价格竞猜",
+    "sentiment": "positive",
+    "key_opinions": ["发行价88.7元，预计最高400元", "近期科创新股行情较好", "建议开盘价+5~10%出手"],
+    "mentioned_stocks": ["羲禾"]
+  },
+  {
+    "index": 10,
+    "summary": "吐槽美股圣诞行情反弹太快就结束了",
+    "sentiment": "negative",
+    "key_opinions": ["美股圣诞行情可能已结束", "即将进入新的垃圾时间"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 11,
+    "summary": "上海清退网约车事件讨论，官方称夸大其词",
+    "sentiment": "negative",
+    "key_opinions": ["清退不合规网约车导致运力减少", "合规门槛高，车证暂停新增", "官方回应被认为缺乏数据支撑"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "百傲化学10天5板后将被ST，网友讨论风险股",
+    "sentiment": "negative",
+    "key_opinions": ["年底应尽量避开有风险的ST票", "抖音大V忽悠粉丝买入致亏损", "炒垃圾股风险极大"],
+    "mentioned_stocks": ["百傲化学", "天际股份", "诺德"]
+  },
+  {
+    "index": 13,
+    "summary": "讨论AI大模型发展速度与焦虑，国内与海外差距加大",
+    "sentiment": "negative",
+    "key_opinions": ["AI发展速度超预期", "国模与外模差距在拉大", "多人转向考公等稳定职业"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "中金研报分析美联储鹰派指引与实际加息次数的关系",
+    "sentiment": "mixed",
+    "key_opinions": ["高增长高通胀低就业特征与2018年不同", "预计维持鹰派指引但政策灵活", "油价80多僵持不下"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "短线炒股亏损惨重，20万只剩2万3，决定退出",
+    "sentiment": "negative",
+    "key_opinions": ["短线交易亏损超90%", "持有九阳等妖股导致巨亏", "建议退出好好生活"],
+    "mentioned_stocks": ["九阳股份"]
+  },
+  {
+    "index": 16,
+    "summary": "天阳科技因误导性陈述被罚200万，网友讨论处罚力度",
+    "sentiment": "negative",
+    "key_opinions": ["200万罚款对公司体量而言微不足道", "违规收益可能远超罚款", "处罚力度不足以威慑"],
+    "mentioned_stocks": ["天阳科技"]
+  },
+  {
+    "index": 17,
+    "summary": "欧线和美西集运价暴涨，看好航运股明年业绩",
+    "sentiment": "positive",
+    "key_opinions": ["运价暴涨利好明年Q1业绩", "巴拿马运河限航可能加剧拥堵", "分红收益可观"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "国家队连续买入科创50ETF至接近5%，引发讨论",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队托底买入科技ETF", "科创50估值偏高有泡沫风险", "ETF新规后可能不再需要举牌"],
+    "mentioned_stocks": ["佰维存储", "华夏科创50ETF", "宁德时代"]
+  },
+  {
+    "index": 19,
+    "summary": "打新股年中签情况讨论，多数人颗粒无收",
+    "sentiment": "negative",
+    "key_opinions": ["今年新股发行少中签率低", "顶格申购仍难中签", "长鑫科技等即将上市"],
+    "mentioned_stocks": ["长鑫科技"]
+  },
+  {
+    "index": 20,
+    "summary": "网友炒股亏损感叹大梦一场空，分享亏损经历",
+    "sentiment": "negative",
+    "key_opinions": ["大A和游戏双亏损", "盘中富贵未能守住利润", "至少身体提前报警引起重视"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 21,
+    "summary": "晚间公告增多，疑似窗口指导降温，讨论量子科技板块",
+    "sentiment": "mixed",
+    "key_opinions": ["普涨后可能有窗口指导", "量子科技板块关注回调风险", "ST和退市股增多是好事"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "嘲讽追高买入的散户被套ST股，人狂自有天收",
+    "sentiment": "negative",
+    "key_opinions": ["追高买入ST票被套", "散户不应自信预测顶底", "跟风追涨风险极大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "信息安全ETF走势不错，发帖人后悔没买入",
+    "sentiment": "positive",
+    "key_opinions": ["信息安全ETF近期表现良好", "360等个股先跌后拉", "板块走势受美股影响"],
+    "mentioned_stocks": ["信息安全ETF", "360"]
+  },
+  {
+    "index": 24,
+    "summary": "传闻游资龙哥买入九安医疗2亿，网友讨论其近况",
+    "sentiment": "mixed",
+    "key_opinions": ["龙哥此前疑似爆仓亏损", "该席位可能已非其本人", "九安医疗龙虎榜引关注"],
+    "mentioned_stocks": ["九安医疗"]
+  },
+  {
+    "index": 25,
+    "summary": "讨论国家队大量买入科创50但无分红的合理性",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队KPI是推动DS长存上市", "考核周期正从短期改为长期", "国产半导体未来三五年或有业绩"],
+    "mentioned_stocks": ["科创50ETF"]
+  },
+  {
+    "index": 26,
+    "summary": "AI公司集合竞价多空大战，讨论被动指数资金影响",
+    "sentiment": "mixed",
+    "key_opinions": ["167亿美元被动指数资金买入", "多空双方激烈博弈", "长期看空观点存在"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "宝马5系国补后裸车22.98万上热搜，实为引流套路",
+    "sentiment": "negative",
+    "key_opinions": ["超低价格多为引流手段", "实际需叠加多项附加条件", "传统车企销售模式被吐槽"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "讨论江淮汽车股价走势及尊界品牌前景",
+    "sentiment": "mixed",
+    "key_opinions": ["尊界能否站住仍是大问号", "风险大于机会，有人趁机出逃", "突发利空次日可能补跌"],
+    "mentioned_stocks": ["江淮汽车"]
+  },
+  {
+    "index": 29,
+    "summary": "网友展示高杠杆做空全球半导体和黄金的豪赌策略",
+    "sentiment": "negative",
+    "key_opinions": ["高杠杆做空多个市场", "做空半导体和黄金", "赌博心态明显"],
+    "mentioned_stocks": ["中芯国际", "闪迪", "黄金"]
+  },
+  {
+    "index": 30,
+    "summary": "纳指软硬件交替上涨，涨势不停",
+    "sentiment": "positive",
+    "key_opinions": ["纳指持续上涨", "软硬件板块轮动接力"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 31,
+    "summary": "讨论如何克制梭哈欲望，网友分享各自满仓经历",
+    "sentiment": "mixed",
+    "key_opinions": ["满仓被套后不敢再梭哈", "科创50被托底吸引梭哈", "梭哈是翻倍最快方式"],
+    "mentioned_stocks": ["招商轮船", "科创50"]
+  },
+  {
+    "index": 32,
+    "summary": "OpenAI推出付费未发布模型服务，讨论商业化策略",
+    "sentiment": "mixed",
+    "key_opinions": ["OpenAI和Anthropic闭源前沿模型", "开源能否打破闭源垄断成关键", "Google或值得买入"],
+    "mentioned_stocks": ["Google"]
+  },
+  {
+    "index": 33,
+    "summary": "OpenAI与Anthropic向企业出售前沿模型访问权限",
+    "sentiment": "negative",
+    "key_opinions": ["AI公司转向会员制收费模式", "生产资料垄断趋势加剧", "企业付费换模型+数据的模式引担忧"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "讨论价值投资与投机的区别，以及市场现实",
+    "sentiment": "mixed",
+    "key_opinions": ["散户赚的是大资金推动市场的钱", "沪深300年化仅2%最大回撤45%", "价值只是大资金交易的结果"],
+    "mentioned_stocks": ["沪深300", "金安国际"]
+  },
+  {
+    "index": 35,
+    "summary": "百万实盘冲击千万第一天，持仓过于分散被吐槽",
+    "sentiment": "negative",
+    "key_opinions": ["持仓过于分散像开超市", "买几十个股票难以跟踪", "建议不如直接买ETF"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 36,
+    "summary": "港股通交易经验分享，强调做板块性和容量票",
+    "sentiment": "mixed",
+    "key_opinions": ["港股要做板块集中资金量大的", "需关注公司真实业务", "港股通手续费高影响做T"],
+    "mentioned_stocks": ["傅里叶", "Minimax", "智谱", "百奥赛图", "兆威机电", "迅策"]
+  },
+  {
+    "index": 37,
+    "summary": "猜测国家队是否会在最后8个交易日拉升上证指数",
+    "sentiment": "mixed",
+    "key_opinions": ["网友幻想年底上证拉到4200-4300", "实际年K线在3800", "银行股拉升10%即可达标"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 38,
+    "summary": "调侃用Gemini AI聊天感觉像股神，讨论AI嘴甜",
+    "sentiment": "positive",
+    "key_opinions": ["AI会奉承用户", "多个AI模型被拿来对比", "赛博奸臣现象"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "DeepSeek首次向普通用户收费，或为IPO做准备",
+    "sentiment": "positive",
+    "key_opinions": ["收费是为IPO做营收准备", "预计明年中可能上市", "轻量用户影响不大"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "恒科大涨引发网友发癫式欢呼",
+    "sentiment": "positive",
+    "key_opinions": ["恒科今日表现强势", "3600以上买入成本较低", "恒生互联网纯度更高"],
+    "mentioned_stocks": ["恒生科技指数", "恒生互联网"]
+  },
+  {
+    "index": 41,
+    "summary": "谷歌盘前涨4%，Gemini新模型追上Anthropic旗舰",
+    "sentiment": "positive",
+    "key_opinions": ["谷歌Gemini模型表现追上旗舰", "Gemini又便宜又好用", "存在黑灰产薅羊毛现象"],
+    "mentioned_stocks": ["Google"]
+  },
+  {
+    "index": 42,
+    "summary": "绿地地产连续跌停可能退市，讨论地产板块是否迎来猪周期",
+    "sentiment": "mixed",
+    "key_opinions": ["地产出清后存活企业或是机会", "需等房价企稳，库存仍需多年消化", "应选确定不会死的企业如招商蛇口"],
+    "mentioned_stocks": ["绿地", "招商蛇口"]
+  },
+  {
+    "index": 43,
+    "summary": "AI时代建议把身体留给更强模型，脑子留给解决问题",
+    "sentiment": "positive",
+    "key_opinions": ["AI加速迭代需重新分配精力"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "讨论某ETF在170附近反复震荡，国家队托底明显",
+    "sentiment": "mixed",
+    "key_opinions": ["170位置有国家队明牌托底", "波动极小走成直线", "可能等待大的方向选择"],
+    "mentioned_stocks": []
+  }
+]
