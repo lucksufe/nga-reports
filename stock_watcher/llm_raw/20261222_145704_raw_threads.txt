@@ -1,0 +1,352 @@
+[
+  {
+    "index": 1,
+    "summary": "讨论AI硬件和英伟达遭遇利空消息，GPT-Ada软件栈可能绕过英伟达护城河",
+    "sentiment": "negative",
+    "key_opinions": ["英伟达垄断地位和高毛利难以同时维持", "GPT-Ada自主软件栈可能绕过英伟达护城河", "量化掌握市场解释权"],
+    "mentioned_stocks": ["英伟达"]
+  },
+  {
+    "index": 2,
+    "summary": "银行大涨后投资者终于回本，讨论定投策略合理性",
+    "sentiment": "positive",
+    "key_opinions": ["银行股上涨助定投者回本", "定投本质是长多短空行为", "银行拿着相对安心"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 3,
+    "summary": "冬至饺子梗，暗示股民被市场收割",
+    "sentiment": "negative",
+    "key_opinions": ["股民自嘲被市场包饺子"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 4,
+    "summary": "以圣诞树形态分析588170走势，对方向判断分歧较大",
+    "sentiment": "mixed",
+    "key_opinions": ["半仓持有588170，赌方向选择", "筹码集中空头难有货", "上方压力位限制了反弹空间"],
+    "mentioned_stocks": ["588170", "科创50"]
+  },
+  {
+    "index": 5,
+    "summary": "讨论横盘后市场大概率选择向下突破",
+    "sentiment": "negative",
+    "key_opinions": ["横盘后多数向下选择方向", "真正要涨不会给散户买入机会"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 6,
+    "summary": "市场跌破3600关口，讨论国家队提前买入护盘",
+    "sentiment": "mixed",
+    "key_opinions": ["担心尾盘被砸破3600", "靠砸盘领国补的都是大机构"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 7,
+    "summary": "投资者对市场持续不涨表达焦虑，讨论年底收官走势",
+    "sentiment": "negative",
+    "key_opinions": ["市场不跟外围涨跌", "年底大概率收在3600以上", "市场不是普通人能参与的"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "588170托底结束后下跌，多空争论激烈",
+    "sentiment": "negative",
+    "key_opinions": ["588170不再托底开始补跌", "有人认为170逻辑已彻底没了", "另一观点称170是表现最好的"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 9,
+    "summary": "讨论尾盘国家队是否会买入护盘及量化狙击行为",
+    "sentiment": "mixed",
+    "key_opinions": ["国家队托而不举越来越熟练", "量化资金狙击国家队", "国补成为市场主要买方"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "大盘跌破3600点，投资者准备抄底做T",
+    "sentiment": "mixed",
+    "key_opinions": ["3600破了准备抄底沪深300", "今晚美股调整可能性大不宜急抄", "有先手的可直接做T"],
+    "mentioned_stocks": ["沪深300", "上证50"]
+  },
+  {
+    "index": 11,
+    "summary": "对硬保3600点表达不满，认为市场人为干预过多",
+    "sentiment": "negative",
+    "key_opinions": ["流动性差没有增量资金", "年底必须收在3600以上", "破位后有人抄底捡货"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 12,
+    "summary": "同花顺唱空言论引发投资者不满",
+    "sentiment": "negative",
+    "key_opinions": ["唱空经济和唱空二级市场是两码事"],
+    "mentioned_stocks": ["同花顺"]
+  },
+  {
+    "index": 13,
+    "summary": "AI大模型快速发展引发就业焦虑，讨论AI对各行业的冲击",
+    "sentiment": "negative",
+    "key_opinions": ["AI发展速度远超预期将颠覆各行业", "国模和外模差距在拉大", "公务员相对不易被AI取代"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 14,
+    "summary": "投资者投降割肉亏损",
+    "sentiment": "negative",
+    "key_opinions": ["投降割肉一身伤"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 15,
+    "summary": "发帖号召做多AI硬件但随即放弃，众人嘲讽A股不跟全球",
+    "sentiment": "mixed",
+    "key_opinions": ["A股硬件独立于全球市场走势", "外围涨A股跌外围跌更跌", "做多AI硬件缺乏增量资金"],
+    "mentioned_stocks": ["存储", "半导体"]
+  },
+  {
+    "index": 16,
+    "summary": "银行板块大涨，投资者呼吁带动科创50",
+    "sentiment": "mixed",
+    "key_opinions": ["银行大涨但科创50没有跟涨"],
+    "mentioned_stocks": ["科创50", "银行"]
+  },
+  {
+    "index": 17,
+    "summary": "质疑AI硬件下游是否应该继续扩产",
+    "sentiment": "negative",
+    "key_opinions": ["AI硬件扩产可能像光伏一样亏损", "二级市场无法反向控制一级市场"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 18,
+    "summary": "市场因GPT-Ada绕过英伟达护城河的消息而大跌",
+    "sentiment": "negative",
+    "key_opinions": ["GPT-Ada可自主编写软件栈绕过英伟达护城河", "AMD芯片表现超过英伟达方案", "AI可能自己设计芯片不再依赖英伟达"],
+    "mentioned_stocks": ["英伟达", "AMD"]
+  },
+  {
+    "index": 19,
+    "summary": "竞猜上证3600和创业板2300哪个先破位",
+    "sentiment": "negative",
+    "key_opinions": ["2300已破国家队只护上证", "3600是脸面收盘大概率守住", "创业板完全不被护盘"],
+    "mentioned_stocks": ["上证50", "创业板"]
+  },
+  {
+    "index": 20,
+    "summary": "中远海控股价重回18元，投资者盼望回调买入",
+    "sentiment": "mixed",
+    "key_opinions": ["海控16块多就卖飞了", "17都跌不下去了"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 21,
+    "summary": "今年跨年妖股迟迟未出现，市场缺乏炒作热点",
+    "sentiment": "negative",
+    "key_opinions": ["跨年龙都没了市场极度冷清"],
+    "mentioned_stocks": ["峨眉山"]
+  },
+  {
+    "index": 22,
+    "summary": "冬至行情惨淡，投资者盼望熊市转牛",
+    "sentiment": "negative",
+    "key_opinions": ["冬至是最长黑夜盼望反弹", "黎明前死掉人最多"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "胜宏科技早盘拉升后暴跌，投资者被套",
+    "sentiment": "negative",
+    "key_opinions": ["早盘独立拉升后弃疗下跌", "海外链一损俱损", "跌法肯定有小作文"],
+    "mentioned_stocks": ["胜宏科技", "天孚"]
+  },
+  {
+    "index": 24,
+    "summary": "讨论做空创业板和港股的容易程度",
+    "sentiment": "negative",
+    "key_opinions": ["做空创业板只需编小作文", "港股做空已成为半合法捞钱工具"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 25,
+    "summary": "机器人实盘满仓梭哈，讨论浙江荣泰估值",
+    "sentiment": "positive",
+    "key_opinions": ["满仓梭哈冲击1000万", "浙江荣泰估值偏高弹性大"],
+    "mentioned_stocks": ["浙江荣泰"]
+  },
+  {
+    "index": 26,
+    "summary": "市场无聊到冰点，高开低走成为常态",
+    "sentiment": "negative",
+    "key_opinions": ["不是下跌冰点而是无聊冰点", "以前还能参考外围现在美爹也不跟了", "高开低走低开低走平开也低走"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 27,
+    "summary": "银行板块普涨但科技股持续走弱，跷跷板效应明显",
+    "sentiment": "mixed",
+    "key_opinions": ["银行涨科技跌圣诞树行情", "银行已跌了一个月涨一点点", "银行从最高点下来10个点可建仓"],
+    "mentioned_stocks": ["银行"]
+  },
+  {
+    "index": 28,
+    "summary": "讨论李大霄看好3600铁底的言论，多空分歧",
+    "sentiment": "mixed",
+    "key_opinions": ["汪队kpi是3600点保底", "3600回来了但钱没了", "即使周线反弹也不知道买什么"],
+    "mentioned_stocks": ["上证50", "恒科", "北证"]
+  },
+  {
+    "index": 29,
+    "summary": "讨论UBI基本收入的可能性，众人冷嘲热讽",
+    "sentiment": "negative",
+    "key_opinions": ["不会给穷人白花花的银子", "不要对脚下有啥幻想"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 30,
+    "summary": "创业板尾盘加速下跌，无人护盘",
+    "sentiment": "negative",
+    "key_opinions": ["创业板尾盘加速向下无人救助"],
+    "mentioned_stocks": ["创业板"]
+  },
+  {
+    "index": 31,
+    "summary": "讨论尾盘是否进攻3600底裤保卫战及做T策略",
+    "sentiment": "negative",
+    "key_opinions": ["尾盘有人出筹码给汪汪队", "空头进攻撸国补", "科创50已跌破当日买入价"],
+    "mentioned_stocks": ["科创50", "上证50"]
+  },
+  {
+    "index": 32,
+    "summary": "588170内前期强势个股开始补跌",
+    "sentiment": "negative",
+    "key_opinions": ["170内强势股补跌是必然的", "量化时代很少能脱离板块走势"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 33,
+    "summary": "大盘暴跌全线飘绿，投资者亏损",
+    "sentiment": "negative",
+    "key_opinions": ["大盘崩了无一幸免"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "沪电股份跌至73元讨论是否抄底，分歧较大",
+    "sentiment": "negative",
+    "key_opinions": ["沪电是达链英伟达被拉下马则大资金抛弃", "跌到60可考虑接盘", "下跌速度很快可能几天到更低"],
+    "mentioned_stocks": ["沪电股份"]
+  },
+  {
+    "index": 35,
+    "summary": "华为三傻概念股持续缩量下跌，缺乏催化剂",
+    "sentiment": "negative",
+    "key_opinions": ["没有强力消息刺激缩量下跌难起", "有老庄主升浪独食"],
+    "mentioned_stocks": ["电科网安", "常山"]
+  },
+  {
+    "index": 36,
+    "summary": "冬至行情极差，担忧开启十年大熊市",
+    "sentiment": "negative",
+    "key_opinions": ["是否要开启十年大熊市"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 37,
+    "summary": "CPO板块个股持续下跌，投资者反感抄底行为",
+    "sentiment": "negative",
+    "key_opinions": ["CPO票基本面存在所以无限有人抄底", "英伟达跌了CPO小弟跌太正常", "上半年风光现在惨"],
+    "mentioned_stocks": ["中际旭创", "新易盛", "东山精密", "天孚"]
+  },
+  {
+    "index": 38,
+    "summary": "投资者对国家队信用彻底失望，抱怨护盘行为反复无常",
+    "sentiment": "negative",
+    "key_opinions": ["国家队信用彻底崩塌", "只靠国家队其他资金都不买", "拉几根大阳线散户又会上当"],
+    "mentioned_stocks": ["上证50"]
+  },
+  {
+    "index": 39,
+    "summary": "预测A股高位补跌，银行已回调很久",
+    "sentiment": "negative",
+    "key_opinions": ["高位ETF小心补跌", "银行已回调很久"],
+    "mentioned_stocks": ["白酒", "科创50", "银行"]
+  },
+  {
+    "index": 40,
+    "summary": "上证50提前拉升，疑似防范尾盘被狙击",
+    "sentiment": "mixed",
+    "key_opinions": ["提前拉上证50防止尾盘被砸", "银行保险配合拉升"],
+    "mentioned_stocks": ["上证50", "银行", "保险"]
+  },
+  {
+    "index": 41,
+    "summary": "喊大奇迹日升升升，但评论区普遍持悲观态度",
+    "sentiment": "mixed",
+    "key_opinions": ["没有增量资金慎入", "先跌后拉只是回到午盘位置", "拉起来再摔一次更疼"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 42,
+    "summary": "中远海控601919大涨被追捧，投资者效忠表态",
+    "sentiment": "positive",
+    "key_opinions": ["海皇强势登基跑赢大盘", "藤壶永不灭"],
+    "mentioned_stocks": ["中远海控", "紫金矿业"]
+  },
+  {
+    "index": 43,
+    "summary": "大众交通受益于公用事业涨价和无人驾驶概念上涨",
+    "sentiment": "positive",
+    "key_opinions": ["公用事业涨价+上海网约车资质+无人驾驶"],
+    "mentioned_stocks": ["大众交通", "大众公用"]
+  },
+  {
+    "index": 44,
+    "summary": "588170能否拉回0.8引发讨论，有人买入有人看跌",
+    "sentiment": "mixed",
+    "key_opinions": ["170前面20cm让很多人中邪", "先看到0.55再考虑买入", "满屏都是170套了很多人"],
+    "mentioned_stocks": ["588170"]
+  },
+  {
+    "index": 45,
+    "summary": "投资者以午睡自嘲等待行情变盘",
+    "sentiment": "negative",
+    "key_opinions": ["事到如今只能午睡了"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 46,
+    "summary": "大盘跌至3601上证50也被砸，担忧国家队不出手",
+    "sentiment": "negative",
+    "key_opinions": ["上证50也被砸阿姨不出手", "3600底裤再次被摸"],
+    "mentioned_stocks": ["上证50"]
+  },
+  {
+    "index": 47,
+    "summary": "兆易创新抄底时机引发争议，多数人认为存储风险大",
+    "sentiment": "negative",
+    "key_opinions": ["美股存储周期顶部风险", "抄底兆易创新很危险", "美光靠回购吊着一口气"],
+    "mentioned_stocks": ["兆易创新", "赤峰黄金"]
+  },
+  {
+    "index": 48,
+    "summary": "中远海控两个涨停引发关注，投资者坚定持有",
+    "sentiment": "positive",
+    "key_opinions": ["中远海控两个涨停", "赚钱分红造船回购注销好公司", "今年三月卖出明年坚定持有"],
+    "mentioned_stocks": ["中远海控"]
+  },
+  {
+    "index": 49,
+    "summary": "投资者质疑国家队是否放弃救市，悲观情绪蔓延",
+    "sentiment": "negative",
+    "key_opinions": ["国家队干了没水了", "指数一起向下今年不救了", "为明年上涨创造空间"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 50,
+    "summary": "小金属板块是否开启新行情引发讨论，方向不确定",
+    "sentiment": "mixed",
+    "key_opinions": ["有色极致缩量横盘快选方向了", "加息周期金属难有行情", "轮动行情看运气"],
+    "mentioned_stocks": ["中钨高新", "赤峰黄金"]
+  }
+]
