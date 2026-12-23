@@ -1,0 +1,352 @@
+[
+  {
+    "index": 1,
+    "summary": "空仓后执行预案加仓宽基，投资者感到高兴，但加仓位置的逻辑受到质疑。",
+    "sentiment": "positive",
+    "key_opinions": ["逐步加仓宽基，等待仓位打满", "长期执行预案，耐心持有等待", "当前不上不下，加仓逻辑存疑"],
+    "mentioned_stocks": ["宽基"]
+  },
+  {
+    "index": 2,
+    "summary": "通信ETF走势强劲且出现溢价，有人想追入，也有人担心高位回调。",
+    "sentiment": "mixed",
+    "key_opinions": ["通信ETF强势且出现正向溢价", "强势走势吸引投资者追入", "评论区提醒追高后可能下跌"],
+    "mentioned_stocks": ["通信ETF"]
+  },
+  {
+    "index": 3,
+    "summary": "午盘跳水引发恐慌，讨论科技股续跌、无量阴跌及指数支撑。",
+    "sentiment": "negative",
+    "key_opinions": ["科技股下跌引发投资者恐慌", "无量横盘被解读为继续走弱", "有人认为回踩3585后不必悲观"],
+    "mentioned_stocks": ["中际旭创", "新易盛"]
+  },
+  {
+    "index": 4,
+    "summary": "早盘科技拉升被疑为诱多，有人因恐慌情绪化清仓。",
+    "sentiment": "negative",
+    "key_opinions": ["缩量拉升的可信度受到质疑", "急跌导致投资者情绪化清仓", "清仓经历暴露持仓信心不足"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 5,
+    "summary": "药明康德抗跌并逼近新高，投资者赞赏其走势，同时警惕补跌风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["抗跌走势和逐步新高获得认可", "有人认为其兼具稳定与科技弹性", "过度吹捧可能引发补跌"],
+    "mentioned_stocks": ["药明康德"]
+  },
+  {
+    "index": 6,
+    "summary": "担忧科技跳水拖累量子题材，讨论二六三是否会再次跌停。",
+    "sentiment": "negative",
+    "key_opinions": ["科技和华为系跳水引发担忧", "担心量子题材被市场带弱", "二六三走势被拿来与前次撬板比较"],
+    "mentioned_stocks": ["二六三", "常山"]
+  },
+  {
+    "index": 7,
+    "summary": "讨论年底能否守住3600，以及年后是否出现放量下跌。",
+    "sentiment": "mixed",
+    "key_opinions": ["年底指数可能在资金支持下守住3600", "年后放量下跌成为主要担忧", "国家队能否继续托底存在分歧"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 8,
+    "summary": "投资者抱怨听信大V看多后越套越深，争论3600能否视为底部。",
+    "sentiment": "negative",
+    "key_opinions": ["盲信大V看多言论可能加重亏损", "3600是底部还是诱多引发争论", "个别盈利案例被用于反驳全面指责"],
+    "mentioned_stocks": ["恒科", "中概"]
+  },
+  {
+    "index": 9,
+    "summary": "有人期待市场报复式上涨，评论区则强调缩量风险和夸张预测。",
+    "sentiment": "mixed",
+    "key_opinions": ["部分投资者期待报复式反弹", "无量拉升被认为仍可能回落", "对夸张点位预测以调侃为主"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 10,
+    "summary": "海狗涨停却少有人讨论，投资者分享卖飞、做T离场的经历。",
+    "sentiment": "positive",
+    "key_opinions": ["海狗涨停表现引发持有人关注", "前期连续下跌使市场情绪谨慎", "部分投资者已卖飞或做T离场"],
+    "mentioned_stocks": ["海狗（中远海控）"]
+  },
+  {
+    "index": 11,
+    "summary": "讨论韩国市场高开原因，涉及半导体政策、存储景气与轧空可能。",
+    "sentiment": "mixed",
+    "key_opinions": ["高开能否维持受到普遍怀疑", "相关法案被认为利好韩国存储产业", "部分投资者期待高开后出现抛压"],
+    "mentioned_stocks": ["铠侠"]
+  },
+  {
+    "index": 12,
+    "summary": "大模型削弱硬件预期的观点引发争论，讨论AI硬件、软件及机器人前景。",
+    "sentiment": "mixed",
+    "key_opinions": ["有人看空硬件并看好机器人和应用", "物理约束与产业链仍支撑硬件需求", "算力效率提升不必然减少总需求"],
+    "mentioned_stocks": ["宇树"]
+  },
+  {
+    "index": 13,
+    "summary": "楼主坚定买入大光，评论区对追高风险与做多勇气看法不一。",
+    "sentiment": "mixed",
+    "key_opinions": ["楼主对光模块投资态度坚决", "高位追入被提醒可能成为多杀多一环", "部分投资者仅愿小仓位参与"],
+    "mentioned_stocks": ["大光"]
+  },
+  {
+    "index": 14,
+    "summary": "讨论强势股补跌的成因，涉及资金兑现、调仓和流动性不足。",
+    "sentiment": "negative",
+    "key_opinions": ["抗跌股可能成为资金兑现对象", "补跌反映资金失去耐心或流动性收紧", "缩量环境促使资金从高位切向低位"],
+    "mentioned_stocks": ["药明康德", "东鹏", "胜宏科技", "沪电股份"]
+  },
+  {
+    "index": 15,
+    "summary": "科技大跌被归因于新模型节省算力，但这一解释受到多方面质疑。",
+    "sentiment": "negative",
+    "key_opinions": ["算力效率提升引发硬件需求担忧", "软件同步下跌削弱单一利空解释", "有人认为降本可能刺激更多算力需求"],
+    "mentioned_stocks": ["台积电", "英伟达"]
+  },
+  {
+    "index": 16,
+    "summary": "海皇创多年新高，投资者认可分红与业绩，也有人警示上涨风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["多年新高及分红业绩获得认可", "卖飞者因持续上涨感到遗憾", "评论区仍有对上涨真实性的警示"],
+    "mentioned_stocks": ["海皇（中远海控）", "中集集团"]
+  },
+  {
+    "index": 17,
+    "summary": "投资者感叹买什么都跌，网友以银行、航运、医药等标的调侃荐股。",
+    "sentiment": "mixed",
+    "key_opinions": ["买入后下跌成为主要自嘲", "中远海控及银行被反复推荐", "光刻机短线强势也被提及"],
+    "mentioned_stocks": ["601919（中远海控）", "星网锐捷", "人福医药", "药明康德", "茅台"]
+  },
+  {
+    "index": 18,
+    "summary": "批评大V的按摩式安抚使散户长期满仓被套，并举出个股下跌案例。",
+    "sentiment": "negative",
+    "key_opinions": ["盲信大V可能延长投资亏损", "小米与赛力斯被用作看多反例", "对长期安抚式喊多持批评态度"],
+    "mentioned_stocks": ["小米", "赛力斯"]
+  },
+  {
+    "index": 19,
+    "summary": "止盈南大光电后买入北方稀土，交易态度积极，也有人提醒追高风险。",
+    "sentiment": "positive",
+    "key_opinions": ["看好稀土并以政策导向作为依据", "有人担心追高后短线回落", "部分投资者已提前布局等待催化"],
+    "mentioned_stocks": ["南大光电", "北方稀土"]
+  },
+  {
+    "index": 20,
+    "summary": "中国神华走强带来持有人的喜悦，网友也以海皇表现作回应。",
+    "sentiment": "positive",
+    "key_opinions": ["神华上涨使持有人感到欣喜", "海皇也被认为表现不弱", "评论区提醒不要过度吹捧"],
+    "mentioned_stocks": ["中国神华", "海皇（中远海控）"]
+  },
+  {
+    "index": 21,
+    "summary": "讨论T+1、涨停板与做空限制是否真正保护散户。",
+    "sentiment": "mixed",
+    "key_opinions": ["现行制度的保护效果受到质疑", "开放做空可能加剧部分股票下跌", "交易制度变化未必降低散户亏损率"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 22,
+    "summary": "围绕死守3600展开多空争论，评论区对指数表现的评价明显对立。",
+    "sentiment": "mixed",
+    "key_opinions": ["部分投资者相信能够守住3600", "有人批评盲目乐观和市场表现", "多空双方以调侃和指责回应"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 23,
+    "summary": "比较券商客户端体验，认为不讨论佣金时各家差异有限。",
+    "sentiment": "mixed",
+    "key_opinions": ["券商业务与客户端功能较为趋同", "同花顺的提醒和交易体验获得认可", "小资金投资者更在意佣金与免五"],
+    "mentioned_stocks": ["东方财富", "同花顺", "国金证券", "平安证券", "华泰证券"]
+  },
+  {
+    "index": 24,
+    "summary": "海皇重回18元上方，投资者讨论解套期待与卖飞遗憾。",
+    "sentiment": "mixed",
+    "key_opinions": ["海皇重新站上18元引发关注", "被套投资者期待解套", "低位卖飞者只能观望上涨"],
+    "mentioned_stocks": ["海皇（中远海控）"]
+  },
+  {
+    "index": 25,
+    "summary": "海外链走势疲弱，沪电创波段新低，抗跌股补跌成为焦点。",
+    "sentiment": "negative",
+    "key_opinions": ["海外链近期表现明显疲弱", "沪电由抗跌转为补跌", "深南电路也被认为走势不佳"],
+    "mentioned_stocks": ["沪电股份", "深南电路"]
+  },
+  {
+    "index": 26,
+    "summary": "楼主主张看空做空，评论区提醒政策拉升与做空成本风险。",
+    "sentiment": "negative",
+    "key_opinions": ["无量且托而不举被视为看空依据", "政策突发利好可能使空头受损", "股指期货贴水增加实际做空难度"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 27,
+    "summary": "缩量上涨与放量下跌引发担忧，讨论个股普跌及光模块抛压。",
+    "sentiment": "negative",
+    "key_opinions": ["量价背离加剧投资者不安", "个股下跌范围大于指数跌幅", "光模块放量下杀受到关注"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 28,
+    "summary": "讨论科技股与沪指脱钩，以及权重资金对指数的控制作用。",
+    "sentiment": "negative",
+    "key_opinions": ["科技股走弱而沪指仍在3600附近", "高指数被认为抑制场外抄底意愿", "创业板与沪指差异被引作解释"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 29,
+    "summary": "猜测中国可能以半导体限制等措施反制美国，关注国产替代机会。",
+    "sentiment": "mixed",
+    "key_opinions": ["成熟制程与模拟芯片被视为反制抓手", "稀土限制也被列为可能选项", "对法案落实和反制效果存在分歧"],
+    "mentioned_stocks": ["美光", "台积电"]
+  },
+  {
+    "index": 30,
+    "summary": "投资者对疲弱大盘和个股普跌不满，港股走强加剧心理落差。",
+    "sentiment": "negative",
+    "key_opinions": ["大盘下跌使投资者感到被套", "港股上涨形成鲜明对比", "银行拉升与科技下跌引发不满"],
+    "mentioned_stocks": ["腾讯", "阿里巴巴", "小米"]
+  },
+  {
+    "index": 31,
+    "summary": "讨论大模型降低硬件需求后，连接与传输设备是否受益。",
+    "sentiment": "mixed",
+    "key_opinions": ["盛科通信上涨被归因于传输需求", "有观点认为投资主线从算存转向传", "杰文斯悖论被引申为硬件需求增加"],
+    "mentioned_stocks": ["盛科通信", "澜起科技"]
+  },
+  {
+    "index": 32,
+    "summary": "量化交易被指强化尾盘抛压，市场担忧融资盘继续爆仓。",
+    "sentiment": "negative",
+    "key_opinions": ["早盘尾段出现集中卖出", "下跌预期促使资金提前离场", "融资盘连环爆仓风险被提及"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 33,
+    "summary": "早盘末放量下杀，被解读为投资者担忧午后融资盘爆仓。",
+    "sentiment": "negative",
+    "key_opinions": ["融资盘爆仓成为主要担忧", "提前卖出可能放大尾段跌势", "午盘开盘的下杀风险受到关注"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 34,
+    "summary": "比较青岛啤酒与重庆啤酒的长期分红价值，估值与稳定性是重点。",
+    "sentiment": "mixed",
+    "key_opinions": ["多数回复更倾向青岛啤酒", "青岛啤酒当前价格被认为偏高", "重庆啤酒波动较大但有人认可其背景"],
+    "mentioned_stocks": ["青岛啤酒", "重庆啤酒", "成都燃气"]
+  },
+  {
+    "index": 35,
+    "summary": "海皇上涨后，投资者讨论低位卖出和仓位过轻的踏空感受。",
+    "sentiment": "mixed",
+    "key_opinions": ["18元卖出半仓后感觉卖飞", "继续上涨增强惜售情绪", "已有持有人仍认为仓位偏轻"],
+    "mentioned_stocks": ["海皇（中远海控）"]
+  },
+  {
+    "index": 36,
+    "summary": "讨论海皇的净资产支撑，以及16元低位买入机会是否还存在。",
+    "sentiment": "mixed",
+    "key_opinions": ["净资产与未来净值被用作估值依据", "创新高使低位买入机会减少", "16元附近挂单长期未能成交"],
+    "mentioned_stocks": ["海皇（中远海控）"]
+  },
+  {
+    "index": 37,
+    "summary": "海皇再创新高，支持者庆祝满仓，强调坚定长期持有。",
+    "sentiment": "positive",
+    "key_opinions": ["创新高引发多头庆祝", "满仓者强调保持忠诚和耐心", "有投资者卖出少量仓位做T"],
+    "mentioned_stocks": ["海皇（中远海控）"]
+  },
+  {
+    "index": 38,
+    "summary": "以拟人化策略调侃拉升证券诱多，让散户继续留守3600。",
+    "sentiment": "mixed",
+    "key_opinions": ["证券拉升被视为传统牛市信号", "有人担忧诱多后资金撤出", "评论区对该策略能否奏效意见不一"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 39,
+    "summary": "称赞控盘资金稳住3600，同时担忧成交量萎缩和后续变盘。",
+    "sentiment": "mixed",
+    "key_opinions": ["权重支撑使3600表现坚挺", "成交量持续萎缩引发担忧", "对短线反弹与控盘意图看法不同"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 40,
+    "summary": "火电板块持续低迷，讨论煤价、长协电价、分红与盈利修复。",
+    "sentiment": "mixed",
+    "key_opinions": ["煤价高位压制火电盈利预期", "长协电价与煤价回落被视为修复催化", "高分红和煤电一体标的更受偏好"],
+    "mentioned_stocks": ["大唐发电", "赣能股份", "新集能源", "鄂尔多斯", "陕西能源", "皖能电力", "华电国际"]
+  },
+  {
+    "index": 41,
+    "summary": "讨论满仓投资者难以停止交易的问题，分享频繁操作与亏损经历。",
+    "sentiment": "negative",
+    "key_opinions": ["多数投资者承认难以停止频繁操作", "深度被套或长期持有可减少交易", "频繁做T和浮盈加仓被视为亏损原因"],
+    "mentioned_stocks": ["海狗（中远海控）"]
+  },
+  {
+    "index": 42,
+    "summary": "认为熊市中3600大概率失守，评论区争论支撑位与国家队托底。",
+    "sentiment": "mixed",
+    "key_opinions": ["楼主认为3600大概率守不住", "有人认为国家队有能力守住指数", "跌至3300或3000被认为可能吸引资金"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 43,
+    "summary": "早盘走势温和引发警惕，讨论市场是否提前消化外围跌幅。",
+    "sentiment": "mixed",
+    "key_opinions": ["温和盘面被怀疑是下跌前兆", "有人认为外围压力有限且已提前下跌", "投资者对午后走势分歧明显"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 44,
+    "summary": "借李大霄的看多言论调侃3600铁底，质疑指数与个股表现背离。",
+    "sentiment": "mixed",
+    "key_opinions": ["大V持续看多被戏称为铁底信号", "指数稳定不代表个股普遍上涨", "银行红利与科创板被视为稳指数工具"],
+    "mentioned_stocks": []
+  },
+  {
+    "index": 45,
+    "summary": "调侃是否押注平潭发展，评论区围绕台海冲突可能性展开争论。",
+    "sentiment": "mixed",
+    "key_opinions": ["多数观点认为短期军事冲突概率低", "地缘局势被视为平潭发展的潜在催化", "战争可能带来严重经济与制裁代价"],
+    "mentioned_stocks": ["平潭发展", "台积电"]
+  },
+  {
+    "index": 46,
+    "summary": "卖出银行后全仓买入中际旭创，评论在鼓励与风险警示之间分化。",
+    "sentiment": "mixed",
+    "key_opinions": ["投资者卖出银行获利并转仓光模块", "追入科技被部分人赞为有勇气", "也有人强烈反对此时买入光模块"],
+    "mentioned_stocks": ["中际旭创"]
+  },
+  {
+    "index": 47,
+    "summary": "恒生科技走强，讨论超跌反弹、低估值与节前空单回补。",
+    "sentiment": "mixed",
+    "key_opinions": ["恒科走强被归因于超跌和低估值", "腾讯低估值被用作看多依据", "也有人认为只是节前空单平仓回补"],
+    "mentioned_stocks": ["腾讯"]
+  },
+  {
+    "index": 48,
+    "summary": "借羊吃草题材求投资好运，评论区按名称联想推荐个股。",
+    "sentiment": "positive",
+    "key_opinions": ["以名称联想推荐七匹狼等股票", "荐股带有明显的娱乐和调侃性质", "楼主表达希望投资获胜的愿望"],
+    "mentioned_stocks": ["七匹狼", "西安饮食", "九牧王"]
+  },
+  {
+    "index": 49,
+    "summary": "二六三巨额跌停封单被迅速成交，讨论撬板自救与出货风险。",
+    "sentiment": "mixed",
+    "key_opinions": ["巨量封单被快速吃掉引发关注", "撬板拉红被解读为主力自救", "有人警示拉高出货或继续下跌"],
+    "mentioned_stocks": ["二六三"]
+  },
+  {
+    "index": 50,
+    "summary": "A股盘中翻红引发看多，但投资者对反弹持续性分歧明显。",
+    "sentiment": "mixed",
+    "key_opinions": ["盘中回升被部分投资者视为强势", "有人计划参与指数反弹", "另一观点认为仅是短暂反抽"],
+    "mentioned_stocks": []
+  }
+]
